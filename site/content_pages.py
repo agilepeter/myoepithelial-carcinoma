@@ -103,7 +103,9 @@ that set those criteria, 15 of 25 tumors were in the parotid, 15 arose in a pre-
 10 arose on their own[[savera2000]]. In a 51-case series the parotid and the palate were equally common[[kane2010]].</p>
 <p>A tumor that arises in a pre-existing pleomorphic adenoma is called carcinoma ex pleomorphic adenoma. It
 accounted for 54% of 48 cases in one series and was linked to worse outcomes than tumors arising on their
-own[[kong2015]].</p>
+own[[kong2015]]. In a 2026 series of 50 such tumors of the myoepithelial type, compared with 122 of the salivary
+duct type, they arose more often in the submandibular gland, were more often low grade and were harder to
+diagnose, and the authors suggest that grade is the main guide to prognosis[[ihrler2026]].</p>
 """),
             ("outcomes", "Outcomes", """
 <p>In SEER, 290 patients with major salivary gland tumors had a median overall survival of 142 months, with 53%
@@ -195,7 +197,9 @@ REPORT_ALSO = [
     ("Mitotic rate", "More than 10 dividing cells per 10 high-power fields was linked to worse survival[[giridhar2019]]."),
     ("Necrosis", "In one salivary series, no patient whose tumor lacked necrosis developed distant metastases[[kong2015]]."),
     ("Perineural and vascular invasion", "Tumor growing along nerves or into vessels. Recorded in 11 and 4 of 25 salivary tumors[[savera2000]]."),
-    ("Grade", "How abnormal the cells look. Grading of this tumor is described as controversial[[kong2015]]."),
+    ("Grade", "How abnormal the cells look. Grading of this tumor is described as controversial[[kong2015]]. In "
+     "the myoepithelial type of carcinoma ex pleomorphic adenoma, a 50-case series suggests that grade is the "
+     "main guide to prognosis[[ihrler2026]]."),
     ("Molecular tests", "FISH or sequencing for EWSR1, PLAG1 and other fusions, and a stain for INI1[[jo2015]][[michal2026]]."),
 ]
 
@@ -293,9 +297,12 @@ site, and for nothing else.</p>"""),
 <p>The catalog, the case registry and the other data files may be reused under the
 <a href="{license_url}" rel="license">{license_name}</a> license. The scripts that gather the records and build the
 pages are public at <a href="{repo_url}">{repo_label}</a>.</p>
+<p>The text of the pages and of their translations may be reused under the
+<a href="{text_license_url}" rel="license">{text_license_name}</a> license, with credit and a link. The exception
+is <a href="{base_url}#why">Why I built this</a>, in which the compiler tells his own story. That section stays his:
+quote it with a link.</p>
 <p>To cite: Saddington P. Myoepithelial carcinoma: a reference to the published research. {base_url} Updated
-{build_date}.</p>
-<p>The text of the pages may be quoted with a link. Please ask before republishing it.</p>"""),
+{updated_date}.</p>"""),
     ("contact", "Contact", """
 <p>Write to <a href="mailto:{contact_email}?subject={contact_subject}">{contact_email}</a>.</p>
 <p>Cloudflare hides the address from programs that collect email addresses, so it shows only where scripts are
@@ -311,6 +318,16 @@ reference is read by {author}. He cannot give medical advice or comment on anyon
 # study found carries its [[key]] like anywhere else.
 
 CHANGES = [
+    ("2026-12-09", [
+        "The salivary page and the table of pathology terms now cite a 2026 series of 50 tumors of the "
+        "myoepithelial type arising in a pleomorphic adenoma, which suggests that grade is the main guide to "
+        "prognosis in that type.",
+    ]),
+    ("2026-12-07", [
+        "The text of the pages and of the translations may now be reused under the {text_license_name} license, "
+        "with credit and a link. The section in which the compiler tells his own story is the exception: it may be "
+        "quoted with a link. See <a href=\"{about_url}#reuse\">Reuse and citation</a>.",
+    ]),
     ("2026-11-12", [
         "Added this page and <a href=\"{about_url}\">About this reference</a>: who compiles the site, how it is made, "
         "how corrections are handled, privacy and contact.",

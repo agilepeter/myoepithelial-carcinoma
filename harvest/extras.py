@@ -10,7 +10,9 @@ Steps:
     s2          Semantic Scholar bulk search          -> data/raw/semanticscholar/
     openalex    the skin and adnexal OpenAlex query only (fits the keyless daily quota)
 
-Each step is independent: a failure in one is reported and the rest still run.
+Each step is independent: a failure in one is reported and the rest still run. A step that fails
+leaves the catalog file it writes as it was, and the last line printed names the steps that failed
+(RESULT), so harvest/refresh.py can say which sources were not refreshed.
 """
 
 import json
@@ -130,6 +132,11 @@ def codes():
     """How each standard vocabulary names and codes the disease."""
     out = RAW / "terminology"
     found = {"fetched_at": now(), "systems": {}}
+    # The ontology lookup service is slow. It is asked first, so that when it does not answer the step
+    # fails before it has written anything, and the previous files, raw and catalog, stay as they were.
+    ols = json.loads(fetch("https://www.ebi.ac.uk/ols4/api/search?" + urlencode(
+        {"q": "myoepithelial carcinoma", "rows": 60, "ontology": "mondo,doid,ordo,efo",
+         "fieldList": "obo_id,label,ontology_name,description"}), retries=2, timeout=120))
 
     ncit = json.loads(fetch("https://api-evsrest.nci.nih.gov/api/v1/concept/ncit/search?" + urlencode(
         {"term": "myoepithelial", "type": "contains", "include": "synonyms,definitions", "pageSize": 100})))
@@ -162,19 +169,13 @@ def codes():
         {"code": e["id"], "name": e.get("label"), "definition": e.get("description") or "", "url": e.get("concept_uri")}
         for e in wd.get("search", []) if (e.get("description") or "").startswith("carcinoma")]
 
-    try:    # the ontology lookup service is slow; it is a bonus, not a requirement
-        ols = json.loads(fetch("https://www.ebi.ac.uk/ols4/api/search?" + urlencode(
-            {"q": "myoepithelial carcinoma", "rows": 60, "ontology": "mondo,doid,ordo,efo",
-             "fieldList": "obo_id,label,ontology_name,description"}), retries=2, timeout=120))
-        write_gz(out / "ols.json.gz", json.dumps(ols).encode())
-        for doc in ols["response"]["docs"]:
-            if "myoepitheli" not in (doc.get("label") or "").lower():
-                continue
-            found["systems"].setdefault(doc["ontology_name"].upper(), []).append(
-                {"code": doc.get("obo_id"), "name": doc.get("label"),
-                 "definition": " ".join(doc.get("description") or [])[:400]})
-    except Exception as err:
-        log("codes: ontology lookup skipped (%s)" % str(err)[:80])
+    write_gz(out / "ols.json.gz", json.dumps(ols).encode())
+    for doc in ols["response"]["docs"]:
+        if "myoepitheli" not in (doc.get("label") or "").lower():
+            continue
+        found["systems"].setdefault(doc["ontology_name"].upper(), []).append(
+            {"code": doc.get("obo_id"), "name": doc.get("label"),
+             "definition": " ".join(doc.get("description") or [])[:400]})
 
     write_json(CATALOG / "terminology.json", found)
     log("codes: %s" % ", ".join("%s %d" % (k, len(v)) for k, v in found["systems"].items()))
@@ -206,9 +207,16 @@ def s2():
 
 
 def s2_parse():
-    """Yield normalised records from the Semantic Scholar pages (used by build_catalog)."""
+    """Yield one normalised record per distinct Semantic Scholar paper in the pages (used by build_catalog).
+    A paper listed again under the same paperId is the same record: the first listing is kept, as
+    openalex.parse() does."""
+    seen = set()
     for path in sorted((RAW / "semanticscholar").glob("page_*.json.gz")):
         for r in json.loads(read_gz(path)).get("data") or []:
+            if r.get("paperId") is not None:
+                if r["paperId"] in seen:
+                    continue
+                seen.add(r["paperId"])
             ids = r.get("externalIds") or {}
             pmc = str(ids.get("PubMedCentral") or "")
             pdf = (r.get("openAccessPdf") or {}).get("url") or ""
@@ -249,8 +257,7 @@ def openalex_skin():
         try:
             raw = fetch("https://api.openalex.org/works?" + urlencode(params), min_interval=0.3, retries=3, timeout=180)
         except urllib.error.HTTPError as err:
-            log("openalex skin: stopped on HTTP %s at page %d, nothing saved" % (err.code, page_no))
-            return
+            raise RuntimeError("openalex skin: stopped on HTTP %s at page %d, nothing saved" % (err.code, page_no)) from err
         page = json.loads(raw)
         total = page.get("meta", {}).get("count", 0)
         if not page.get("results"):
@@ -294,11 +301,12 @@ def models():
 def links():
     """Check that each organization in organizations.json still answers at its address."""
     import re
+    import urllib.error
     import urllib.request
     orgs = json.loads((Path(__file__).resolve().parent / "organizations.json").read_text(encoding="utf-8"))
-    checked = []
+    checked, failed = [], []
     for org in orgs:
-        ok, title = False, ""
+        ok, title, why = False, "", ""
         try:
             req = urllib.request.Request(org["url"], headers={"User-Agent": "Mozilla/5.0 (compatible; myo-corpus/0.1)"})
             with urllib.request.urlopen(req, timeout=30) as resp:
@@ -306,22 +314,44 @@ def links():
             found = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
             title = " ".join(found.group(1).split()) if found else ""
             ok = org["expect"].lower() in page.lower()
+            why = "" if ok else "answered without %r" % org["expect"]
+        except urllib.error.HTTPError as err:
+            # The server answered, with an error.
+            title = why = "answered with HTTP %d" % err.code
         except Exception as err:
-            title = "not reached: %s" % str(err)[:60]
+            title = why = "not reached: %s" % str(err)[:60]
         checked.append(dict(org, ok=ok, page_title=title[:120], checked=now()[:10]))
+        if why:
+            # Each one that failed is named, with why: a count alone does not say which link to look at.
+            failed.append("%s (%s)" % (org["name"], why))
         time.sleep(0.5)
+    if not any(o["ok"] for o in checked):
+        # Every address failing at once is this machine's network, not the organizations.
+        raise RuntimeError("links: no organization answered, so the last check is kept")
     write_json(CATALOG / "organizations.json", checked)
-    log("links: %d of %d organizations answered and matched" % (sum(o["ok"] for o in checked), len(checked)))
+    log("links: %d of %d organizations answered and matched%s"
+        % (sum(o["ok"] for o in checked), len(checked), "; not: " + "; ".join(failed) if failed else ""))
 
 
 STEPS = {"grants": grants, "geo": geo, "codes": codes, "s2": s2, "openalex": openalex_skin,
          "models": models, "links": links}
+# The last line extras.py prints starts with this, then names the steps that failed, or "none".
+RESULT = "extras failed:"
 
-if __name__ == "__main__":
-    wanted = sys.argv[1:] or list(STEPS)
-    for name in wanted:
+
+def main(names: list[str]) -> list[str]:
+    """Run the named steps. Returns the names of those that failed."""
+    failed = []
+    for name in names:
         try:
             STEPS[name]()
         except Exception:
+            failed.append(name)
             log("%s FAILED:\n%s" % (name, traceback.format_exc(limit=2)))
         time.sleep(1)
+    log("%s %s" % (RESULT, " ".join(failed) or "none"))
+    return failed
+
+
+if __name__ == "__main__":
+    sys.exit(1 if main(sys.argv[1:] or list(STEPS)) else 0)

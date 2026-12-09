@@ -1,6 +1,6 @@
 [
   {
-    "checked": "2026-11-11",
+    "checked": "2026-12-09",
     "expect": "curemec",
     "group": "This disease",
     "name": "cureMEC: The Myoepithelial Carcinoma Project",
@@ -10,7 +10,7 @@
     "what": "The patient-driven research project for this disease. Research, biospecimens and support."
   },
   {
-    "checked": "2026-11-11",
+    "checked": "2026-12-09",
     "expect": "rare cancer",
     "group": "Rare cancers",
     "name": "Rare Cancer Research Foundation",
@@ -20,7 +20,7 @@
     "what": "Funds rare cancer research and runs tissue donation programs. A named collaborator of cureMEC."
   },
   {
-    "checked": "2026-11-11",
+    "checked": "2026-12-09",
     "expect": "rare tumor",
     "group": "Rare cancers",
     "name": "NCI MyPART: Pediatric and Adult Rare Tumor Network",
@@ -30,7 +30,7 @@
     "what": "A U.S. National Cancer Institute network that studies rare tumors and sees patients."
   },
   {
-    "checked": "2026-11-11",
+    "checked": "2026-12-09",
     "expect": "rare",
     "group": "Rare cancers",
     "name": "National Organization for Rare Disorders (NORD)",
@@ -40,7 +40,7 @@
     "what": "Information, patient assistance programs and advocacy for rare diseases in the United States."
   },
   {
-    "checked": "2026-11-11",
+    "checked": "2026-12-09",
     "expect": "rare diseases",
     "group": "Rare cancers",
     "name": "Genetic and Rare Diseases Information Center (GARD)",
@@ -50,7 +50,7 @@
     "what": "A U.S. National Institutes of Health information service on rare diseases."
   },
   {
-    "checked": "2026-11-11",
+    "checked": "2026-12-09",
     "expect": "sarcoma",
     "group": "Soft tissue",
     "name": "Sarcoma Foundation of America",
@@ -60,7 +60,7 @@
     "what": "Research funding and patient resources for sarcoma. Soft-tissue myoepithelial carcinoma is treated at sarcoma centers."
   },
   {
-    "checked": "2026-11-11",
+    "checked": "2026-12-09",
     "expect": "sarcoma",
     "group": "Soft tissue",
     "name": "Sarcoma UK",
@@ -70,7 +70,7 @@
     "what": "Information, a support line and research funding for sarcoma in the United Kingdom."
   },
   {
-    "checked": "2026-11-11",
+    "checked": "2026-12-09",
     "expect": "salivary",
     "group": "Salivary glands",
     "name": "Salivary Gland Cancer UK",
@@ -80,7 +80,7 @@
     "what": "A charity for people with salivary gland cancers, including the rarer types."
   },
   {
-    "checked": "2026-11-11",
+    "checked": "2026-12-09",
     "expect": "head",
     "group": "Salivary glands",
     "name": "Head and Neck Cancer Alliance",
@@ -90,7 +90,7 @@
     "what": "Support, education and advocacy for head and neck cancers in the United States."
   },
   {
-    "checked": "2026-11-11",
+    "checked": "2026-12-09",
     "expect": "nci",
     "group": "General cancer support",
     "name": "National Cancer Institute: contact and information service",
@@ -100,7 +100,7 @@
     "what": "Cancer information specialists by phone, chat and email."
   },
   {
-    "checked": "2026-11-11",
+    "checked": "2026-12-09",
     "expect": "cancer",
     "group": "General cancer support",
     "name": "CancerCare",
@@ -110,7 +110,7 @@
     "what": "Free counseling, support groups and financial help from oncology social workers."
   },
   {
-    "checked": "2026-11-11",
+    "checked": "2026-12-09",
     "expect": "triage",
     "group": "General cancer support",
     "name": "Triage Cancer",
@@ -120,7 +120,7 @@
     "what": "Help with insurance, employment and money after a cancer diagnosis."
   },
   {
-    "checked": "2026-11-11",
+    "checked": "2026-12-09",
     "expect": "macmillan",
     "group": "General cancer support",
     "name": "Macmillan Cancer Support",
@@ -130,7 +130,7 @@
     "what": "Information, a support line and financial guidance in the United Kingdom."
   },
   {
-    "checked": "2026-11-11",
+    "checked": "2026-12-09",
     "expect": "988",
     "group": "In a crisis",
     "name": "988 Suicide and Crisis Lifeline",

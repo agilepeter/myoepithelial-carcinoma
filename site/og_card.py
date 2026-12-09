@@ -9,11 +9,14 @@ The result is site/static/<OG_IMAGE>, the file named in site/content.py.
 Run it when the headline numbers change. Give the image a new file name each
 time (change OG_IMAGE in site/content.py first): staas.fund tells browsers to
 keep a PNG for seven days, so a changed image under an old name is not seen.
+It also writes site/og_card.json, the numbers the image was drawn with, so a
+refresh of the catalog can say when the image no longer matches it.
 
 This is the one script in the repository that needs something installed:
 Google Chrome. Everything else is the standard library.
 """
 
+import json
 import shutil
 import subprocess
 import sys
@@ -24,6 +27,10 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 import build as B  # noqa: E402
+
+# The numbers the card prints, kept in NUMBERS each time the image is drawn.
+DRAWN = ("n_core", "n_cases", "year_min", "year_max")
+NUMBERS = HERE / "og_card.json"
 
 CHROME = [
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
@@ -63,6 +70,11 @@ CARD = """<!DOCTYPE html>
 """
 
 
+def drawn(ctx: dict) -> dict:
+    """The numbers the card prints, as build.headline() counts them, before they are formatted."""
+    return {key: ctx["headline"][key] for key in DRAWN}
+
+
 def find_chrome():
     for candidate in CHROME:
         path = candidate if Path(candidate).is_file() else shutil.which(candidate)
@@ -87,6 +99,7 @@ def main():
     if (width, height) != (1200, 630):
         raise SystemExit("the image came out %d by %d, not 1200 by 630" % (width, height))
     target.write_bytes(data)
+    NUMBERS.write_text(json.dumps(drawn(ctx), indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print("wrote %s (%d KB). Rebuild so the pages carry it: python site/build.py" % (target.relative_to(HERE.parent), len(data) // 1024))
 
 

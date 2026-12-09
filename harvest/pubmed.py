@@ -35,8 +35,11 @@ def download():
         )
         payloads.append(fetch(url))
         log("  fetched %d-%d" % (start + 1, min(start + BATCH, count)))
+    # "count" is what the search said matched; "downloaded" the records the batches hold. Counted before
+    # the old batches are replaced, so a batch that is not valid XML stops here with them still in place.
+    downloaded = sum(len(ET.fromstring(p)) for p in payloads)
     replace_batches(OUT, "batch_*.xml.gz", payloads, "batch_%04d.xml.gz")
-    write_json(OUT / "query.json", {"query": PUBMED_QUERY, "count": count, "fetched_at": now()})
+    write_json(OUT / "query.json", {"query": PUBMED_QUERY, "count": count, "downloaded": downloaded, "fetched_at": now()})
 
 
 def _text(el):

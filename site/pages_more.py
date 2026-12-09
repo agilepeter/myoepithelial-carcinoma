@@ -10,6 +10,7 @@ import json
 import re
 
 import pages as PG
+import reading  # harvest/reading.py: which registry statuses count as open, and which trials a reader is given
 
 RESPONSE_ORDER = ["complete response", "partial response", "stable disease", "no recurrence after adjuvant treatment",
                   "mixed across patients", "progression", "not stated"]
@@ -31,12 +32,61 @@ def source_link(B, S, ident):
         label = "%s %s" % ((p["authors"] or ["Source"])[0].split(" ")[0], p["year"] or "")
         return '<a href="%s" rel="noopener">%s</a>' % (B.esc(url), B.esc(label.strip())) if url else B.esc(label)
     if str(ident).startswith("NCT"):
+        trial = S["trials_by_id"].get(ident)
+        ident = trial["nct_id"] if trial else ident
         return '<a href="https://clinicaltrials.gov/study/%s" rel="noopener">%s</a>' % (ident, ident)
     return B.esc(str(ident))
 
 
+def reported_treatment(r: dict) -> bool:
+    """A treatment reading this page lists: a regimen given for this disease."""
+    return bool(r.get("regimen") and r.get("is_myoepithelial_carcinoma"))
+
+
+def trial_readings(trials_by_id: dict, readings: list[dict]) -> dict:
+    """Each trial's eligibility reading under the trial's current id. trials_by_id: identity.lookup(trials,
+    "nct_id"). A reading saved under an id the registry has since merged into another trial belongs to the
+    survivor; of two readings of one trial, the later is kept."""
+    read = {}
+    for r in readings:
+        trial = trials_by_id.get(r.get("nct_id"))
+        read[trial["nct_id"] if trial else r.get("nct_id")] = r
+    return read
+
+
+def headed(read: dict) -> dict:
+    """The readings the trials page has a heading for, by trial id. read: trial_readings()."""
+    keys = {key for key, _ in ACCEPT_ORDER}
+    return {nct: r for nct, r in read.items() if r.get("accepts") in keys}
+
+
+def listed(trials_by_id: dict, read: dict, live: set[str]) -> list[tuple[dict, dict]]:
+    """(trial, reading) for each trial the trials page lists: a trial in the catalog, still open
+    (reading.is_open), whose reading it has a heading for. read: trial_readings(). A trial is read while it
+    is open; after that its status may stop being an open one, or the registry may stop returning it, and
+    from then on the page does not call it open."""
+    return [(trials_by_id[nct], r) for nct, r in headed(read).items()
+            if nct in trials_by_id and reading.is_open(trials_by_id[nct], live)]
+
+
+def split_trials(read: dict, trials: dict, live: set[str]) -> tuple[list[dict], list[str], list[dict], int]:
+    """(listed, closed_since_reading, unread_naming_disease, unread_others).
+    listed: read, status in live, no last_returned. closed_since_reading: NCT ids of read trials that
+    were listable and no longer are: their status is no longer an open one (which may be UNKNOWN, not a
+    closure), or the registry no longer returns them. unread_naming_disease: open interventional trials
+    that name the disease and have no reading. unread_others: how many other open interventional trials
+    are unread.
+    read: trial_readings(); trials: identity.lookup(trials, "nct_id"); live: reading.LIVE."""
+    shown = [t for t, _ in listed(trials, read, live)]
+    left = sorted(nct for nct in headed(read) if nct in trials and not reading.is_open(trials[nct], live))
+    distinct = {t["nct_id"]: t for t in trials.values()}.values()
+    unread = [t for t in reading.open_trials(distinct, live) if t["nct_id"] not in read]
+    naming = sorted((t for t in unread if t["names_myoepithelial"]), key=lambda t: t["nct_id"])
+    return shown, left, naming, len(unread) - len(naming)
+
+
 def treatments_page(B, S):
-    rows = [r for r in S.get("treatments") or [] if r.get("regimen") and r.get("is_myoepithelial_carcinoma")]
+    rows = [r for r in S.get("treatments") or [] if reported_treatment(r)]
     if not rows:
         return None
     rows.sort(key=lambda r: (RESPONSE_ORDER.index(r["response"]) if r.get("response") in RESPONSE_ORDER else 9, -(int(r.get("year") or 0))))
@@ -51,13 +101,13 @@ def treatments_page(B, S):
     responded = [r for r in rows if r.get("response") in ("complete response", "partial response")]
     sections = [("about", "What this is", """
 <p>Every drug treatment for myoepithelial carcinoma that a paper abstract or trial record in the catalog describes
-being given to a patient, with what the abstract says happened[[catalog]]. %s reports, %s of them with a complete
-or partial response.</p>
+being given to a patient, with what the abstract says happened[[catalog]]. The abstracts and records were read by a
+model on %s[[catalog]]. %s reports, %s of them with a complete or partial response.</p>
 <div class="callout"><strong>Read this first.</strong> These are single patients and small groups, read from abstracts
 by a model and not yet checked by a clinician. A response in one patient does not show that a drug works, and
 reports of failure are published less often than reports of success. There is no established standard drug
 treatment for this disease[[curemec2026]]. Take the table to your oncologist; do not act on it alone.</div>%s"""
-                 % (B.num(len(rows)), B.num(len(responded)),
+                 % (B.reading_date(S["reading_log"], "drugs"), B.num(len(rows)), B.num(len(responded)),
                     PG.stat_row([(B.num(len(rows)), "treatment reports"), (B.num(len({r["id"] for r in rows})), "papers and trials"),
                                  (B.num(len(responded)), "complete or partial responses reported"),
                                  (B.num(sum(1 for r in rows if r.get("population") == "child")), "in children")])))]
@@ -81,35 +131,68 @@ treatment for this disease[[curemec2026]]. Take the table to your oncologist; do
                      "What has been tried, in whom, and what the reports say happened.", sections)
 
 
+def count_words(B, n: int, one: str, many: str) -> str:
+    """"one trial", "two trials", "21 trials"."""
+    return "%s %s" % (B.number_word(n), one if n == 1 else many)
+
+
+def registry_cells(B, t):
+    """Registry ID, title, phase, status and countries: what the registry record itself says."""
+    return ['<td class="num"><a href="%s" rel="noopener">%s</a></td>' % (B.esc(t["url"]), t["nct_id"]),
+            "<td>%s</td>" % B.esc(t["title"]),
+            "<td>%s</td>" % B.esc(", ".join(x.replace("PHASE", "Phase ") for x in t["phases"]) or ""),
+            '<td><span class="pill%s">%s</span></td>' % (" live" if t["status"] == "RECRUITING" else "",
+                                                          B.esc(B.trial_status(t))),
+            "<td>%s</td>" % B.esc(", ".join(t["countries"][:4]) + (" and others" if len(t["countries"]) > 4 else ""))]
+
+
 def trials_page(B, S):
-    read = {r.get("nct_id"): r for r in S.get("trials_read") or []}
+    trials = S["trials_by_id"]
+    read = trial_readings(trials, S.get("trials_read") or [])
     if not read:
         return None
-    trials = {t["nct_id"]: t for t in S["trials"]}
+    shown, left, unread, others = split_trials(read, trials, reading.LIVE)
+    links = ['<a href="%s" rel="noopener">%s</a>' % (B.esc(trials[n]["url"]), B.esc(n)) for n in left]
+    # One sentence for both ways a read trial leaves the list: its status is no longer an open one (completed,
+    # terminated, withdrawn, unknown and the rest), or the registry search no longer returns it, and then its last
+    # known status may still be an open one. The registry is never said to have closed a trial: an unknown status
+    # is not a closure.
+    left_note = ("<p>Since that reading, the registry no longer lists %s as open or no longer returns %s in its search, "
+                 "and %s left out: %s[[ctgov]].</p>"
+                 % (B.number_word(len(left)) + " of these trials", "it" if len(left) == 1 else "them",
+                    "it is" if len(left) == 1 else "they are",
+                    links[0] if len(links) == 1 else ", ".join(links[:-1]) + " and " + links[-1])) if left else ""
+    others_note = ("<p>%s in the registry search %s not been read yet and %s not listed[[ctgov]].</p>"
+                   % (count_words(B, others, "other open treatment trial", "other open treatment trials").capitalize(),
+                      "has" if others == 1 else "have", "is" if others == 1 else "are")) if others else ""
     sections = [("about", "How to use this", """
 <p>These are open treatment trials from ClinicalTrials.gov whose records suggest a patient with myoepithelial
-carcinoma might be eligible[[ctgov]]. %d open trials were read. The ones limited to other tumor types are left out.</p>
+carcinoma might be eligible[[ctgov]]. %d open trials were read by a model on %s[[catalog]]. The ones limited to other
+tumor types are left out.</p>%s%s
 <div class="callout"><strong>This is a list of questions, not of places.</strong> Eligibility was judged by a model from
 the first part of each record's criteria and has not been checked by a clinician or with the trial. Only the trial
-team can say whether a particular patient qualifies. Status changes: check the registry link.</div>""" % len(read))]
-    shown = 0
+team can say whether a particular patient qualifies. Status changes: check the registry link.</div>"""
+                 % (len(read), B.reading_date(S["reading_log"], "trials"), left_note, others_note))]
+    on_page = [(t, read[t["nct_id"]]) for t in shown]
     for key, heading in ACCEPT_ORDER:
-        chosen = [r for r in read.values() if r.get("accepts") == key and r.get("nct_id") in trials]
+        chosen = [(t, r) for t, r in on_page if r.get("accepts") == key]
         if not chosen:
             continue
-        chosen.sort(key=lambda r: (trials[r["nct_id"]]["status"] != "RECRUITING", r["nct_id"]))
-        shown += len(chosen)
+        chosen.sort(key=lambda tr: (tr[0]["status"] != "RECRUITING", tr[0]["nct_id"]))
         body = PG.table(["Registry ID", "Trial", "Phase", "Status", "Where", "Treatment", "Why it is listed"], [
-            ('<td class="num"><a href="%s" rel="noopener">%s</a></td>' % (B.esc(trials[r["nct_id"]]["url"]), r["nct_id"]),
-             "<td>%s</td>" % B.esc(trials[r["nct_id"]]["title"]),
-             "<td>%s</td>" % B.esc(", ".join(x.replace("PHASE", "Phase ") for x in trials[r["nct_id"]]["phases"]) or ""),
-             '<td><span class="pill%s">%s</span></td>' % (" live" if trials[r["nct_id"]]["status"] == "RECRUITING" else "",
-                                                           B.esc(trials[r["nct_id"]]["status"].replace("_", " ").capitalize())),
-             "<td>%s</td>" % B.esc(", ".join(trials[r["nct_id"]]["countries"][:4]) + (" and others" if len(trials[r["nct_id"]]["countries"]) > 4 else "")),
-             "<td>%s</td>" % B.esc(r.get("treatment") or ""),
-             "<td>%s%s</td>" % (B.esc(r.get("basis") or ""), " Needs: %s." % B.esc(r["biomarker_required"]) if r.get("biomarker_required") else ""))
-            for r in chosen])
+            registry_cells(B, t) + [
+                "<td>%s</td>" % B.esc(r.get("treatment") or ""),
+                "<td>%s%s</td>" % (B.esc(r.get("basis") or ""), " Needs: %s." % B.esc(r["biomarker_required"]) if r.get("biomarker_required") else "")]
+            for t, r in chosen])
         sections.append((re.sub(r"[^a-z]+", "-", key).strip("-"), heading, body))
+    if unread:
+        one = len(unread) == 1
+        sections.append(("not-yet-read", "Added since the last reading, not yet read", """
+<p>%s myoepithelial carcinoma and %s not in the last reading[[ctgov]]. %s not been read yet, so only what the registry
+says is shown[[catalog]].</p>%s""" % ("This open treatment trial names" if one else "These open treatment trials name",
+                                       "was" if one else "were", "Its record has" if one else "Their records have",
+                                       PG.table(["Registry ID", "Trial", "Phase", "Status", "Where"],
+                                                [registry_cells(B, t) for t in unread]))))
     sections.append(("ask", "What to ask", """
 <ul class="plain-list">
 <li>Does this trial accept myoepithelial carcinoma, and has it enrolled anyone with it?</li>
@@ -120,7 +203,8 @@ team can say whether a particular patient qualifies. Status changes: check the r
     return PG.render(B, S, "trials", "Myoepithelial Carcinoma Clinical Trials: Open Trials to Ask About",
                      "Open clinical trials that a patient with myoepithelial carcinoma could ask about: trials naming the "
                      "disease, rare-tumor and salivary gland trials, and marker-based trials.",
-                     "Trials", "Trials to ask about", "%d open trials whose records leave room for this diagnosis." % shown, sections)
+                     "Trials", "Trials to ask about", "%d open trial%s whose records leave room for this diagnosis."
+                     % (len(shown), "" if len(shown) == 1 else "s"), sections)
 
 
 def recurrence_page(B, S):
@@ -193,10 +277,13 @@ def pathology_page(B, S):
     looks = [x for x in S.get("lookalikes") or [] if x.get("lookalike")]
     if not stains and not looks:
         return None
+    dates = [B.reading_date(S["reading_log"], kind) for kind, rows in (("stains", stains), ("lookalikes", looks)) if rows]
+    when = (" on %s" % dates[0] if len(set(dates)) == 1
+            else ", the stains on %s and the look-alikes on %s," % tuple(dates))
     sections = [("about", "For pathologists", """
 <p>Two tables built from the abstracts of the published series: how often each immunostain is positive, and which
-tumors the disease is confused with[[catalog]]. They were extracted by a model and have not been checked by a
-pathologist. Each row links to its sources.</p>""")]
+tumors the disease is confused with[[catalog]]. They were extracted by a model%s and have not been checked by a
+pathologist[[catalog]]. Each row links to its sources.</p>""" % when)]
     pooled = collections.OrderedDict()
     for s in stains:
         if s.get("tumor_group") != "myoepithelial carcinoma":
@@ -271,7 +358,8 @@ def search_page(B, S):
             entries.append(["Case", " · ".join(x for x in (PG.describe_case(c), c["site"], c["country"]) if x),
                             "%s (%s)" % ((c["title"] or "")[:120], c["year"] or ""), url])
     for t in S["trials"]:
-        entries.append(["Trial", t["title"], "%s · %s" % (t["nct_id"], t["status"].replace("_", " ").lower()), t["url"]])
+        status = B.trial_status(t)
+        entries.append(["Trial", t["title"], "%s · %s" % (t["nct_id"], status[:1].lower() + status[1:]), t["url"]])
     for p in S["directory"]:
         url = B.paper_url(p)
         if url:
@@ -374,7 +462,8 @@ def essentials_pages(B, S):
              B.esc(t["h_questions"]), questions, B.esc(t["h_numbers"]), B.esc(t["numbers"]), B.esc(t["full_link"]))
         out = B.OUT / code
         out.mkdir(parents=True, exist_ok=True)
-        page = B.PAGE.format(head=head, nav=B.nav("../"), main=main, footer=B.footer(S["ctx"]), script="../static/app.js")
+        page = B.shell(S["ctx"], stale=B.stale_note(S["ctx"]["records_date"], t, lang), head=head, nav=B.nav("../"),
+                       main=main, footer=B.footer(S["ctx"]), script="../static/app.js")
         (out / "index.html").write_text(page.replace('<html lang="en">', '<html lang="%s">' % lang), encoding="utf-8", newline="\n")
         urls.append(url)
     return urls

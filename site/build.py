@@ -19,18 +19,27 @@ import datetime
 import html
 import io
 import json
+import os
 import re
 import shutil
 import sys
+import urllib.parse
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+# Before site-packages, so a package of the same name installed some day cannot stand in for identity.py.
+sys.path.insert(1, str(HERE.parent / "harvest"))
 
 import content as C  # noqa: E402
+import content_pages as P  # noqa: E402
+import identity  # noqa: E402
+import reading  # noqa: E402
 
 ROOT = HERE.parent
 CATALOG = ROOT / "data" / "catalog"
+# The readers' outputs and the log of reading passes, which dates each page built from a reading.
+READ = ROOT / "data" / "read"
 FULLTEXT = ROOT / "data" / "fulltext"
 DIST = HERE / "dist"
 SLUG = "myoepithelial-carcinoma"
@@ -52,7 +61,6 @@ LANG_NAMES = {
 }
 # Surnames too common to count by "Surname Initial" without merging people.
 COMMON_SURNAMES = {"Zhang", "Wang", "Li", "Chen", "Liu", "Yang", "Kim", "Lee", "Xu", "Wu", "Zhao", "Huang", "Zhou", "Lin", "Park"}
-LIVE_STATUS = {"RECRUITING", "NOT_YET_RECRUITING", "ACTIVE_NOT_RECRUITING", "ENROLLING_BY_INVITATION"}
 # Marker positivity in 101 soft-tissue myoepithelial tumours (Hornick and Fletcher 2003).
 MARKERS = [("Keratins", 93), ("S-100 protein", 87), ("Calponin", 86), ("EMA", 63),
            ("GFAP", 46), ("Smooth muscle actin", 36), ("p63", 23), ("Desmin", 14)]
@@ -277,10 +285,21 @@ def people_grid(alive):
     return '<svg viewBox="0 0 140 140" role="img" aria-label="%d of 100 people alive">%s</svg>' % (alive, dots)
 
 
+def headline(papers: list[dict], cases: list[dict]) -> dict:
+    """The numbers the share image prints: works that name the disease, published patient reports, and
+    the first and last year of the works that name it. harvest/refresh.py compares them with the image."""
+    core = [p for p in papers if p["tier"] == "core"]
+    years = [p["year"] for p in core if p["year"]]
+    return {"n_core": len(core), "n_cases": len(cases), "year_min": min(years, default=None), "year_max": max(years, default=None)}
+
+
 def build():
     papers = read_jsonl(CATALOG / "papers.jsonl")
     trials = read_jsonl(CATALOG / "trials.jsonl")
-    by_id = {p["id"]: p for p in papers}
+    # A work a later harvest found under a new id, or a trial the registry merged into another, is
+    # still found under the old id, so a source in REFS or a reading saved under it keeps pointing at it.
+    by_id = identity.lookup(papers)
+    trials_by_id = identity.lookup(trials, "nct_id")
     grants = read_jsonl(CATALOG / "grants.jsonl")
     datasets = read_jsonl(CATALOG / "datasets.jsonl")
     terminology = json.loads((CATALOG / "terminology.json").read_text(encoding="utf-8"))
@@ -297,16 +316,19 @@ def build():
     treatments, trials_read = optional("treatments.jsonl"), optional("trials_read.jsonl")
     stains = [s for s in optional("stains.jsonl") if not str(s.get("id", "")).startswith("doi:10.3410/f.")]
     lookalikes, skin_cases, verification = optional("lookalikes.jsonl"), optional("skin_cases.jsonl"), optional("verification.jsonl")
-    have = {f.name[:-7] for f in FULLTEXT.glob("PMC*.xml.gz")}
-    if not have:
-        # The public copy of this repo carries no full text, only the list of which papers are held.
-        have = {r["pmcid"] for r in optional("fulltext_held.jsonl")}
-    today = datetime.date.today()
+    have = reading.held(FULLTEXT, CATALOG)
+    # None when the file is not there, so that a page that needs a reading date can say so.
+    reading_log = reading.reading_log(READ) if (READ / reading.READING_LOG).exists() else None
+    iso = content_date(harvest_log, P.CHANGES, reading_log)
 
     core = [p for p in papers if p["tier"] == "core"]
     titled = [p for p in core if p["named_in_title"] and not p["is_animal"]]
     focus = [p for p in papers if p["focus"] == "primary"]
     named_trials = [t for t in trials if t["names_myoepithelial"]]
+    # What ClinicalTrials.gov holds is what its search still returns. A trial it no longer returns stays in
+    # the catalog and in the table, dated, and the paragraph above the table says so.
+    kept_trials = [t for t in named_trials if t.get("last_returned")]
+    n_named_now = len(named_trials) - len(kept_trials)
 
     langs = collections.Counter()
     for p in core:
@@ -315,7 +337,8 @@ def build():
             if code in LANG_NAMES:
                 langs[code] += 1
     by_year = collections.Counter(p["year"] for p in core if p["year"])
-    year_max = max(by_year)
+    numbers = headline(papers, cases)
+    year_max = numbers["year_max"]
     n_case = sum(p["is_case_report"] for p in core)
     n_review = sum(1 for p in core if p["is_review"] and not p["is_case_report"])
     core_ft = sum(1 for p in core if p["pmcid"] in have)
@@ -323,23 +346,34 @@ def build():
     core_closed = len(core) - core_ft - core_oa
 
     ctx = {
-        "n_total": num(len(papers)), "n_core": num(len(core)), "n_title": num(len(titled)),
+        "n_total": num(len(papers)), "n_core": num(numbers["n_core"]), "n_title": num(len(titled)),
         "n_case_reports": num(n_case), "pct_case_reports": round(100.0 * n_case / len(core)),
         "n_langs": len(langs), "n_nonenglish": sum(n for c, n in langs.items() if c != "en"),
         "n_fulltext": num(len(have)), "n_skin": num(len(focus)),
-        "n_trials": num(len(trials)), "n_trials_named": len(named_trials),
+        "n_trials": num(len(trials)),
+        "n_trials_named_records": "%d record%s" % (n_named_now, "" if n_named_now == 1 else "s"),
+        "named_records_verb": "mentions" if n_named_now == 1 else "mention",
+        "trials_kept": "" if not kept_trials else (
+            " The table also lists one record the registry no longer returns, with the date the registry last returned "
+            "it[[ctgov]]." if len(kept_trials) == 1 else
+            " The table also lists %s records the registry no longer returns, each with the date the registry last "
+            "returned it[[ctgov]]." % number_word(len(kept_trials))),
+        "trials_dated": ", unless a row gives its own date" if kept_trials else "",
         "n_trials_other": num(len(trials) - len(named_trials)),
-        "year_min": min(by_year), "year_max": year_max,
-        "build_date": "%d %s %d" % (today.day, today.strftime("%B"), today.year),
+        "year_min": numbers["year_min"], "year_max": year_max, "headline": numbers,
+        "updated_date": long_date(iso),
         # When the records were last downloaded, from the harvest log. Not the day of this build.
         "harvest_date": long_date(max(h["date"] for h in harvest_log)), "check_date": C.SOURCE_CHECK_DATE,
+        # The same day as written into every page for its script: the line for when updates stop.
+        "records_date": max(h["date"] for h in harvest_log),
         "post_url": C.POST_URL, "post2_url": C.POST2_URL, "contact_url": C.CONTACT_URL,
         "base_url": C.BASE_URL, "repo_url": C.REPO_URL, "repo_label": C.REPO_LABEL,
         "license_url": C.DATA_LICENSE_URL, "license_name": C.DATA_LICENSE, "license_short": C.DATA_LICENSE_SHORT,
+        "text_license_url": C.TEXT_LICENSE_URL, "text_license_name": C.TEXT_LICENSE,
         "n_datasets": len(datasets), "n_datasets_named": sum(d["names_disease"] for d in datasets),
         "n_grant_projects": len({g["core_project_num"] for g in grants}),
         "n_core_ft": num(core_ft), "n_core_oa": num(core_oa), "n_core_closed": num(core_closed),
-        "n_cases": num(len(cases)), "n_centers": num(sum(1 for i in centers["institutions"] if i["papers"] >= 3)),
+        "n_cases": num(numbers["n_cases"]), "n_centers": num(sum(1 for i in centers["institutions"] if i["papers"] >= 3)),
         "n_orgs": sum(1 for o in orgs if o["ok"]),
     }
     refs = References(by_id, ctx)
@@ -388,15 +422,16 @@ def build():
     comp["bars_authors"] = bars(author_counts.most_common(10), label="Papers per author")
 
     trial_rows = []
-    for t in sorted(named_trials, key=lambda t: (t["status"] not in LIVE_STATUS, t["nct_id"])):
-        status = t["status"].replace("_", " ").capitalize()
+    for t in sorted(named_trials, key=lambda t: (not reading.is_open(t), t["nct_id"])):
+        # A dated status is a sentence, set as plain text so it wraps; a status the registry gives now is a label.
+        status = esc(trial_status(t)) if t.get("last_returned") else '<span class="pill%s">%s</span>' % (
+            " live" if reading.is_open(t) else "", esc(trial_status(t)))
         phase = ", ".join(x.replace("PHASE", "Phase ").replace("EARLY_", "Early ") for x in t["phases"]) or t["study_type"].replace("_", " ").capitalize()
         phase = "Not applicable" if phase == "NA" else phase
         trial_rows.append(
             '<tr><td class="num"><a href="%s" rel="noopener">%s</a></td><td>%s</td><td>%s</td>'
-            '<td><span class="pill%s">%s</span></td><td>%s</td></tr>'
-            % (esc(t["url"]), t["nct_id"], esc(t["title"]), esc(phase),
-               " live" if t["status"] in LIVE_STATUS else "", esc(status), esc(t["sponsor"])))
+            '<td>%s</td><td>%s</td></tr>'
+            % (esc(t["url"]), t["nct_id"], esc(t["title"]), esc(phase), status, esc(t["sponsor"])))
     comp["trials_table"] = (
         '<div class="table-wrap"><table class="data-table"><thead><tr><th>Registry ID</th><th>Trial</th><th>Phase</th>'
         '<th>Status</th><th>Sponsor</th></tr></thead><tbody>%s</tbody></table></div>' % "\n".join(trial_rows))
@@ -547,12 +582,11 @@ def build():
     ctx["n_last"] = len(C.SECTIONS) + 1
 
     description = C.DESCRIPTION.format(**ctx)
-    iso = today.isoformat()
     ld = [
         {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": C.TITLE, "url": C.BASE_URL,
          "description": description, "inLanguage": "en", "datePublished": C.FIRST_PUBLISHED, "dateModified": iso,
          "author": {"@type": "Person", "name": C.AUTHOR, "url": C.AUTHOR_URL, "sameAs": C.AUTHOR_PROFILES},
-         "publisher": {"@type": "Organization", "name": C.SITE_NAME, "url": C.BASE_URL.split("/" + SLUG)[0] + "/"},
+         "publisher": {"@type": "Organization", "name": C.SITE_NAME, "url": site_root(C.BASE_URL)},
          "audience": {"@type": "MedicalAudience", "audienceType": "Patient"}, "isAccessibleForFree": True,
          "publishingPrinciples": C.ABOUT_URL,
          "about": {"@type": "MedicalCondition", "@id": C.BASE_URL + "#condition", "name": "Myoepithelial carcinoma",
@@ -579,11 +613,12 @@ def build():
          "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": C.BASE_URL + "data/papers.json"},
                           {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": C.BASE_URL + "data/papers.csv"}]},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": C.SITE_NAME, "item": C.BASE_URL.split("/" + SLUG)[0] + "/"},
+            {"@type": "ListItem", "position": 1, "name": C.SITE_NAME, "item": site_root(C.BASE_URL)},
             {"@type": "ListItem", "position": 2, "name": "Myoepithelial carcinoma", "item": C.BASE_URL}]},
     ]
 
-    index = PAGE.format(
+    index = shell(
+        ctx,
         head=head(C.TITLE, description, C.BASE_URL, ld, "", iso),
         nav=nav(""),
         main="""
@@ -594,7 +629,7 @@ def build():
   <div class="lead-grid">
     <div class="lead-text">
       <p class="standfirst">{hero_sub}</p>
-      <p class="meta-line">Compiled by <a href="#why">Peter Saddington</a>, a patient. Updated {build_date}.
+      <p class="meta-line">Compiled by <a href="#why">Peter Saddington</a>, a patient. Updated {updated_date}.
       {n_refs} numbered sources. Not medical advice.</p>
       <p class="meta-line open-note"><strong>Open sources only.</strong> Gathered from free public sources. No paywalled
       article was accessed, so {n_core_closed} of the {n_core} papers are known here by title and abstract alone.
@@ -683,7 +718,8 @@ def build():
             {"@type": "ListItem", "position": 1, "name": "Myoepithelial carcinoma", "item": C.BASE_URL},
             {"@type": "ListItem", "position": 2, "name": "Papers", "item": C.BASE_URL + "papers/"}]},
     ]
-    papers_page = PAGE.format(
+    papers_page = shell(
+        ctx,
         head=head(dir_title, dir_desc, C.BASE_URL + "papers/", dir_ld, "../", iso),
         nav=nav("../"),
         main="""
@@ -741,9 +777,10 @@ def build():
     extra_urls = pages.build_all(sys.modules[__name__], {
         "by_id": by_id, "ctx": ctx, "iso": iso, "core": core, "have": have, "comp": comp, "cases": cases,
         "centers": centers, "models": models, "orgs": orgs, "datasets": datasets,
-        "harvest_log": harvest_log, "first_seen": first_seen, "trials": trials, "directory": directory,
+        "harvest_log": harvest_log, "first_seen": first_seen, "trials": trials, "trials_by_id": trials_by_id,
+        "directory": directory,
         "treatments": treatments, "trials_read": trials_read, "stains": stains, "lookalikes": lookalikes,
-        "skin_cases": skin_cases, "verification": verification})
+        "skin_cases": skin_cases, "verification": verification, "reading_log": reading_log})
     (DIST / "robots.txt").write_text("User-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\n"
                                      % (C.BASE_URL.split(SLUG)[0]), encoding="utf-8", newline="\n")
     (DIST / "sitemap.xml").write_text(
@@ -759,14 +796,88 @@ def build():
     if leaked:
         raise SystemExit("email address in the built site, remove it at the source:\n  " + "\n  ".join(leaked[:20]))
     print("built %s: %d references, %d papers in directory, %d more pages, index %d KB, directory %d KB"
-          % (OUT.relative_to(ROOT), len(refs.order), len(directory), len(extra_urls), len(index) // 1024, len(papers_page) // 1024))
+          % (os.path.relpath(OUT, ROOT), len(refs.order), len(directory), len(extra_urls), len(index) // 1024, len(papers_page) // 1024))
     return ctx
+
+
+def site_root(base_url: str) -> str:
+    """The top of the host the pages live on, for the publisher in the structured data: https://staas.fund/
+    for https://staas.fund/myoepithelial-carcinoma/, and the same for any other address (MYO_BASE_URL)."""
+    parts = urllib.parse.urlsplit(base_url)
+    return "%s://%s/" % (parts.scheme, parts.netloc)
+
+
+def content_date(harvest_log: list[dict], changes: list[tuple], reading_log: list[dict] | None = None) -> str:
+    """ISO date: the latest of the newest harvest, the newest reading pass and the newest CHANGES entry.
+    Never the clock.
+
+    Only three things change what the pages say: a new download of the records, which adds a line
+    to the harvest log; a reading pass, which adds one to the reading log; and a change of substance,
+    which gets a dated entry in CHANGES. Each is an entry on the changes page, so "Updated" is never
+    older than one. This is the date shown as "Updated", the sitemap's lastmod and the structured
+    data's dateModified, so a rebuild on a later day writes the same bytes and claims no update that
+    did not happen."""
+    return max([h["date"] for h in harvest_log] + [e["date"] for e in reading_log or []] + [day for day, _ in changes])
+
+
+def trial_status(trial: dict) -> str:
+    """A trial's status as a reader sees it, the one wording for every page and file that shows it. The
+    registry's label ("Recruiting") while the registry search returns the trial. When it no longer does,
+    the label is only what the record last said, so it is dated: "Recruiting when the registry last
+    returned it, on 11 November 2026"."""
+    label = trial["status"].replace("_", " ").capitalize()
+    if trial.get("last_returned"):
+        return "%s when the registry last returned it, on %s" % (label, long_date(trial["last_returned"]))
+    return label
+
+
+def number_word(n: int) -> str:
+    """"one", "two", "21": the number in words up to twenty, as the About page has it."""
+    import pages
+    return pages.NUMBER_WORDS[n].lower() if n < len(pages.NUMBER_WORDS) else str(n)
+
+
+def reading_date(reading_log: list[dict] | None, kind: str) -> str:
+    """Long date of the latest pass that read this kind. reading_log: reading.reading_log(), or None when
+    the file is not there. A page built from a reading states when it was read, so a reading with no
+    pass in the log stops the build."""
+    if reading_log is None:
+        raise SystemExit("%s is not there, so the page built from the %s reading cannot say when it was read"
+                         % (READ / reading.READING_LOG, kind))
+    dates = [e["date"] for e in reading_log if (e.get("read") or {}).get(kind)]
+    if not dates:
+        raise SystemExit("no pass in data/read/%s read %s, so the page built from it cannot say when it was read"
+                         % (reading.READING_LOG, kind))
+    return long_date(max(dates))
 
 
 def long_date(iso_date):
     """2026-11-11 -> 11 November 2026."""
     d = datetime.date.fromisoformat(iso_date)
     return "%d %s %d" % (d.day, d.strftime("%B"), d.year)
+
+
+def stale_note(iso: str, t: dict | None = None, lang: str = "") -> str:
+    """The line for when updates stop, hidden: the page's script shows it once the records are old.
+
+    iso is the day of the newest download. t is a translated page's strings, whose "stale_note" says it
+    in that language, or None for English (C.STALE_NOTE). The date is written from the language's own
+    strings: {date} is the English long date; {day}, {month} and {year} are numbers, except that {month}
+    is a name from the language's "months" when it has them."""
+    d = datetime.date.fromisoformat(iso)
+    months = (t or {}).get("months")
+    text = (t["stale_note"] if t else C.STALE_NOTE).format(
+        date=long_date(iso), day=d.day, month=months[d.month - 1] if months else d.month, year=d.year,
+        repo_url=C.REPO_URL, repo_label=C.REPO_LABEL)
+    return '<p class="stale-note"%s hidden>%s</p>' % (' lang="%s"' % lang if lang else "", text)
+
+
+def shell(ctx: dict, stale: str = "", **parts) -> str:
+    """A page in the shell every page shares: PAGE with head, nav, main, footer and script, and on the
+    body the day of the newest download and the age past which the script shows the stale note. stale
+    is the note in the page's language; by default the English."""
+    return PAGE.format(records=ctx["records_date"], stale_after=C.STALE_AFTER_DAYS,
+                       stale=stale or stale_note(ctx["records_date"]), **parts)
 
 
 def head(title, description, url, ld, rel, iso):
@@ -846,11 +957,11 @@ def footer(ctx):
   <p>A personal, non-commercial project by <a href="{author_url}">{author}</a>: an attempt to gather every
   verifiable detail about myoepithelial carcinoma into one place. <a href="{about}">About this reference</a>.</p>
   <p>Built from open sources only. No paywalled article was accessed.</p>
-  <p>Not medical advice. Updated {build_date}. <a href="{changes}">Corrections and changes</a>.
+  <p>Not medical advice. Updated {updated_date}. <a href="{changes}">Corrections and changes</a>.
   <a href="{contact}">Contact</a>.</p>
   <p>Data free to reuse under <a href="{license_url}" rel="license">{license_short}</a>. Scripts and catalog:
   <a href="{repo_url}">{repo_label}</a>.</p>
-</div></footer>""".format(author=esc(C.AUTHOR), author_url=C.STORY_URL, contact=C.CONTACT_URL, build_date=ctx["build_date"],
+</div></footer>""".format(author=esc(C.AUTHOR), author_url=C.STORY_URL, contact=C.CONTACT_URL, updated_date=ctx["updated_date"],
                           license_url=C.DATA_LICENSE_URL, license_short=C.DATA_LICENSE_SHORT,
                           repo_url=C.REPO_URL, repo_label=C.REPO_LABEL, about=C.ABOUT_URL, changes=C.CHANGES_URL)
 
@@ -860,8 +971,9 @@ PAGE = """<!DOCTYPE html>
 <head>
 {head}
 </head>
-<body>
+<body data-records="{records}" data-stale-after="{stale_after}">
 {nav}
+{stale}
 <main>
 {main}
 </main>

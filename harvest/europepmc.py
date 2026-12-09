@@ -46,7 +46,8 @@ def download():
             break
         cursor = nxt
     replace_batches(OUT, "page_*.json.gz", payloads, "page_%04d.json.gz")
-    write_json(OUT / "query.json", {"query": EUROPEPMC_QUERY, "count": total, "fetched_at": now()})
+    # "count" is what Europe PMC said matched; "downloaded" the records the pages hold.
+    write_json(OUT / "query.json", {"query": EUROPEPMC_QUERY, "count": total, "downloaded": got, "fetched_at": now()})
 
 
 def _list(obj, outer, inner):
@@ -54,10 +55,17 @@ def _list(obj, outer, inner):
 
 
 def parse():
-    """Yield one normalised record per Europe PMC entry in the raw pages."""
+    """Yield one normalised record per distinct Europe PMC entry in the raw pages. An entry listed again,
+    under the same source and id, is the same record: the first listing is kept, as openalex.parse() does."""
+    seen = set()
     for path in sorted(OUT.glob("page_*.json.gz")):
         page = json.loads(read_gz(path))
         for r in page.get("resultList", {}).get("result", []):
+            key = (r.get("source"), r.get("id"))
+            if r.get("id") is not None:
+                if key in seen:
+                    continue
+                seen.add(key)
             journal = ((r.get("journalInfo") or {}).get("journal") or {}).get("title", "")
             book = (r.get("bookOrReportDetails") or {}).get("publisher", "")
             year = r.get("pubYear")

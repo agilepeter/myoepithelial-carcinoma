@@ -1,27 +1,39 @@
 """Merge the raw harvests into one deduplicated catalog of papers.
 
 Reads data/raw/{pubmed,europepmc,openalex,semanticscholar}/ and writes:
-    data/catalog/papers.jsonl   one line per distinct work
-    data/catalog/stats.json     counts used in notes and reports
+    data/catalog/papers.jsonl           one line per distinct work
+    data/catalog/stats.json             counts used in notes and reports
+    data/catalog/papers_changes.json    what this harvest changed: works added, found under a new
+                                        id, no longer returned, returned again, values kept, tiers
 
     python harvest/build_catalog.py
 
 Records are matched across sources by PMID, then DOI, then PMCID. PubMed is
 loaded first and wins on conflicts; later sources only fill gaps.
+
+The merged harvest is then reconciled with the papers.jsonl already on disk
+(harvest/identity.py), so the catalog only grows: a work keeps its record when
+its id changes, stays when no index returns it any more, and keeps a value an
+index stops supplying.
 """
 
 import collections
+import json
 import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import common  # noqa: E402
 import europepmc  # noqa: E402
 import extras  # noqa: E402
+import identity  # noqa: E402
 import openalex  # noqa: E402
+import public_record  # noqa: E402
 import pubmed  # noqa: E402
-from common import CATALOG, log, now, write_json, write_jsonl  # noqa: E402
+from common import CATALOG, downloads_date, last_harvest_date, log, now, write_json, write_jsonl  # noqa: E402
+from identity import ID_FIELDS  # noqa: E402
 
 # "epithelial-myoepithelial carcinoma" is a different diagnosis, so it is removed
 # from the text before testing for the core phrases.
@@ -88,25 +100,16 @@ LANGUAGES = {"eng": "en", "chi": "zh", "ger": "de", "fre": "fr", "spa": "es", "j
 
 LIST_FIELDS = ("authors", "pub_types", "mesh", "keywords")
 TEXT_FIELDS = ("title", "abstract", "affiliation", "journal", "date", "language", "license", "oa_url")
-ID_FIELDS = ("pmid", "pmcid", "doi", "openalex_id", "epmc_id", "s2_id")
+# The folders in data/raw/ the works are merged from, in the order they are loaded.
+SOURCES = ("pubmed", "europepmc", "openalex", "semanticscholar")
 
 
 def merge(base, new, source):
-    for field in ID_FIELDS + TEXT_FIELDS + ("year",):
-        if not base.get(field) and new.get(field):
-            base[field] = new[field]
-    for field in LIST_FIELDS:
-        values = [str(v) for v in new.get(field) or [] if v]
-        if not base.get(field) and values:
-            base[field] = values
-    if new.get("is_oa"):
-        base["is_oa"] = True
-    if new.get("in_epmc"):
-        base["in_epmc"] = True
-    if new.get("cited_by") is not None:
-        base["cited_by"] = max(base.get("cited_by") or 0, new["cited_by"])
-    if source not in base["sources"]:
-        base["sources"].append(source)
+    """Join one source's record of a work into the work's record (identity.join): a value fills only
+    an empty field, a true open-access flag wins and the larger citation count is kept."""
+    fields = {field: new.get(field) for field in ID_FIELDS + TEXT_FIELDS + ("year", "cited_by") + identity.FLAGS}
+    fields.update({field: [str(v) for v in new.get(field) or [] if v] for field in LIST_FIELDS})
+    identity.join(base, dict(fields, sources=[source]))
 
 
 def classify(rec):
@@ -150,12 +153,7 @@ def finish(rec):
     langs = [LANGUAGES.get(x.strip().lower(), x.strip().lower())
              for x in (rec.get("language") or "").split(",") if x.strip()]
     rec["language"] = ", ".join(dict.fromkeys(langs))
-    rec["id"] = ("pmid:%s" % rec["pmid"] if rec.get("pmid")
-                 else "doi:%s" % rec["doi"] if rec.get("doi")
-                 else "pmcid:%s" % rec["pmcid"] if rec.get("pmcid")
-                 else "epmc:%s" % rec["epmc_id"] if rec.get("epmc_id")
-                 else "openalex:%s" % rec["openalex_id"] if rec.get("openalex_id")
-                 else "s2:%s" % rec.get("s2_id"))
+    rec["id"] = identity.work_id(rec)
     for field in ID_FIELDS + TEXT_FIELDS:
         rec.setdefault(field, None if field in ID_FIELDS else "")
     for field in LIST_FIELDS:
@@ -164,32 +162,72 @@ def finish(rec):
     rec.setdefault("is_oa", False)
     rec.setdefault("in_epmc", False)
     rec.setdefault("cited_by", None)
+    # Carried from one harvest to the next by identity.reconcile(): former_ids, last_returned and kept
+    # follow the rules in the identity module docstring. A work new to the catalog has no former id, is
+    # returned by the harvest that found it, and holds nothing kept.
+    rec.setdefault("former_ids", [])
+    rec.setdefault("last_returned", None)
+    rec.setdefault("kept", {})
     return rec
 
 
-def build():
+def add_source_record(by_key: dict, records: list[dict], new: dict, source: str) -> dict:
+    """Join one source's record into the record of the work that already holds its PMID, else its DOI,
+    else its PMC ID, or start a record for it in records. Returns the record it went into."""
+    keys = [(k, new[k]) for k in ("pmid", "doi", "pmcid") if new.get(k)]
+    base = next((by_key[k] for k in keys if k in by_key), None)
+    if base is None:
+        base = {"sources": []}
+        records.append(base)
+    merge(base, new, source)
+    for k in ("pmid", "doi", "pmcid"):
+        if base.get(k):
+            by_key.setdefault((k, base[k]), base)
+    return base
+
+
+def merged() -> list[dict]:
+    """This harvest's works, one record per work merged across the four sources, before finish()."""
     by_key = {}
     records = []
-    for source, parse in (("pubmed", pubmed.parse), ("europepmc", europepmc.parse),
-                          ("openalex", openalex.parse), ("semanticscholar", extras.s2_parse)):
-        added = 0
+    parsers = {"pubmed": pubmed.parse, "europepmc": europepmc.parse, "openalex": openalex.parse,
+               "semanticscholar": extras.s2_parse}
+    for source in SOURCES:
+        parse = parsers[source]
+        before = len(records)
         for new in parse():
             if SKIP_TYPES.intersection(new.get("pub_types") or []):
                 continue
-            keys = [(k, new[k]) for k in ("pmid", "doi", "pmcid") if new.get(k)]
-            base = next((by_key[k] for k in keys if k in by_key), None)
-            if base is None:
-                base = {"sources": []}
-                records.append(base)
-                added += 1
-            merge(base, new, source)
-            for k in ("pmid", "doi", "pmcid"):
-                if base.get(k):
-                    by_key.setdefault((k, base[k]), base)
-        log("%-10s added %5d new works (running total %d)" % (source, added, len(records)))
+            add_source_record(by_key, records, new, source)
+        log("%-10s added %5d new works (running total %d)" % (source, len(records) - before, len(records)))
+    return records
 
+
+def write_catalog(fresh: list[dict], folder: Path, harvest_date: str, last_harvest: str) -> dict:
+    """Reconcile this harvest's merged records with folder/papers.jsonl, then write papers_changes.json,
+    papers.jsonl and stats.json into folder. Returns the stats.
+
+    harvest_date is the day of the downloads. last_harvest is the date of the harvest the catalog
+    on disk came from: it dates a value kept or a work not returned, where no date is held yet.
+
+    Each file is written whole or not at all (common.write_json). The changes file comes first: a build
+    stopped before the catalog is written leaves the catalog on disk as it was, and the next build of the
+    same harvest finds the same changes, which merge_changes() folds into those already written. A build
+    that stops writes nothing: identity.CatalogConflict when the matching cannot keep its rules, and
+    common.NoHarvestDate when no harvest is on record (last_harvest is "") and this build would date a
+    work it no longer finds or a value it keeps."""
+    path = folder / "papers.jsonl"
+    # In a copy of the public record the abstracts are kept beside the catalog, not in it (public_record).
+    previous = public_record.read_papers(folder) if path.exists() else []
+    try:
+        records, changes = identity.reconcile(previous, fresh, finish, last_harvest)
+    except identity.CatalogConflict as err:
+        raise identity.CatalogConflict("%s\n\nNothing was written: the catalog on disk is as it was (%s and %s)."
+                                       % (err, path, folder / "papers_changes.json")) from err
+    common.need_harvest_date(last_harvest, changes, "works", path, folder / "papers_changes.json",
+                             folder / "harvest_log.jsonl")
+    changes["date"] = harvest_date
     order = {"core": 0, "related": 1, "mention": 2}
-    records = [finish(r) for r in records]
     # Works that share a title but not an identifier are usually a preprint and
     # its published version, or a conference abstract and the later paper. They
     # are kept as separate records and cross-linked.
@@ -202,7 +240,10 @@ def build():
         key = re.sub(r"[^a-z0-9]+", "", (r.get("title") or "").lower())
         r["same_title_ids"] = [i for i in by_title.get(key, []) if i != r["id"]]
     records.sort(key=lambda r: (order[r["tier"]], -(r["year"] or 0), r["id"]))
-    write_jsonl(CATALOG / "papers.jsonl", records)
+    changes_path = folder / "papers_changes.json"
+    before = json.loads(changes_path.read_text(encoding="utf-8")) if changes_path.exists() else None
+    write_json(changes_path, identity.merge_changes(before, changes))
+    write_jsonl(path, records)
 
     def count(items):
         return dict(collections.Counter(items).most_common())
@@ -234,10 +275,15 @@ def build():
             "top_journals": dict(collections.Counter(r["journal"] for r in core if r["journal"]).most_common(15)),
         },
     }
-    write_json(CATALOG / "stats.json", stats)
+    write_json(folder / "stats.json", stats)
     log("catalog: %d works -> %s" % (len(records), stats["by_tier"]))
+    log("changes: %s" % ", ".join("%d %s" % (len(v), k.replace("_", " ")) for k, v in changes.items() if isinstance(v, list)))
     return stats
 
 
+def build() -> dict:
+    return write_catalog(merged(), CATALOG, downloads_date(SOURCES), last_harvest_date())
+
+
 if __name__ == "__main__":
-    build()
+    common.main("build_catalog.py", build, (identity.CatalogConflict,))

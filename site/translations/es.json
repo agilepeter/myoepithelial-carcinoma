@@ -62,5 +62,20 @@
   "question_9": "¿Conviene valorar radioterapia después de la cirugía?",
   "question_10": "¿Hay algún ensayo clínico en el que pueda participar? ¿Puede destinarse mi tejido a investigación?",
   "question_11": "¿Cada cuánto me harán revisiones y con qué pruebas de imagen?",
-  "question_12": "¿A quién llamo entre una consulta y otra?"
+  "question_12": "¿A quién llamo entre una consulta y otra?",
+  "months": [
+    "enero",
+    "febrero",
+    "marzo",
+    "abril",
+    "mayo",
+    "junio",
+    "julio",
+    "agosto",
+    "septiembre",
+    "octubre",
+    "noviembre",
+    "diciembre"
+  ],
+  "stale_note": "Los datos en los que se basa esta página se descargaron por última vez el {day} de {month} de {year}. Es posible que las actualizaciones se hayan detenido. Cualquier persona puede copiar libremente el conjunto completo de datos y seguir actualizándolo: <a href=\"{repo_url}\">{repo_label}</a>."
 }

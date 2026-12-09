@@ -455,6 +455,15 @@ footer p { margin: 0 0 4px; }
 .mast-langs a { color: #cfe0e3; margin: 0 0 0 10px; }
 .mast-langs a:hover { color: #fff; }
 
+/* the line under the masthead when the records are old: shown by app.js, hidden otherwise, so a
+   current page keeps its layout. Its text lines up with the page column. */
+.stale-note { margin: 0; background: var(--tint-warm); border-bottom: 1px solid var(--ochre); color: var(--ink);
+  font-family: var(--sans); font-size: 14px; line-height: 1.5;
+  padding: 9px max(28px, calc((100% - 1140px) / 2 + 28px)); }
+@media (max-width: 640px) {
+  .stale-note { padding-left: 18px; padding-right: 18px; }
+}
+
 /* the top of each page sits on a tinted band */
 .hero-band { background: var(--tint-teal); border-bottom: 1px solid var(--tint-teal-line); }
 .title-block { padding: 22px 0 22px; max-width: none; }

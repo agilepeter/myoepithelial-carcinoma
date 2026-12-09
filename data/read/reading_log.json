@@ -1,0 +1,22 @@
+[
+  {
+    "date": "2026-11-11",
+    "read": {
+      "cases": 382,
+      "drugs": 191,
+      "lookalikes": 110,
+      "skin_fulltext": 11,
+      "stains": 81,
+      "trials": 89
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "read": {
+      "cases": 3,
+      "drugs": 4,
+      "skin_fulltext": 0,
+      "trials": 3
+    }
+  }
+]

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-11T16:08:54Z",
+  "fetched_at": "2026-12-09T01:29:26Z",
   "systems": {
     "DOID": [
       {
@@ -467,20 +467,20 @@
         "url": "https://oncotree.mskcc.org/?field=CODE&search=STMYEC"
       },
       {
-        "code": "MYEC",
-        "main_type": "Salivary Gland Cancer",
-        "name": "Myoepithelial Carcinoma",
-        "parent": "SACA",
-        "tissue": "Head and Neck",
-        "url": "https://oncotree.mskcc.org/?field=CODE&search=MYEC"
-      },
-      {
         "code": "EMYOCA",
         "main_type": "Head and Neck Cancer",
         "name": "Epithelial-Myoepithelial Carcinoma",
         "parent": "OHNCA",
         "tissue": "Head and Neck",
         "url": "https://oncotree.mskcc.org/?field=CODE&search=EMYOCA"
+      },
+      {
+        "code": "MYEC",
+        "main_type": "Salivary Gland Cancer",
+        "name": "Myoepithelial Carcinoma",
+        "parent": "SACA",
+        "tissue": "Head and Neck",
+        "url": "https://oncotree.mskcc.org/?field=CODE&search=MYEC"
       }
     ],
     "Wikidata": [

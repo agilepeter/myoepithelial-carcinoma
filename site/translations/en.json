@@ -61,5 +61,6 @@
   "question_7": "Will a tumor board review my case?",
   "question_8": "What are my options, and what happens if we wait?",
   "question_9": "Is radiotherapy worth considering after surgery?",
+  "stale_note": "The records behind this page were last downloaded on {date}. Updates may have stopped. The whole record is free to copy and continue: <a href=\"{repo_url}\">{repo_label}</a>.",
   "title": "Myoepithelial carcinoma: the essentials"
 }

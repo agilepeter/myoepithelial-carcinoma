@@ -8,8 +8,19 @@ from the catalog at build time.
 Wording rule: say what a study reported, name the study, and do not give advice.
 """
 
-# Where the page will live. Change BASE_URL before publishing.
-BASE_URL = "https://staas.fund/myoepithelial-carcinoma/"
+import os
+import urllib.parse
+
+# The address this site is published at. site/publish.py and site/indexnow.py work for this address only, and
+# its IndexNow key (INDEXNOW_KEY) belongs to it.
+LIVE_BASE_URL = "https://staas.fund/myoepithelial-carcinoma/"
+# Where the pages are built for: canonical links, the sitemap, the feed and the share tags are built on it.
+# Whoever hosts a copy at another address sets MYO_BASE_URL (ending in "/") instead of editing this line.
+BASE_URL = os.environ.get("MYO_BASE_URL") or LIVE_BASE_URL
+_parts = urllib.parse.urlsplit(BASE_URL)
+if _parts.scheme not in ("https", "http") or not _parts.netloc or not BASE_URL.endswith("/"):
+    raise SystemExit("MYO_BASE_URL must be a full address with a host that ends in /, like https://example.org/myo/ "
+                     "(it is %r)" % BASE_URL)
 SITE_NAME = "StaaS Fund"
 AUTHOR = "Peter Saddington"
 AUTHOR_URL = "https://staas.fund/peter-saddington"   # his profile. Used in the structured data only
@@ -30,7 +41,7 @@ POST2_URL = "https://theagilevc.substack.com/p/caal-cancer-as-a-lifestyle-94"
 TWITTER = "@agilepeter"
 # The image shown when a link is shared. Drawn by site/og_card.py. Give it a new name whenever it
 # changes: staas.fund has browsers keep a PNG for seven days.
-OG_IMAGE = "static/og-2.png"
+OG_IMAGE = "static/og-3.png"
 # Dates of things that happened once. They must not move when the site is rebuilt.
 FIRST_PUBLISHED = "2026-11-11"            # the day the site went live
 SOURCE_CHECK_DATE = "11 November 2026"    # the day the cited claims were checked against their sources
@@ -39,10 +50,21 @@ AUTHOR_PROFILES = ["https://x.com/agilepeter", "https://theagilevc.substack.com/
 # The public record: the scripts and the catalog, without abstracts, full text or private notes.
 REPO_URL = "https://github.com/agilepeter/myoepithelial-carcinoma"
 REPO_LABEL = "github.com/agilepeter/myoepithelial-carcinoma"
+# Every page carries the line below, hidden. The page's script shows it once the newest download of the
+# records is more than this many days before the reader's own clock, so an archived copy says so too.
+# The script reads the number from the page, so it is written here only.
+STALE_AFTER_DAYS = 200
+# The same sentence is "stale_note" in site/translations/en.json, which the translations were made from.
+STALE_NOTE = ("The records behind this page were last downloaded on {date}. Updates may have stopped. "
+              "The whole record is free to copy and continue: <a href=\"{repo_url}\">{repo_label}</a>.")
 # The compiled data may be reused with attribution. Records taken from public sources keep those sources' terms.
 DATA_LICENSE = "Creative Commons Attribution 4.0"
 DATA_LICENSE_SHORT = "CC BY 4.0"
 DATA_LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/"
+# The text of the pages and of the translations is under this license too, except the section "Why I built
+# this" (id "why"), in which the compiler tells his own story. That section stays his: quote it with a link.
+TEXT_LICENSE = "Creative Commons Attribution 4.0 International"
+TEXT_LICENSE_URL = DATA_LICENSE_URL
 # IndexNow tells Bing and other search engines when pages change. The key is public by design:
 # it is served at https://staas.fund/<key>.txt and only proves that requests come from the site.
 INDEXNOW_KEY = "d6736e0e3e301dc9b5b32d73835f5b0b"
@@ -127,6 +149,7 @@ REFS = {
         "url": "https://www.cellosaurus.org/",
     },
     "zheng2016": "pmid:26778756",
+    "ihrler2026": "pmid:43109982",
     "post": {
         "text": "Saddington P. Today, I'm Supposed to Die. TheAgileVC, 20 March 2025.",
         "url": POST_URL,
@@ -497,12 +520,12 @@ Europe PMC citation counts[[catalog]]. Citation counts favor older papers.</p>
     {
         "id": "trials", "title": "Clinical trials",
         "html": """
-<p>ClinicalTrials.gov holds <strong>{n_trials_named} records</strong> in which the word myoepithelial appears anywhere[[ctgov]].
+<p>ClinicalTrials.gov holds <strong>{n_trials_named_records}</strong> in which the word myoepithelial appears anywhere[[ctgov]].{trials_kept}
 A record is listed here if it matches, so some mention the disease only as one of many eligible tumor types.
 The catalog also holds {n_trials_other} trials for salivary gland cancers and skin adnexal tumors, which may
 accept this diagnosis without naming it.</p>
 {trials_table}
-<p class="fineprint">Status is as recorded on {harvest_date}. Check the registry for current status and eligibility.</p>
+<p class="fineprint">Status is as recorded on {harvest_date}{trials_dated}. Check the registry for current status and eligibility.</p>
 """,
     },
     {
@@ -541,7 +564,7 @@ myoepithelioma. None has it in the title[[reporter]].</p>
 Titles, author names, trial records and dataset descriptions come from the public sources named on this page and keep
 the terms of those sources.</p>
 <p><strong>To cite this page.</strong> Saddington P. Myoepithelial carcinoma: a reference to the published research.
-{base_url} Updated {build_date}.</p>
+{base_url} Updated {updated_date}.</p>
 <p><strong>Source.</strong> The scripts that gather the records and build these pages are public, together with the
 catalog, at <a href="{repo_url}">{repo_label}</a>. That copy leaves out abstracts, full text and the compiler's
 private notes.</p>
@@ -596,7 +619,7 @@ cited, and were corrected. A claim confirmed only against an abstract may still 
 <li><strong>Not medical advice.</strong> This is a reference to published research, compiled by a patient. It
 cannot tell you about your own case. Decisions belong with you and your doctors.</li>
 </ul>
-<p class="fineprint">Last updated {build_date}. Data: <a href="data/papers.json">papers.json</a> ·
+<p class="fineprint">Last updated {updated_date}. Data: <a href="data/papers.json">papers.json</a> ·
 <a href="data/papers.csv">papers.csv</a> · <a href="data/trials.json">trials.json</a>, free to reuse under
 <a href="{license_url}" rel="license">{license_short}</a>. Scripts and catalog: <a href="{repo_url}">{repo_label}</a>.</p>
 """,
@@ -706,7 +729,7 @@ FAQ = [
      "Yes. About 20% of soft-tissue myoepithelial tumors occur in children, in whom they are frequently malignant[[jo2015]]. "
      "A series of 29 pediatric cases found an aggressive course[[gleason2007]]."),
     ("Are there clinical trials for myoepithelial carcinoma?",
-     "ClinicalTrials.gov lists {n_trials_named} records that mention the disease[[ctgov]]. Trials for salivary gland cancers, soft-tissue sarcomas "
+     "ClinicalTrials.gov lists {n_trials_named_records} that {named_records_verb} the disease[[ctgov]]. Trials for salivary gland cancers, soft-tissue sarcomas "
      "and rare tumors may also accept the diagnosis. A treating oncologist can check eligibility."),
     ("Is there a patient organization for myoepithelial carcinoma?",
      "cureMEC: The Myoepithelial Carcinoma Project is a patient-driven research initiative launched in 2022[[curemec2026]]."),

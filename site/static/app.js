@@ -5,6 +5,19 @@
   // The headline figures are static on purpose. A count-up animation can be
   // caught mid-flight by a crawler or a screenshot and show a wrong number.
 
+  // The line for when updates stop. Every page carries the day the records were last downloaded and
+  // the age past which they count as old, and the line itself, hidden. It is shown when the reader's
+  // clock is further past that day than that, so a copy kept in an archive says so too. Whole days are
+  // counted, from the reader's own date, so the line first shows on the first whole day past that age.
+  var note = document.querySelector('.stale-note');
+  var records = Date.parse(document.body.dataset.records + 'T00:00:00Z');
+  var staleAfter = parseInt(document.body.dataset.staleAfter, 10);
+  var now = new Date();
+  var days = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - records) / 86400000);
+  if (note && !isNaN(records) && !isNaN(staleAfter) && days > staleAfter) {
+    note.hidden = false;
+  }
+
   // Menus in the masthead: one open at a time, closed by a click elsewhere or Escape.
   var menus = document.querySelectorAll('.menu');
   menus.forEach(function (m) {

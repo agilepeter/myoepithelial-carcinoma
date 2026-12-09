@@ -6,7 +6,7 @@ Writes:
     data/catalog/centers.json      institutions and countries behind the core papers
     data/catalog/cases.jsonl       one row per single-patient case report
     data/catalog/first_seen.json   the date each work first entered the catalog
-    data/catalog/harvest_log.jsonl one line per harvest date, with totals
+    data/catalog/harvest_log.jsonl one line per harvest date, with totals and what the harvest changed
 
 The case registry is extracted by rule from titles and abstracts. It is an
 index to the reports, not reviewed clinical data: every row needs checking
@@ -22,7 +22,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from common import CATALOG, RAW, log, read_gz, read_jsonl, write_json, write_jsonl  # noqa: E402
+import identity  # noqa: E402
+import public_record  # noqa: E402
+import reading  # noqa: E402
+from build_catalog import SOURCES  # noqa: E402
+from common import CATALOG, RAW, downloads_date, log, read_gz, read_jsonl, write_json, write_jsonl  # noqa: E402
 
 COUNTRIES = {
     "US": "United States", "JP": "Japan", "CN": "China", "IN": "India", "IT": "Italy", "GB": "United Kingdom",
@@ -159,7 +163,8 @@ FOLLOW = [
 
 
 def one_case(p, inst_by_work):
-    text = "%s. %s" % (p["title"] or "", p["abstract"] or "")
+    abstract = p.get("abstract") or ""
+    text = "%s. %s" % (p["title"] or "", abstract)
     age = unit = None
     match = AGE.search(text) or AGE_ALT.search(text)
     if match:
@@ -179,7 +184,7 @@ def one_case(p, inst_by_work):
     # to, so they are not used for the site.
     site = next((label for label, rx in SITES if rx.search(p["title"] or "")), "")
     events = []
-    sentences = re.split(r"(?<=[.;])\s+", p["abstract"] or "")
+    sentences = re.split(r"(?<=[.;])\s+", abstract)
     for label, rx in EVENTS:
         hits = [s for s in sentences if rx.search(s)]
         if label in ("recurrence", "metastasis"):
@@ -188,7 +193,7 @@ def one_case(p, inst_by_work):
             events.append(label)
     follow = None
     for rx in FOLLOW:
-        found = rx.search(p["abstract"] or "")
+        found = rx.search(abstract)
         if found:
             months = int(found.group(1)) * (12 if found.group(2).lower() == "year" else 1)
             if 0 < months <= 480:
@@ -204,7 +209,7 @@ def one_case(p, inst_by_work):
         "age": age, "age_unit": unit, "age_years": age_years, "sex": sex,
         "site": site, "site_group": next((g for g in GROUP_ORDER if g in p["sites"]), ""),
         "child": age_years is not None and age_years < 18,
-        "treatments": [label for label, rx in TREATMENTS if rx.search(p["abstract"] or "")],
+        "treatments": [label for label, rx in TREATMENTS if rx.search(abstract)],
         "events": events,
         "follow_up_months": follow,
         "genes": sorted(set(GENES.findall(text))),
@@ -212,10 +217,79 @@ def one_case(p, inst_by_work):
     }
 
 
-def cases(papers, inst_by_work):
+# The fields of a registry row found in the work's abstract (with its title), and its first author's country, found
+# in the work's OpenAlex record.
+FROM_TEXT = ("country", "age", "age_unit", "age_years", "sex", "child", "treatments", "events", "follow_up_months", "genes")
+
+
+def text_missing(p) -> bool:
+    """True for a work that has an abstract whose text is not here. A copy of the public record holds a work's text
+    only when one of its own harvests returned the work; one kept from an earlier harvest may have none."""
+    return bool(p["has_abstract"]) and not p.get("abstract")
+
+
+def kept_case(p, inst_by_work, earlier):
+    """The registry row of a case report whose abstract is not here: the fields derive.py finds in the text stay as
+    the earlier row has them, and the rest is this harvest's. earlier: the registry on disk, by the current id of
+    its works. None when there is no earlier row."""
+    prev = earlier.get(p["id"])
+    if prev is None or any(field not in prev for field in FROM_TEXT):
+        return None
+    row = one_case(p, inst_by_work)
+    in_this_harvest = (p.get("openalex_id") or "") in inst_by_work
+    for field in FROM_TEXT:
+        if field != "country" or not in_this_harvest:
+            # The registry on disk is the merged one, so for a case a reader read this is the reader's value;
+            # merge_reading.py puts that same value back after derive.py, so the final row is the same.
+            row[field] = prev[field]
+    return row
+
+
+def earlier_cases(papers):
+    """The registry rows on disk, each under the current id of its work. A row written under an id the work had
+    before is found through the work's former ids. The fields a reading pass put in are in these rows too:
+    kept_case() takes only the fields derive.py writes, and merge_reading.py puts the read ones back."""
+    path = CATALOG / "cases.jsonl"
+    by_id = identity.lookup(papers)
+    return {by_id[r["id"]]["id"]: r for r in (read_jsonl(path) if path.exists() else []) if r["id"] in by_id}
+
+
+NO_EARLIER_ROW = ("derive.py stopped: the abstract of %d case reports is not held here, and the case registry on disk "
+                  "has no row for them, or a row without the fields found in the text: %s. Nothing was written. Their "
+                  "case could be neither derived from its text nor kept as it was, so the registry would lose them, "
+                  "for good, as each later run reads the shorter file. A kept work can become a new case when the "
+                  "rules for a case report change, or the registry on disk can have been edited or cut: stop and ask "
+                  "the owner.")
+
+
+def case_rows(papers, inst_by_work):
+    """The rows of the case registry, unsorted. Stops, before anything is written, on a case that can be neither
+    derived from its text nor kept from the registry on disk (NO_EARLIER_ROW)."""
     reports = [p for p in papers if p["tier"] == "core" and p["is_case_report"] and not p["is_animal"]
                and p["named_in_title"] and not MULTI.search(p["title"] or "")]
-    rows = [one_case(p, inst_by_work) for p in reports]
+    rows, kept, lost = [], 0, []
+    earlier = earlier_cases(papers) if any(text_missing(p) for p in reports) else {}
+    for p in reports:
+        if not text_missing(p):
+            rows.append(one_case(p, inst_by_work))
+            continue
+        row = kept_case(p, inst_by_work, earlier)
+        if row is None:
+            lost.append(p["id"])
+        else:
+            kept += 1
+            rows.append(row)
+    if lost:
+        sys.exit(NO_EARLIER_ROW % (len(lost), ", ".join(lost)))
+    if kept:
+        log("cases: the abstract of %d case reports is not held here; each keeps what an earlier harvest found in it"
+            % kept)
+    return rows
+
+
+def cases(papers, inst_by_work, rows=None):
+    """Write the case registry: rows from case_rows(), made here when not given."""
+    rows = case_rows(papers, inst_by_work) if rows is None else rows
     rows.sort(key=lambda r: (-(r["year"] or 0), r["title"] or ""))
     write_jsonl(CATALOG / "cases.jsonl", rows)
     log("cases: %d single-patient reports; age found in %d, sex in %d, site in %d, follow-up in %d"
@@ -223,33 +297,128 @@ def cases(papers, inst_by_work):
            sum(bool(r["site"]) for r in rows), sum(r["follow_up_months"] is not None for r in rows)))
 
 
-def whats_new(papers):
-    today = datetime.date.today().isoformat()
+def whats_new(papers: list[dict], today: str | None = None) -> dict:
+    """A work with a former id in first_seen.json inherits that date. Returns the log entry it wrote.
+
+    Records the date each work first entered the catalog, and adds one line for this harvest to
+    harvest_log.jsonl, replacing a line of the same date. A work counts as added only on the day
+    it is first seen, so running this twice on one day gives the same entry."""
+    today = today or datetime.date.today().isoformat()
     path = CATALOG / "first_seen.json"
     first_seen = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     baseline = not first_seen
-    added = 0
     for p in papers:
         if p["id"] not in first_seen:
-            first_seen[p["id"]] = today
-            added += 1
+            # A work found under a new identifier is not new: it keeps the day it was first seen.
+            earlier = [first_seen[old] for old in p.get("former_ids") or [] if old in first_seen]
+            first_seen[p["id"]] = min(earlier) if earlier else today
     write_json(path, first_seen)
+    added = sum(1 for p in papers if first_seen[p["id"]] == today)
     log_path = CATALOG / "harvest_log.jsonl"
     entries = [e for e in (read_jsonl(log_path) if log_path.exists() else []) if e["date"] != today]
     previous = entries[-1] if entries else None
     core = sum(p["tier"] == "core" for p in papers)
-    entries.append({
+    entry = {
         "date": today, "total": len(papers), "core": core, "baseline": baseline or not previous,
-        "added": added if previous or not baseline else len(papers),
+        "added": added,
         "added_core": sum(1 for p in papers if p["tier"] == "core" and first_seen[p["id"]] == today),
-    })
+    }
+    entry.update(harvest_changes(today, entries))
+    entries.append(entry)
     write_jsonl(log_path, entries)
     log("what's new: %d works first seen today, %d harvest dates on record" % (added, len(entries)))
+    return entry
+
+
+def harvest_changes(today: str, earlier: list[dict]) -> dict:
+    """What the harvest of this date changed, counted from the changes files it wrote, for its log entry.
+    earlier: the log's entries of other dates.
+
+    A harvest that did not download a source leaves that source's changes file of an earlier harvest in
+    place, and counting from it would report that harvest's changes twice. What no file of this harvest
+    records is left out of the entry, not written as nought, so the changes page says nothing about it.
+    The trials count is what the catalog holds.
+
+    The papers file is dated from the same downloads as the entry, so it is this harvest's when the
+    dates are equal. The trials file is dated from the registry's own download, which comes after the
+    paper indexes, within a few hours: a harvest that runs past midnight UTC dates it a day after its
+    entry. So a trials file is this harvest's when it is dated the entry's day or the day after, and no
+    entry of another date counted it; the entry records the date of the file it counted. Known limit: when
+    such a harvest is followed the next day by one that downloads the registry again, the two write one
+    merged file of that date, which is already counted, so the second entry says nothing about trials
+    rather than count the first one's twice. Known limit: a refresh that downloads only the registry,
+    every paper source allowed stale, keeps the older entry's date and rewrites that entry. Its trials
+    file carries the refresh's own date and replaces the older one. Made two days or more after the
+    entry's date, the refresh's trial changes are counted under no entry, and the rewritten entry loses
+    the trial counts it had: the changes page says nothing about either rather than put changes under a
+    day they did not happen. Made the day after, its trial changes are counted under the older entry, in
+    place of the entry's own unless the entry's file was of that day too and the two were merged.
+
+    The log never says a trial closed. A trial's status can become one that is not open without the trial
+    closing (UNKNOWN), and a trial the search stops returning keeps its last status: so the counts are of
+    trials no longer listed as open, by the one rule for an open trial, and trials no longer returned. By
+    that rule a trial the search returns again was not open before, whatever status it kept, so its status
+    change is not counted as one that stopped being open."""
+    out = {}
+    papers_changes = _read_changes(CATALOG / "papers_changes.json")
+    if papers_changes is not None and papers_changes.get("date") == today:
+        out["reidentified"] = len(papers_changes.get("reidentified") or [])
+        out["not_returned"] = len(papers_changes.get("not_returned") or [])
+    trials_path = CATALOG / "trials.jsonl"
+    if trials_path.exists():
+        out["trials"] = len(read_jsonl(trials_path))
+    trials_changes = _read_changes(CATALOG / "trials_changes.json")
+    counted = {e.get("trials_changes_date") for e in earlier}
+    next_day = (datetime.date.fromisoformat(today) + datetime.timedelta(days=1)).isoformat()
+    if trials_changes is not None and trials_changes.get("date") in (today, next_day) and trials_changes["date"] not in counted:
+        out["trials_added"] = len(trials_changes.get("added") or [])
+        # A status change is of a trial this harvest returned. Each change says whether the build that found
+        # it returned the trial again, which the site had stopped listing as open whatever its status. A file
+        # written before changes said so falls back to the file's list of trials returned again.
+        again = set(trials_changes.get("returned_again") or [])
+        out["trials_no_longer_open"] = sum(
+            1 for c in trials_changes.get("status_changed") or []
+            if reading.is_open({"status": c["from"], "last_returned": c.get("returned_again", c["nct_id"] in again)})
+            and not reading.is_open({"status": c["to"]}))
+        out["trials_not_returned"] = len(trials_changes.get("not_returned") or [])
+        out["trials_changes_date"] = trials_changes["date"]
+    return out
+
+
+def _read_changes(path: Path) -> dict | None:
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+
+
+NO_OPENALEX = ("derive.py stopped: data/raw/openalex/ holds no pages of the OpenAlex download (page_NNNN.json.gz, "
+               "written by openalex.py; the skin query's pages that extras.py adds are not enough). The centers table "
+               "and the country of each published case are read from that download, so without it they would come "
+               "out empty or far too small. Nothing was written. A copy of the public record has none until a refresh "
+               "downloads OpenAlex, and a dry run of such a copy never has any, because git ignores data/raw/ there "
+               "and the dry run copies nothing git ignores: set OPENALEX_API_KEY, or run the refresh again on a day "
+               "its allowance is unspent, and do not use --allow-stale openalex in such a run.")
+
+
+def has_openalex_download(folder: Path) -> bool:
+    """True when folder holds pages of openalex.py's own queries, named page_NNNN.json.gz. The pages extras.py
+    adds for the small skin query (page_skin_NNNN.json.gz) do not count: built from them alone, the centers
+    table and the case countries would cover a small part of the catalog. The pages are looked for, not query.json,
+    because the pages are what is read."""
+    return any(re.fullmatch(r"page_\d+\.json\.gz", path.name) for path in folder.glob("page_*.json.gz"))
+
+
+def main():
+    if not has_openalex_download(RAW / "openalex"):
+        sys.exit(NO_OPENALEX)
+    catalog = public_record.read_papers(CATALOG)
+    lookup = openalex_institutions()
+    # The registry's rows first: they can stop the run, and then nothing at all is written.
+    registry = case_rows(catalog, lookup)
+    centers(catalog, lookup)
+    cases(catalog, lookup, registry)
+    # The harvest is dated by its downloads, never by the clock, so building the catalog again from
+    # the same downloads on a later day logs the same harvest, not a new one.
+    whats_new(catalog, downloads_date(SOURCES))
 
 
 if __name__ == "__main__":
-    catalog = read_jsonl(CATALOG / "papers.jsonl")
-    lookup = openalex_institutions()
-    centers(catalog, lookup)
-    cases(catalog, lookup)
-    whats_new(catalog)
+    main()

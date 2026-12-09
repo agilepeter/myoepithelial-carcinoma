@@ -1,0 +1,44 @@
+{
+  "added": [
+    "NCT07939828",
+    "NCT07972432",
+    "NCT07941011",
+    "NCT07964281"
+  ],
+  "date": "2026-12-09",
+  "not_returned": [],
+  "reidentified": [],
+  "returned_again": [],
+  "status_changed": [
+    {
+      "from": "RECRUITING",
+      "nct_id": "NCT07491536",
+      "returned_again": false,
+      "to": "COMPLETED"
+    },
+    {
+      "from": "RECRUITING",
+      "nct_id": "NCT07667400",
+      "returned_again": false,
+      "to": "SUSPENDED"
+    },
+    {
+      "from": "ACTIVE_NOT_RECRUITING",
+      "nct_id": "NCT02568267",
+      "returned_again": false,
+      "to": "COMPLETED"
+    },
+    {
+      "from": "NOT_YET_RECRUITING",
+      "nct_id": "NCT06950619",
+      "returned_again": false,
+      "to": "RECRUITING"
+    },
+    {
+      "from": "RECRUITING",
+      "nct_id": "NCT06638593",
+      "returned_again": false,
+      "to": "ACTIVE_NOT_RECRUITING"
+    }
+  ]
+}

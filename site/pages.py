@@ -58,12 +58,12 @@ def render(B, S, path, title, description, crumb, h1, standfirst, sections, ld_t
     %s%s
   </div>
 </div>
-</div>""" % (crumb, h1, stand, S["ctx"]["build_date"], "".join(toc), "".join(toc), lead, "\n".join(body))
+</div>""" % (crumb, h1, stand, S["ctx"]["updated_date"], "".join(toc), "".join(toc), lead, "\n".join(body))
     out = B.OUT / path
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(
-        B.PAGE.format(head=B.head(title, description, url, ld, "../", S["iso"]), nav=B.nav("../"), main=main,
-                      footer=B.footer(S["ctx"]), script="../static/app.js"), encoding="utf-8", newline="\n")
+        B.shell(S["ctx"], head=B.head(title, description, url, ld, "../", S["iso"]), nav=B.nav("../"), main=main,
+                footer=B.footer(S["ctx"]), script="../static/app.js"), encoding="utf-8", newline="\n")
     return url
 
 
@@ -241,10 +241,11 @@ def cases_page(B, S):
 catalog behind this site[[catalog]]. Each links to the paper. A 2019 analysis pooled 691 patients from 340
 publications to study survival[[giridhar2019]]. This list is for looking up individual reports.</p>
 <div class="callout"><strong>Read this first.</strong> Each entry was extracted from the paper's abstract by a model
-instructed to record only what the abstract states. It has not been checked by a person, and an abstract leaves out
+instructed to record only what the abstract states.{read_on} It has not been checked by a person, and an abstract leaves out
 much of what the full paper says. Entries marked "title only" had no abstract to read. Reports that turned out to
 describe a different diagnosis are left out. Follow the link before relying on any entry.</div>
-{figures}""".format(n=B.num(n), y0=min(c["year"] for c in cases if c["year"]), y1=max(c["year"] for c in cases if c["year"]),
+{figures}""".format(read_on=" The abstracts were read on %s[[catalog]]." % B.reading_date(S["reading_log"], "cases")
+                    if any(c.get("read") for c in cases) else "", n=B.num(n), y0=min(c["year"] for c in cases if c["year"]), y1=max(c["year"] for c in cases if c["year"]),
                     figures=stat_row([(B.num(n), "single-patient reports"), (B.num(len(aged)), "with an age in the abstract"),
                                       ("%d : %d" % (sexes.get("F", 0), sexes.get("M", 0)), "women to men, where stated"),
                                       (B.num(sum(c["child"] for c in cases)), "under 18")]))),
@@ -357,6 +358,11 @@ has reviewed this page. Know one that belongs here? <a href="%s">Send it</a>.</p
                   "Support", "Organizations and support", "Where to find other patients, practical help and someone to talk to.", sections)
 
 
+def malignant_line(m: dict) -> bool:
+    """A cell line from a malignant myoepithelial tumor. Epithelial-myoepithelial carcinoma is another diagnosis."""
+    return bool(m["names_carcinoma"] and not m["epithelial_myoepithelial"])
+
+
 def models_page(B, S):
     models = S["models"]
     rows = [('<td><a href="%s" rel="noopener">%s</a></td>' % (B.esc(m["url"]), B.esc(m["name"])), '<td class="num">%s</td>' % B.esc(m["accession"]),
@@ -368,7 +374,7 @@ def models_page(B, S):
         ("lines", "Cell lines", """
 <p>Cellosaurus, the reference catalog of cell lines, lists %d lines derived from myoepithelial tumors. %d of them
 come from a malignant myoepithelial tumor[[cellosaurus]].</p>%s"""
-         % (len(models), sum(1 for m in models if m["names_carcinoma"] and not m["epithelial_myoepithelial"]),
+         % (len(models), sum(1 for m in models if malignant_line(m)),
             table(["Line", "Accession", "Derived from", "Kind", "Note"], rows))),
         ("models", "Organoids, xenografts and other models", """
 <p>cureMEC reports building the first preclinical models of the disease, including for the EWSR1 fusion-positive
@@ -415,6 +421,11 @@ def new_page(B, S):
     recent = sorted([p for p in core_titled if (p["year"] or 0) >= S["ctx"]["year_max"] - 1],
                     key=lambda p: (p["year"] or 0, p["date"] or ""), reverse=True)
     added = [] if latest.get("baseline") else [p for p in S["core"] if first_seen.get(p["id"]) == latest["date"]]
+    if len(log) == 1:
+        none_added = "<p>The first harvest was on %s. Papers found after that date will be listed here.</p>" % log[0]["date"]
+    else:
+        # A later harvest that found nothing new naming the disease is not the first one.
+        none_added = "<p>The harvest of %s added no paper that names the disease.</p>" % latest["date"]
     rows = [("<td class=\"num\">%s</td>" % e["date"], '<td class="num">%s</td>' % B.num(e["total"]), '<td class="num">%s</td>' % B.num(e["core"]),
              "<td>%s</td>" % ("First harvest" if e.get("baseline") else "%s added, %s naming the disease" % (B.num(e["added"]), B.num(e["added_core"]))))
             for e in reversed(log)]
@@ -422,8 +433,7 @@ def new_page(B, S):
         ("harvests", "Harvests", "<p>Each time the indexes are searched again, the totals are recorded here.</p>"
          + table(["Date", "Works", "Naming the disease", "Change"], rows)),
         ("added", "Added in the latest harvest",
-         "".join(paper_item(B, p) for p in added[:150]) if added else
-         "<p>The first harvest was on %s. Papers found after that date will be listed here.</p>" % latest["date"]),
+         "".join(paper_item(B, p) for p in added[:150]) if added else none_added),
         ("recent", "Published in %d and %d" % (S["ctx"]["year_max"] - 1, S["ctx"]["year_max"]),
          '<p class="chart-note">%d papers with the disease in the title, newest first.</p>' % len(recent)
          + "".join(paper_item(B, p) for p in recent[:120])),
@@ -464,12 +474,113 @@ def about_page(B, S):
                   sections, ld_type="AboutPage")
 
 
+def _count(B, n, one, several):
+    """"one work", "two works", "21 works": a count in the site's words, with its noun."""
+    return "%s %s" % (B.number_word(n), one if n == 1 else several)
+
+
+def _listed(parts):
+    return parts[0] if len(parts) == 1 else "%s and %s" % (", ".join(parts[:-1]), parts[-1])
+
+
+def update_entries(harvest_log: list[dict], B) -> list[tuple[str, list[str]]]:
+    """One dated entry for each harvest after the baseline, in the form CHANGES uses.
+
+    It says only what the log entry records. A count of nought leaves its clause out, and a count the
+    entry does not hold (a harvest that did not download the registry, or one logged before the count
+    was kept) is not mentioned. A work or a trial an index stops returning is kept, so it is said to be
+    no longer returned, never removed, and a trial is never said to have closed."""
+    entries = []
+    for h in harvest_log:
+        if h.get("baseline"):
+            continue
+        holds = "The catalog holds %s works, %s of them naming the disease" % (B.num(h["total"]), B.num(h["core"]))
+        if "trials" in h:
+            holds += ", and %s %s" % (B.num(h["trials"]), "trial" if h["trials"] == 1 else "trials")
+        items = ["The records were downloaded again from the open sources. %s." % holds]
+        added, core = h["added"], h["added_core"]
+        if not added:
+            items.append("No work was added to the catalog.")
+        elif added == 1:
+            items.append("The catalog gained one work%s." % (", which names the disease" if core else ""))
+        else:
+            share = ("" if not core else ", both naming the disease" if core == added == 2
+                     else ", all of them naming the disease" if core == added
+                     else ", %s of them naming the disease" % B.number_word(core))
+            items.append("The catalog gained %s%s." % (_count(B, added, "work", "works"), share))
+        if h.get("reidentified"):
+            n = h["reidentified"]
+            items.append("The indexes returned %s already in the catalog under %s." % (
+                _count(B, n, "work", "works"), "a new identifier" if n == 1 else "new identifiers"))
+        if h.get("not_returned"):
+            n = h["not_returned"]
+            items.append("The indexes no longer returned %s in the catalog, %s kept." % (
+                _count(B, n, "work", "works"), "which is" if n == 1 else "which are"))
+        if "trials_added" in h:
+            parts = []
+            if h["trials_added"]:
+                n = h["trials_added"]
+                parts.append("%s %s added" % (_count(B, n, "trial", "trials"), "was" if n == 1 else "were"))
+            if h.get("trials_no_longer_open"):
+                n = h["trials_no_longer_open"]
+                parts.append("%s %s no longer listed as open" % (_count(B, n, "trial", "trials"), "was" if n == 1 else "were"))
+            if h.get("trials_not_returned"):
+                n = h["trials_not_returned"]
+                parts.append("the search no longer returned %s, %s kept" % (
+                    _count(B, n, "trial", "trials"), "which is" if n == 1 else "which are"))
+            if parts:
+                items.append("ClinicalTrials.gov was searched again: %s." % (
+                    parts[0] if len(parts) == 1 else "%s, and %s" % (", ".join(parts[:-1]), parts[-1])))
+            else:
+                items.append("ClinicalTrials.gov was searched again, and no trial was added or stopped being listed as open.")
+        entries.append((h["date"], items))
+    return entries
+
+
+# What a reading pass read, for its entry on the changes page: each kind of reading in
+# data/read/reading_log.json, as one item and as several.
+READ_KINDS = {
+    "cases": ("case report", "case reports"),
+    "trials": ("trial record for its eligibility", "trial records for their eligibility"),
+    "drugs": ("paper or trial for the drugs given", "papers and trials for the drugs given"),
+    "skin_fulltext": ("skin paper in full text", "skin papers in full text"),
+    "stains": ("paper for stain results", "papers for stain results"),
+    "lookalikes": ("paper for the tumors it is confused with", "papers for the tumors it is confused with"),
+}
+
+
+def reading_entries(reading_log: list[dict] | None, B) -> list[tuple[str, list[str]]]:
+    """One dated entry for each reading pass after the first, in the form CHANGES uses. The first pass
+    is the baseline, as the first harvest is. reading_log: reading.reading_log(), or None with no file."""
+    passes = sorted(reading_log or [], key=lambda e: e["date"])[1:]
+    entries = []
+    for e in passes:
+        unknown = sorted(k for k in e["read"] if k not in READ_KINDS)
+        if unknown:
+            raise SystemExit("the reading pass of %s read %s, and READ_KINDS in site/pages.py has no words for it"
+                             % (e["date"], ", ".join(unknown)))
+        parts = [_count(B, e["read"][kind], *words) for kind, words in READ_KINDS.items() if e["read"].get(kind)]
+        if parts:
+            items = ["A model read %s, and what it recorded was merged into the catalog." % _listed(parts)]
+        else:
+            items = ["A reading pass was recorded, but it read no item."]
+        entries.append((e["date"], items))
+    return entries
+
+
 def changes_page(B, S):
     facts = site_facts(B, S)
-    sections = []
+    # Each day is one section. Within it the computed entries come first, in the order a refresh does
+    # things: the download, then the reading, then what was written by hand when it was published.
+    by_day = {}
+    for iso_date, items in update_entries(S["harvest_log"], B) + reading_entries(S["reading_log"], B):
+        by_day.setdefault(iso_date, []).extend(items)
     for iso_date, items in P.CHANGES:
+        by_day.setdefault(iso_date, []).extend(item.format(**facts) for item in items)
+    sections = []
+    for iso_date in sorted(by_day, reverse=True):
         sections.append(("d" + iso_date, B.long_date(iso_date), '<ul class="plain-list">%s</ul>' % "".join(
-            "<li>%s</li>" % item.format(**facts) for item in items)))
+            "<li>%s</li>" % item for item in by_day[iso_date])))
     return render(B, S, "changes", "Myoepithelial Carcinoma Reference: Corrections and Changes",
                   "A dated record of every correction and change of substance made to this reference on "
                   "myoepithelial carcinoma, with what was wrong and what replaced it.",

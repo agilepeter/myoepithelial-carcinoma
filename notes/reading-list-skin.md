@@ -8,11 +8,11 @@ malignant mixed tumour of the skin (malignant chondroid syringoma), the closely
 related diagnosis. Selection is by keyword, so expect some entries that do not
 belong and some that are missing.
 
-- 281 works in this list. 171 are flagged as case reports.
+- 285 works in this list. 173 are flagged as case reports.
 - Not open access: 173
-- Open access, not yet downloaded: 74
+- Open access, not yet downloaded: 78
 - Full text in repo: 34
-- A further 2232 works are tagged `focus: secondary` in the catalog: soft-tissue
+- A further 2358 works are tagged `focus: secondary` in the catalog: soft-tissue
   myoepithelial carcinoma, benign skin mixed tumours, and skin adnexal carcinomas
   as a group.
 
@@ -30,9 +30,11 @@ belong and some that are missing.
 - [Unusual presentation of chondroid syringoma of the hand: a literature review and case report](https://pubmed.ncbi.nlm.nih.gov/41837047/). Donestevez-Antuñano J et al. International journal of surgery case reports. case report. full text in repo (PMC12981882). `pmid:41837047`
 - ["Osteoid" Syringoma: A Report of Two Cases of Cutaneous Mixed Tumor With Extensive Ossification and Review of the Literature](https://pubmed.ncbi.nlm.nih.gov/42307596/). Maverakis Ramirez N et al. The American Journal of dermatopathology. case report, review. not open access. `pmid:42307596`
 - [Malignant Mixed Tumor of the Skin With TRPS1::PLAG1 Fusion](https://pubmed.ncbi.nlm.nih.gov/42357999/). Nakazato S et al. The American Journal of dermatopathology. case report. open access, not yet downloaded. `pmid:42357999`
+- [[Surgical Resection of Primary Myoepithelial Carcinoma of the Lung:Report of a Case]](https://pubmed.ncbi.nlm.nih.gov/43120959/). Hattori S et al. Kyobu geka. The Japanese journal of thoracic surgery. case report, language: ja. not open access. `pmid:43120959`
 
 ## 2025
 
+- [Primary scapular myoepithelial carcinoma](https://doi.org/10.1016/j.asjsur.2025.04.309). Yue Liu et al. Asian Journal of Surgery. open access, not yet downloaded. `doi:10.1016/j.asjsur.2025.04.309`
 - [Miscellaneous Tumors](https://doi.org/10.1017/9781009549240.010). Soma Jobbagy et al. Cambridge University Press eBooks. not open access. `doi:10.1017/9781009549240.010`
 - [Subcutaneous Myoepithelial Carcinoma of Extremity: A Case Report](https://doi.org/10.21275/sr25120172603). L G et al. International Journal of Science and Research (IJSR). case report. open access, not yet downloaded. `doi:10.21275/sr25120172603`
 - [Soft tissue benign myoepithelioma of the finger; Rare presentation involving the phalanx](https://doi.org/10.34874/prsm/rmacot-n109.3742). Salah, Rhita et al. DOAJ (DOAJ: Directory of Open Access Journals). case report. open access, not yet downloaded. `doi:10.34874/prsm/rmacot-n109.3742`
@@ -42,7 +44,7 @@ belong and some that are missing.
 - [Myoepithelial carcinoma of the skin: a case report](https://pubmed.ncbi.nlm.nih.gov/40110023/). Ben Rejeb S et al. Journal of surgical case reports. case report. full text in repo (PMC11921097). `pmid:40110023`
 - [Beyond the Knife: Integrating Near-Infrared Fluorescence Imaging in Complex Gluteal Tumor Resection and Reconstruction](https://pubmed.ncbi.nlm.nih.gov/40842773/). Dip F et al. Cureus. case report. full text in repo (PMC12367196). `pmid:40842773`
 - [Clinical Characteristics and Survival Outcomes of Metaplastic Breast Carcinoma Subtypes: A Retrospective Study](https://pubmed.ncbi.nlm.nih.gov/40946394/). Zou J et al. The Journal of surgical research. not open access. `pmid:40946394`
-- [[Clinical observation of free rectus femoris flap for repair of surgical defect in pharyngo-laryngeal malignant tumor]](https://pubmed.ncbi.nlm.nih.gov/41242959/). Li W et al. Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery. language: zh. not open access. `pmid:41242959`
+- [[Clinical observation of free rectus femoris flap for repair of surgical defect in pharyngo-laryngeal malignant tumor]](https://pubmed.ncbi.nlm.nih.gov/41242959/). Li W et al. Zhongguo xiu fu chong jian wai ke za zhi = Zhongguo xiufu chongjian waike zazhi = Chinese journal of reparative and reconstructive surgery. language: zh. open access, not yet downloaded. `pmid:41242959`
 - [Myoepithelial Carcinoma Mimicking Basal Cell Carcinoma: A Case Report](https://pubmed.ncbi.nlm.nih.gov/41311750/). Asharaff F et al. Cureus. case report. full text in repo (PMC12656804). `pmid:41311750`
 - [Malignant Chondroid Syringoma: A Diagnosis by Fine Needle Aspiration Cytology](https://pubmed.ncbi.nlm.nih.gov/41341473/). Rana D et al. Journal of cytology. full text in repo (PMC12671850). `pmid:41341473`
 
@@ -76,10 +78,10 @@ belong and some that are missing.
 
 ## 2022
 
-- [DP08: Metastatic cutaneous myoepithelial carcinoma: a case report](https://doi.org/10.1111/bjd.21424). F. Garty et al. British Journal of Dermatology. case report. open access, not yet downloaded. `doi:10.1111/bjd.21424`
+- [Metastatic cutaneous myoepithelial carcinoma: a case report](https://doi.org/10.1111/bjd.21424). F. Garty et al. British Journal of Dermatology. case report. open access, not yet downloaded. `doi:10.1111/bjd.21424`
 - [Immediate reconstruction of a large myoepithelial carcinoma ex-pleomorphic adenoma in the palate with an osteocutaneous radial forearm flap: A case report](https://doi.org/10.15562/jdmfs.v7i3.1281). Tatsuya Sakaguchi et al. Journal of Dentomaxillofacial Science. case report. open access, not yet downloaded. `doi:10.15562/jdmfs.v7i3.1281`
 - [Malignant chondroid syringoma: An unusual scalp tumor](https://doi.org/10.32677/ijcr.v8i8.3530). Geeta Sundar et al. Indian Journal of Case Reports. open access, not yet downloaded. `doi:10.32677/ijcr.v8i8.3530`
-- [Excellent Response to MEK Inhibition in an AGK-BRAF Gene Fusion Driven Carcinoma: Case Report and Literature Review](https://pubmed.ncbi.nlm.nih.gov/34969747/). Domen A et al. Anticancer research. case report. not open access. `pmid:34969747`
+- [Excellent Response to MEK Inhibition in an AGK-BRAF Gene Fusion Driven Carcinoma: Case Report and Literature Review](https://pubmed.ncbi.nlm.nih.gov/34969747/). Domen A et al. Anticancer research. case report. open access, not yet downloaded. `pmid:34969747`
 - [Absence of TFE3 Immunoexpression in a Spectrum of Cutaneous Mixed Tumors: A Retrospective Pilot Study](https://pubmed.ncbi.nlm.nih.gov/35225876/). Zengin HB et al. Dermatopathology (Basel, Switzerland). full text in repo (PMC8883959). `pmid:35225876`
 - [Cutaneous Myoepithelial Neoplasms on Acral Sites Show Distinctive and Reproducible Histopathologic and Immunohistochemical Features](https://pubmed.ncbi.nlm.nih.gov/35354162/). Mehta A et al. The American journal of surgical pathology. not open access. `pmid:35354162`
 - [Malignant mixed tumour of the parotid gland in a preterm neonate with cytomegalovirus infection](https://pubmed.ncbi.nlm.nih.gov/35568413/). Suleiman R et al. BMJ case reports. case report. not open access. `pmid:35568413`
@@ -117,6 +119,7 @@ belong and some that are missing.
 
 - [CUTANEOUS MALIGNANT CHONDROIDSY-RINGOMA (MSC): A CASE REPORT OF INITIAL ASSESSMENT WITH NODAL RELAPSE AND LITERATURE REVIEW](https://doi.org/10.1055/s-0044-1797808). Alex de Albuquerque Lins Barbosa et al. Brazilian Journal of Oncology. case report. open access, not yet downloaded. `doi:10.1055/s-0044-1797808`
 - [Malignant Chondroid Syringoma of the Foot – A Case Report](https://doi.org/10.15404/msrj/02.2019.0179). Megan Masten. Medical Student Research Journal. case report. not open access. `doi:10.15404/msrj/02.2019.0179`
+- [Malignant Mixed Tumor of Soft Tissue: A Case Report](https://doi.org/10.21088/ijfmp.0974.3383.12419.7). V Rajalakshmi. Indian Journal of Forensic Medicine and Pathology. case report. not open access. `doi:10.21088/ijfmp.0974.3383.12419.7`
 - [Malignant Sweat Gland Tumors](https://pubmed.ncbi.nlm.nih.gov/30497677/). Ahn CS et al. Hematology/oncology clinics of North America. review. not open access. `pmid:30497677`
 - [Impact of adjuvant therapy on survival in patients with myoepithelial carcinoma: A systematic review and individual patient data analysis of 691 patients](https://pubmed.ncbi.nlm.nih.gov/31276988/). Giridhar P et al. Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology. review. not open access. `pmid:31276988`
 - [Primary cutaneous biphasic sarcomatoid basal cell carcinoma with myoepithelial carcinoma differentiation: A new variant](https://pubmed.ncbi.nlm.nih.gov/31278765/). Mestre-Alagarda C et al. Journal of cutaneous pathology. case report. not open access. `pmid:31278765`
@@ -129,7 +132,7 @@ belong and some that are missing.
 
 - [Acral Metastasis of the Fingers: Report of 2 Cases](https://doi.org/10.1016/j.adengl.2018.10.002). A.J. Baños-Arévalo et al. Actas Dermo-Sifiliográficas. case report. open access, not yet downloaded. `doi:10.1016/j.adengl.2018.10.002`
 - [Rare Soft Tissue Mass: Myoepithelioma Around the Knee Nadir Görülen Yumuşak Doku Kitlesi: Diz Çevresinde Miyoepitelyoma](https://doi.org/10.17932/iau.tfk.2018.008/tfk_v04i1006). Uğur Onur Kasman et al. AYDIN TIP FAKÜLTESİ KLİNİKLERİ DERGİSİ. language: tr. open access, not yet downloaded. `doi:10.17932/iau.tfk.2018.008/tfk_v04i1006`
-- [Carcinosarcoma of the Palatine Tonsil—Diagnostic and Treatment Approach. Literature Review: Clinical Case](https://doi.org/10.4236/ijohns.2018.71003). Spas Konsulov et al. International Journal of Otolaryngology and Head &amp Neck Surgery. open access, not yet downloaded. `doi:10.4236/ijohns.2018.71003`
+- [Carcinosarcoma of the Palatine Tonsil—Diagnostic and Treatment Approach. Literature Review: Clinical Case](https://doi.org/10.4236/ijohns.2018.71003). Sp. Konsulov et al. International Journal of Otolaryngology and Head &amp Neck Surgery. open access, not yet downloaded. `doi:10.4236/ijohns.2018.71003`
 - Iconography : Unusual cystic lesion of the eyebrow: A case report of malignant chondroid syringoma. J. Chauvel-Picard et al. case report. not open access. `openalex:W2794825278`
 - [Case of myoepithelial carcinoma on scalp](https://pubmed.ncbi.nlm.nih.gov/28464327/). Kim YJ et al. The Journal of dermatology. case report. not open access. `pmid:28464327`
 - [Unusual cystic lesion of the eyebrow: A case report of malignant chondroid syringoma](https://pubmed.ncbi.nlm.nih.gov/29477759/). Chauvel-Picard J et al. Journal of stomatology, oral and maxillofacial surgery. case report. not open access. `pmid:29477759`
@@ -144,7 +147,7 @@ belong and some that are missing.
 
 ## 2017
 
-- [Malignant Mixed Tumor of the Skin](https://doi.org/10.1007/978-3-032-15664-8_22). Luis Requena et al. Springer eBooks. not open access. `doi:10.1007/978-3-032-15664-8_22`
+- [Malignant Mixed Tumor of the Skin](https://doi.org/10.1007/978-3-032-15664-8_22). Luis C. Requena et al. Springer eBooks. not open access. `doi:10.1007/978-3-032-15664-8_22`
 - [Incidence patterns for myoepithelial carcinoma: a Surveillance, Epidemiology, and End Results (SEER) study](https://doi.org/10.21037/tcr.2017.04.15). Xiaofei Zhang et al. Translational Cancer Research. case report. open access, not yet downloaded. `doi:10.21037/tcr.2017.04.15`
 - [Rare Malignant Tumors of the Neck in Children](https://doi.org/10.25748/arp.10625). Inês Santiago Martins et al. LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas). open access, not yet downloaded. `doi:10.25748/arp.10625`
 - 背部に発生したMalignant chondroid syringomaの1例. 黒田友集 et al. 日形会誌 : 日本形成外科学会会誌 = Journal of Japan Society of Plastic and Reconstructive Surgery. language: ja. not open access. `openalex:W2744793849`
@@ -163,7 +166,7 @@ belong and some that are missing.
 - [Multifocal, recurrent malignant chondroid syringoma with visceral metastases: A case report and literature review](https://doi.org/10.14319/ijcto.41.19). Ann Meredith Garcia et al. International Journal of Cancer Therapy and Oncology. case report. open access, not yet downloaded. `doi:10.14319/ijcto.41.19`
 - [Malignant chondroid syringoma of scalp - a rare tumour](https://doi.org/10.26226/morressier.578f37f9d462b8028d88f325). Ebru Çakır. not open access. `doi:10.26226/morressier.578f37f9d462b8028d88f325`
 - [Primary cutaneous myoepithelial carcinoma: A misleading tumour](https://doi.org/10.26226/morressier.578f37fdd462b8028d88f3ff). Sarra Ben Rejeb. not open access. `doi:10.26226/morressier.578f37fdd462b8028d88f3ff`
-- [True Malignant Mixed Tumor of Submandibular Salivary Gland – A Case Report](https://doi.org/10.9790/0853-1508112528). Dr. S. Subbiah et al. IOSR Journal of Dental and Medical Sciences. case report. open access, not yet downloaded. `doi:10.9790/0853-1508112528`
+- [True Malignant Mixed Tumor of Submandibular Salivary Gland – A Case Report](https://doi.org/10.9790/0853-1508112528). Subbiah Shanmugam et al. IOSR Journal of Dental and Medical Sciences. case report. open access, not yet downloaded. `doi:10.9790/0853-1508112528`
 - [Chondroid Syringoma of the Foot: A Rare Diagnosis](https://pubmed.ncbi.nlm.nih.gov/26015300/). Madi K et al. The Journal of foot and ankle surgery : official publication of the American College of Foot and Ankle Surgeons. case report. not open access. `pmid:26015300`
 - [Evaluation of NKX2-2 expression in round cell sarcomas and other tumors with EWSR1 rearrangement: imperfect specificity for Ewing sarcoma](https://pubmed.ncbi.nlm.nih.gov/26847175/). Hung YP et al. Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc. open access, not yet downloaded. `pmid:26847175`
 - [Myoepithelial carcinoma on the right shoulder: Case report with published work review](https://pubmed.ncbi.nlm.nih.gov/26989835/). Yokose C et al. The Journal of dermatology. case report, review. not open access. `pmid:26989835`
@@ -192,18 +195,17 @@ belong and some that are missing.
 - [Myoepithelial carcinoma of the ear: A rare case report and review of the literature](https://doi.org/10.4103/1012-5574.133223). Vedula Padmini Saha et al. The Egyptian Journal of Otolaryngology. case report. open access, not yet downloaded. `doi:10.4103/1012-5574.133223`
 - [Malignant Myoepithelial Carcinoma Expleomorphic Adenoma of the Hard Palate: An Aggressive Tumor with Diagnostic Dilemma](https://doi.org/10.5005/jp-journals-10001-1185). Sudhir M Naik et al. International Journal of Head and Neck Surgery. case report. open access, not yet downloaded. `doi:10.5005/jp-journals-10001-1185`
 - [Tumor suppressor expression and genetic characterization of benign and malignant chondroid syringoma](https://doi.org/10.5430/crcp.v2n1p28). Dawn L. Williams et al. Case Reports in Clinical Pathology. open access, not yet downloaded. `doi:10.5430/crcp.v2n1p28`
-- Malignant Chondroid Syringoma: A Case Report with Review of Literature. Veenita Yogi et al. Research and reviews : journal of medical and health sciences/Research an reviews : journal of medical and health sciences. case report. not open access. `openalex:W2335338045`
+- Malignant Chondroid Syringoma: A Case Report with Review of Literature. Veenita Yogi et al. Research and reviews : journal of medical and health sciences/Research an reviews : journal of medical and health sciences. case report. open access, not yet downloaded. `openalex:W2335338045`
 - [Primary cutaneous myoepithelial carcinoma: a case report and review of the literature](https://pubmed.ncbi.nlm.nih.gov/23992447/). Frost MW et al. APMIS : acta pathologica, microbiologica, et immunologica Scandinavica. case report, review. not open access. `pmid:23992447`
 - [SOX-10 expression in cutaneous myoepitheliomas and mixed tumors](https://pubmed.ncbi.nlm.nih.gov/24329979/). Naujokas A et al. Journal of cutaneous pathology. not open access. `pmid:24329979`
 - [Myoepithelial carcinoma of the parotid gland](https://pubmed.ncbi.nlm.nih.gov/24763235/). Kalogeraki A et al. The Malaysian journal of pathology. case report. not open access. `pmid:24763235`
 - [Unusual biliary myoepithelial carcinoma in liver-case report and immunohistochemical study](https://pubmed.ncbi.nlm.nih.gov/24966980/). Hassan W et al. International journal of clinical and experimental pathology. case report. open access, not yet downloaded. `pmid:24966980`
 - [Benign chondroid syringoma (mixed tumor of skin) on the flank with satellites: case report and literature review](https://pubmed.ncbi.nlm.nih.gov/25271109/). Wollina U et al. Wiener medizinische Wochenschrift (1946). case report, review. not open access. `pmid:25271109`
-- [Evolving Practices of Diagnostic Immunohistochemistry](https://pubmed.ncbi.nlm.nih.gov/25427037/). Fan Lin. Archives of Pathology & Laboratory Medicine. open access, not yet downloaded. `pmid:25427037`
 
 ## 2013
 
 - [MALIGNANT CHONDROID SYRINGOMA IN THE ANTERIOR ABDOMINAL WALL: A RARE CASE REPORT](https://doi.org/10.14260/jemds/1001). Ram Krishna Mondal et al. Journal of Evolution of Medical and Dental Sciences. case report. open access, not yet downloaded. `doi:10.14260/jemds/1001`
-- Malignant mixed tumor of the skin: a case report and review of the literature. WALDEMAR FAMULSKI et al. Progress in Health Sciences. case report. open access, not yet downloaded. `openalex:W2975461755`
+- Malignant mixed tumor of the skin: a case report and review of the literature. Waldemar Famulski et al. Polish Platform of Medical Research. case report. open access, not yet downloaded. `openalex:W2975461755`
 - 悪性皮膚混合腫瘍(Malignant mixed tumor of the skin)の1例. 太田安紀 et al. 日本皮膚科学会雑誌. language: ja. open access, not yet downloaded. `openalex:W3162222450`
 - Parotid gland/Parotide (C07.9) - High-grade epithelial carcinoma arising in a low-grade epithelialmyoepithelial carcinoma of the parotid gland: a rare case report with immunohistochemical and molecular analysis / Carcinoma epiteliale ad alto grado insorto nel contesto di carcinoma epitelialemioepiteliale a basso grado della ghiandola parotide. Raro case report con analisi immunoistochimica e biomolecolare. Antonio Cossu et al. European journal of oncology. case report, language: it. open access, not yet downloaded. `openalex:W596536118`
 - [Malignant myoepithelioma of the soft palate](https://pubmed.ncbi.nlm.nih.gov/22658781/). Mejía-Hernández IJ et al. Auris, nasus, larynx. case report. not open access. `pmid:22658781`
@@ -225,7 +227,7 @@ belong and some that are missing.
 ## 2011
 
 - [A Cutaneous Myoepithelial Carcinoma Arising in a Papillary Eccrine Adenoma](https://doi.org/10.4132/koreanjpathol.2011.45.6.644). Ji‐Han Jung et al. Journal of Pathology and Translational Medicine. case report. open access, not yet downloaded. `doi:10.4132/koreanjpathol.2011.45.6.644`
-- Apoptosis rate in malignant mammary tumours in bitches. MUSA ÖZGÜR ÖZYİĞİT et al. Bursa Uludag University - AVESIS. not open access. `openalex:W7132327632`
+- Apoptosis rate in malignant mammary tumours in bitches. Musa Özgür Özyiğit et al. Bursa Uludag University - AVESIS. not open access. `openalex:W7132327632`
 - [Malignant myoepithelioma of the breast](https://pubmed.ncbi.nlm.nih.gov/21255187/). Terada T. Pathology international. case report. not open access. `pmid:21255187`
 - [Human epidermal growth factor receptor 2 (HER2) in salivary gland carcinomas](https://pubmed.ncbi.nlm.nih.gov/21670724/). Clauditz TS et al. Pathology. not open access. `pmid:21670724`
 - [EWSR1 gene rearrangement occurs in a subset of cutaneous myoepithelial tumors: a study of 18 cases](https://pubmed.ncbi.nlm.nih.gov/21725291/). Flucke U et al. Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc. open access, not yet downloaded. `pmid:21725291`
@@ -254,7 +256,7 @@ belong and some that are missing.
 
 ## 2008
 
-- Research progress of parotid myoepithelial carcinoma. Ping Fei-yu. International Journal of Stomatology. not open access. `openalex:W2371648128`
+- Research progress of parotid myoepithelial carcinoma. Ping Fei-yu. International Journal of Stomatology. language: zh. not open access. `openalex:W2371648128`
 - [Brachyury expression in extra-axial skeletal and soft tissue chordomas: a marker that distinguishes chordoma from mixed tumor/myoepithelioma/parachordoma in soft tissue](https://pubmed.ncbi.nlm.nih.gov/18301055/). Tirabosco R et al. The American journal of surgical pathology. not open access. `pmid:18301055`
 - [Metastatic myoepithelial carcinoma in a child](https://pubmed.ncbi.nlm.nih.gov/18422689/). Law RM et al. Journal of cutaneous pathology. case report. not open access. `pmid:18422689`
 - [[Parotid gland's tumors in children]](https://pubmed.ncbi.nlm.nih.gov/18444387/). Córdoba F et al. Cirugia pediatrica : organo oficial de la Sociedad Espanola de Cirugia Pediatrica. language: es. not open access. `pmid:18444387`
@@ -282,9 +284,9 @@ belong and some that are missing.
 - [Benign vs. Malignant Chondroid Syringoma: A Histological and Immunohistochemical Study](https://doi.org/10.1097/01.dad.0000197724.41674.40). Jianyou Tan et al. American Journal of Dermatopathology. not open access. `doi:10.1097/01.dad.0000197724.41674.40`
 - [Malignant Myoepithelioma of the Sole](https://doi.org/10.1111/j.0303-6987.2005.320gk.x). Mika Sakaki et al. Journal of Cutaneous Pathology. not open access. `doi:10.1111/j.0303-6987.2005.320gk.x`
 - [Cutaneous Myoepithelial Carcinoma in a Neonate](https://doi.org/10.1111/j.0303-6987.2005.320hr.x). E. Wiser et al. Journal of Cutaneous Pathology. not open access. `doi:10.1111/j.0303-6987.2005.320hr.x`
-- [Malignant chondroid syringoma of the scalp](https://doi.org/10.5227/skincancer.20.142). Kazunari Sugita et al. Skin Cancer. open access, not yet downloaded. `doi:10.5227/skincancer.20.142`
+- [Malignant chondroid syringoma of the scalp](https://doi.org/10.5227/skincancer.20.142). Kazunari Sugita et al. Skin Cancer. language: ja. open access, not yet downloaded. `doi:10.5227/skincancer.20.142`
 - 腰部 Malignant Chondroid Syringoma の治療経験. 塚原真吾. 日形会誌 : 日本形成外科学会会誌 = Journal of Japan Society of Plastic and Reconstructive Surgery. language: ja. not open access. `openalex:W2302028905`
-- Malignant myoepithelioma of the salivary glands: a report of 16 cases. Zeng Jian. Journal of Qilu Oncology. case report. not open access. `openalex:W2369367232`
+- Malignant myoepithelioma of the salivary glands: a report of 16 cases. Zeng Jian. Journal of Qilu Oncology. case report, language: zh. not open access. `openalex:W2369367232`
 - 症例 Malignant chondroid syringomaの1例. 収二 鈴木 et al. 形成外科. language: ja. not open access. `openalex:W409903975`
 - [[Myoepithelial neoplasms of skin and soft tissues]](https://pubmed.ncbi.nlm.nih.gov/16047148/). Mentzel T. Der Pathologe. review, language: de. not open access. `pmid:16047148`
 - [Malignant chondroid syringoma of the face: a first reported case](https://pubmed.ncbi.nlm.nih.gov/16087034/). Mathiasen RA et al. Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery. case report. not open access. `pmid:16087034`
@@ -320,7 +322,7 @@ belong and some that are missing.
 - 73 外陰部Malignant Chondroid Syringomaの一例. 務 田畑 et al. 日本臨床細胞学会雑誌. language: ja. open access, not yet downloaded. `openalex:W643342897`
 - [Malignant chondroid syringoma of the skin: magnetic resonance imaging features](https://pubmed.ncbi.nlm.nih.gov/11380374/). Nicolaou S et al. Australasian radiology. case report. not open access. `pmid:11380374`
 - [High-dose-rate endobronchial brachytherapy in endobronchial metastatic malignant chondroid syringoma](https://pubmed.ncbi.nlm.nih.gov/11464090/). Solomonov A et al. Respiration; international review of thoracic diseases. case report. not open access. `pmid:11464090`
-- [Protocol for the Examination of Specimens From Patients With Carcinomas of the Skin, Excluding Eyelid, Vulva, and Penis*](https://pubmed.ncbi.nlm.nih.gov/11520265/). Mark Robert Wick et al. Archives of Pathology & Laboratory Medicine. not open access. `pmid:11520265`
+- [Protocol for the Examination of Specimens From Patients With Carcinomas of the Skin, Excluding Eyelid, Vulva, and Penis*: A basis for checklists](https://pubmed.ncbi.nlm.nih.gov/11520265/). Mark Robert Wick et al. Archives of Pathology & Laboratory Medicine. not open access. `pmid:11520265`
 - [Malignant chondroid syringoma of the hand: a case report](https://pubmed.ncbi.nlm.nih.gov/11878183/). Medina Henriquez JA et al. Scandinavian journal of plastic and reconstructive surgery and hand surgery. case report. not open access. `pmid:11878183`
 
 ## 2000
@@ -334,7 +336,7 @@ belong and some that are missing.
 
 ## 1999
 
-- [Malignant chondroid syringoma (Malignant mixed tumor)](https://doi.org/10.5227/skincancer.14.91). 利栄子 杉内 et al. Skin Cancer. open access, not yet downloaded. `doi:10.5227/skincancer.14.91`
+- [Malignant chondroid syringoma (Malignant mixed tumor)](https://doi.org/10.5227/skincancer.14.91). 利栄子 杉内 et al. Skin Cancer. language: ja. open access, not yet downloaded. `doi:10.5227/skincancer.14.91`
 - [[Significance of expression of epidermal growth factor receptor, transforming growth factor beta, c-erbB-2 oncogene in myoepithelioma of salivary gland]](https://pubmed.ncbi.nlm.nih.gov/11834172/). Wang L et al. Zhonghua kou qiang yi xue za zhi = Zhonghua kouqiang yixue zazhi = Chinese journal of stomatology. language: zh. not open access. `pmid:11834172`
 
 ## 1998
@@ -345,7 +347,7 @@ belong and some that are missing.
 
 ## 1997
 
-- [FC128 Malignant chondroid syringoma](https://doi.org/10.1016/s0926-9959(97)89447-0). M WILHELMI et al. Journal of the European Academy of Dermatology and Venereology. not open access. `doi:10.1016/s0926-9959(97)89447-0`
+- [Malignant chondroid syringoma](https://doi.org/10.1016/s0926-9959(97)89447-0). M WILHELMI et al. Journal of the European Academy of Dermatology and Venereology. not open access. `doi:10.1016/s0926-9959(97)89447-0`
 - [Malignant chondroid syringoma presenting as multiple pulmonary nodules](https://pubmed.ncbi.nlm.nih.gov/9196529/). Kiely JL et al. Thorax. case report. open access, not yet downloaded. `pmid:9196529`
 - [An immortalized cell culture from a malignant mixed tumor of the lacrimal gland](https://pubmed.ncbi.nlm.nih.gov/9306436/). Lauer SA et al. Ophthalmic plastic and reconstructive surgery. case report. not open access. `pmid:9306436`
 - [Malignant mixed tumor of the parotid with myoepithelial carcinomatous and papillary adenocarcinomatous components](https://pubmed.ncbi.nlm.nih.gov/9418931/). Akgüner M et al. Annals of plastic surgery. case report. not open access. `pmid:9418931`
@@ -372,11 +374,13 @@ belong and some that are missing.
 
 ## 1993
 
+- [Low grade malignancy と考えられる耳下腺筋上皮腫の1例](https://doi.org/10.11277/stomatology1952.42.762). 心子 松永 et al. 口科誌. language: ja. not open access. `doi:10.11277/stomatology1952.42.762`
 - 59.多臓器転移を来たしたmalignant chondroid syringomaの1例 : 第58回日本肺癌学会関西支部会 : 関西支部. 秀樹 西山 et al. 肺癌. language: ja. not open access. `openalex:W419999297`
 - [Malignant mixed tumor of bronchus: a biphasic neoplasm of epithelial and myoepithelial cells](https://pubmed.ncbi.nlm.nih.gov/8381235/). Hayes MM et al. Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc. case report. not open access. `pmid:8381235`
 
 ## 1992
 
+- [Tumor-associated glycoprotein distribution detected by monoclonal antibody B72.3 in salivary neoplasia](https://pubmed.ncbi.nlm.nih.gov/1315205/). Margaret S. Brandwein et al. Cancer. open access, not yet downloaded. `pmid:1315205`
 - [Histopathology of malignant salivary gland tumours](https://pubmed.ncbi.nlm.nih.gov/1330147/). Seifert G. European journal of cancer. Part B, Oral oncology. review. not open access. `pmid:1330147`
 - [Histopathological classification of 272 primary epithelial tumors of the lacrimal gland](https://pubmed.ncbi.nlm.nih.gov/1333391/). Ni C et al. Chinese medical journal. not open access. `pmid:1333391`
 - [Mucoepidermoid carcinoma metastatic to the skin. An histologic mimic of a primary sweat gland carcinoma](https://pubmed.ncbi.nlm.nih.gov/1607459/). Smoller BR et al. The Journal of dermatologic surgery and oncology. case report. not open access. `pmid:1607459`

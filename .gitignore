@@ -4,10 +4,12 @@ __pycache__/
 .venv/
 
 # Recreated by the harvest scripts. They hold abstracts and full text,
-# which are not published in this repository.
+# which are not published in this repository. data/catalog_text/ holds the
+# abstracts and affiliations the refresh takes out of data/catalog/.
 data/raw/
 data/fulltext/
 data/pdf/
+data/catalog_text/
 
 # The generated site: python site/build.py
 site/dist/

@@ -488,6 +488,7 @@
 {"pmcid":"PMC11649518","license":"CC BY-NC-ND"}
 {"pmcid":"PMC11655235","license":"CC BY"}
 {"pmcid":"PMC11657354","license":"CC BY-NC-SA"}
+{"pmcid":"PMC11657373","license":"CC BY"}
 {"pmcid":"PMC11664128","license":"CC BY"}
 {"pmcid":"PMC11668641","license":"CC BY"}
 {"pmcid":"PMC11676738","license":"CC BY"}
@@ -901,6 +902,7 @@
 {"pmcid":"PMC13061702","license":"CC BY"}
 {"pmcid":"PMC13062104","license":"CC BY-NC-ND"}
 {"pmcid":"PMC13062289","license":"CC BY"}
+{"pmcid":"PMC13063305","license":"CC BY"}
 {"pmcid":"PMC13066149","license":"CC BY-NC-ND"}
 {"pmcid":"PMC13066846","license":"CC BY-NC-ND"}
 {"pmcid":"PMC13067469","license":"CC BY-NC-ND"}
@@ -1086,6 +1088,7 @@
 {"pmcid":"PMC13703194","license":"CC BY"}
 {"pmcid":"PMC13705853","license":"CC BY"}
 {"pmcid":"PMC13710732","license":"CC BY"}
+{"pmcid":"PMC13711900","license":"CC BY-NC-ND"}
 {"pmcid":"PMC13721315","license":"CC BY"}
 {"pmcid":"PMC13722768","license":"CC BY"}
 {"pmcid":"PMC13722811","license":"CC BY"}
@@ -1095,6 +1098,28 @@
 {"pmcid":"PMC13731150","license":"CC BY"}
 {"pmcid":"PMC13735616","license":"CC BY"}
 {"pmcid":"PMC13743421","license":"CC BY-NC-ND"}
+{"pmcid":"PMC13753860","license":"CC BY-NC-ND"}
+{"pmcid":"PMC13754289","license":"CC BY-NC-ND"}
+{"pmcid":"PMC13761895","license":"CC BY"}
+{"pmcid":"PMC13762112","license":"CC BY"}
+{"pmcid":"PMC13773048","license":"CC BY-NC"}
+{"pmcid":"PMC13774941","license":"CC BY-NC"}
+{"pmcid":"PMC13777363","license":"CC BY-NC"}
+{"pmcid":"PMC13777872","license":"CC BY"}
+{"pmcid":"PMC13779223","license":"CC BY-NC-ND"}
+{"pmcid":"PMC13797364","license":"CC BY"}
+{"pmcid":"PMC13797987","license":"CC BY"}
+{"pmcid":"PMC13800027","license":"CC BY"}
+{"pmcid":"PMC13800424","license":"CC BY"}
+{"pmcid":"PMC13812273","license":"CC BY"}
+{"pmcid":"PMC13814053","license":"CC BY-NC-SA"}
+{"pmcid":"PMC13816230","license":"CC BY"}
+{"pmcid":"PMC13818130","license":"CC BY"}
+{"pmcid":"PMC13820869","license":"CC BY"}
+{"pmcid":"PMC13823612","license":"CC BY"}
+{"pmcid":"PMC13823640","license":"CC BY"}
+{"pmcid":"PMC13823732","license":"CC BY"}
+{"pmcid":"PMC13835236","license":"CC BY"}
 {"pmcid":"PMC138667","license":"no license stated"}
 {"pmcid":"PMC1557590","license":"CC BY"}
 {"pmcid":"PMC1564019","license":"CC BY"}
@@ -1347,6 +1372,7 @@
 {"pmcid":"PMC3434468","license":"CC BY-NC"}
 {"pmcid":"PMC3439790","license":"CC BY-NC-SA"}
 {"pmcid":"PMC3442438","license":"CC BY"}
+{"pmcid":"PMC3448317","license":"CC BY"}
 {"pmcid":"PMC3449109","license":"CC BY"}
 {"pmcid":"PMC3459548","license":"other license"}
 {"pmcid":"PMC3461286","license":"CC BY"}
@@ -1600,6 +1626,7 @@
 {"pmcid":"PMC4541636","license":"CC BY-NC-ND"}
 {"pmcid":"PMC4547589","license":"other license"}
 {"pmcid":"PMC4558172","license":"CC BY"}
+{"pmcid":"PMC4558888","license":"other license"}
 {"pmcid":"PMC4561555","license":"other license"}
 {"pmcid":"PMC4564987","license":"CC BY-NC-SA"}
 {"pmcid":"PMC4567590","license":"CC BY"}
@@ -1769,6 +1796,7 @@
 {"pmcid":"PMC5363009","license":"CC BY"}
 {"pmcid":"PMC5368924","license":"CC BY"}
 {"pmcid":"PMC5372438","license":"CC BY-NC-SA"}
+{"pmcid":"PMC5372440","license":"CC BY-NC-SA"}
 {"pmcid":"PMC5375953","license":"CC BY"}
 {"pmcid":"PMC5376154","license":"CC BY"}
 {"pmcid":"PMC5379233","license":"CC BY-NC"}
@@ -1808,6 +1836,7 @@
 {"pmcid":"PMC5556795","license":"CC BY-NC"}
 {"pmcid":"PMC5556809","license":"CC BY-NC"}
 {"pmcid":"PMC5559358","license":"CC BY-NC-ND"}
+{"pmcid":"PMC5564996","license":"CC BY-NC"}
 {"pmcid":"PMC5566783","license":"CC BY-NC-SA"}
 {"pmcid":"PMC5568596","license":"CC BY"}
 {"pmcid":"PMC5569329","license":"CC BY-NC-ND"}
@@ -1872,6 +1901,7 @@
 {"pmcid":"PMC5763634","license":"CC BY-NC-SA"}
 {"pmcid":"PMC5763635","license":"CC BY-NC-SA"}
 {"pmcid":"PMC5763636","license":"CC BY-NC-SA"}
+{"pmcid":"PMC5763637","license":"CC BY-NC-SA"}
 {"pmcid":"PMC5763638","license":"CC BY-NC-SA"}
 {"pmcid":"PMC5763867","license":"CC BY-NC-SA"}
 {"pmcid":"PMC5777332","license":"other license"}
@@ -1900,6 +1930,7 @@
 {"pmcid":"PMC5889546","license":"CC BY"}
 {"pmcid":"PMC5893407","license":"other license"}
 {"pmcid":"PMC5903048","license":"CC BY-NC-SA"}
+{"pmcid":"PMC5906859","license":"other license"}
 {"pmcid":"PMC5908572","license":"CC BY-NC"}
 {"pmcid":"PMC5909486","license":"CC BY-NC-ND"}
 {"pmcid":"PMC5912956","license":"other license"}
@@ -1994,6 +2025,7 @@
 {"pmcid":"PMC6281600","license":"CC BY"}
 {"pmcid":"PMC6289772","license":"other license"}
 {"pmcid":"PMC6294471","license":"other license"}
+{"pmcid":"PMC6296830","license":"CC BY"}
 {"pmcid":"PMC6300960","license":"CC BY-NC"}
 {"pmcid":"PMC6306603","license":"CC BY-NC-SA"}
 {"pmcid":"PMC6311229","license":"CC BY-NC-SA"}
@@ -2103,6 +2135,7 @@
 {"pmcid":"PMC6794195","license":"other license"}
 {"pmcid":"PMC6794888","license":"CC BY"}
 {"pmcid":"PMC6802653","license":"CC BY"}
+{"pmcid":"PMC6804557","license":"CC BY-NC-ND"}
 {"pmcid":"PMC6814212","license":"CC BY"}
 {"pmcid":"PMC6815537","license":"CC BY"}
 {"pmcid":"PMC6819710","license":"CC BY-NC-ND"}
@@ -2360,6 +2393,7 @@
 {"pmcid":"PMC7890440","license":"CC BY-NC-ND"}
 {"pmcid":"PMC7890841","license":"CC BY"}
 {"pmcid":"PMC7898332","license":"CC BY"}
+{"pmcid":"PMC7902994","license":"CC BY-NC-ND"}
 {"pmcid":"PMC7906477","license":"CC BY"}
 {"pmcid":"PMC7909271","license":"CC BY"}
 {"pmcid":"PMC7911921","license":"CC BY"}
@@ -2474,6 +2508,7 @@
 {"pmcid":"PMC8299266","license":"CC BY"}
 {"pmcid":"PMC8299374","license":"CC BY-NC"}
 {"pmcid":"PMC8315294","license":"other license"}
+{"pmcid":"PMC8319065","license":"other license"}
 {"pmcid":"PMC8328687","license":"CC BY"}
 {"pmcid":"PMC8336073","license":"CC BY"}
 {"pmcid":"PMC8336355","license":"CC BY"}
@@ -2514,6 +2549,7 @@
 {"pmcid":"PMC8426030","license":"CC BY"}
 {"pmcid":"PMC8433435","license":"CC BY"}
 {"pmcid":"PMC8446726","license":"CC BY-NC-ND"}
+{"pmcid":"PMC8447908","license":"CC BY"}
 {"pmcid":"PMC8452038","license":"CC BY"}
 {"pmcid":"PMC8453933","license":"CC BY-NC-ND"}
 {"pmcid":"PMC8471467","license":"CC BY"}
@@ -2534,6 +2570,7 @@
 {"pmcid":"PMC8534546","license":"CC BY"}
 {"pmcid":"PMC8537314","license":"CC BY"}
 {"pmcid":"PMC8546295","license":"CC BY"}
+{"pmcid":"PMC8546822","license":"CC BY-NC"}
 {"pmcid":"PMC8547891","license":"other license"}
 {"pmcid":"PMC8548358","license":"CC BY"}
 {"pmcid":"PMC8550837","license":"CC BY"}
@@ -2585,6 +2622,7 @@
 {"pmcid":"PMC8802448","license":"CC BY"}
 {"pmcid":"PMC8802521","license":"CC BY"}
 {"pmcid":"PMC8809151","license":"CC BY-NC-SA"}
+{"pmcid":"PMC8810105","license":"CC BY"}
 {"pmcid":"PMC8820304","license":"CC BY-NC-SA"}
 {"pmcid":"PMC8823152","license":"CC BY-NC-ND"}
 {"pmcid":"PMC8826018","license":"CC BY"}
@@ -2609,6 +2647,7 @@
 {"pmcid":"PMC8886023","license":"CC BY"}
 {"pmcid":"PMC8886036","license":"CC BY-NC-ND"}
 {"pmcid":"PMC8886313","license":"CC BY-NC-ND"}
+{"pmcid":"PMC8887943","license":"CC BY"}
 {"pmcid":"PMC8891938","license":"CC BY-NC"}
 {"pmcid":"PMC8896046","license":"CC BY-NC"}
 {"pmcid":"PMC8902089","license":"CC BY-NC-ND"}
@@ -2652,6 +2691,7 @@
 {"pmcid":"PMC9048542","license":"CC BY-NC"}
 {"pmcid":"PMC9051990","license":"CC BY"}
 {"pmcid":"PMC9052449","license":"CC BY"}
+{"pmcid":"PMC9054174","license":"CC BY"}
 {"pmcid":"PMC9059780","license":"CC BY-NC"}
 {"pmcid":"PMC9065255","license":"CC BY"}
 {"pmcid":"PMC9066904","license":"CC BY"}
@@ -2897,6 +2937,7 @@
 {"pmcid":"PMC9970873","license":"CC BY"}
 {"pmcid":"PMC9985670","license":"CC BY"}
 {"pmcid":"PMC9985872","license":"CC BY-NC"}
+{"pmcid":"PMC9985934","license":"CC BY"}
 {"pmcid":"PMC9990763","license":"CC BY-NC-SA"}
 {"pmcid":"PMC9993143","license":"CC BY-NC"}
 {"pmcid":"PMC9994649","license":"CC BY"}

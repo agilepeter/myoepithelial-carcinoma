@@ -1,40 +1,40 @@
 {
-  "core_papers": 1316,
+  "core_papers": 1338,
   "countries": [
     {
       "code": "US",
       "country": "United States",
-      "papers": 252
+      "papers": 254
     },
     {
       "code": "JP",
       "country": "Japan",
-      "papers": 160
+      "papers": 162
     },
     {
       "code": "CN",
       "country": "China",
-      "papers": 106
+      "papers": 109
     },
     {
       "code": "IN",
       "country": "India",
-      "papers": 103
+      "papers": 105
     },
     {
       "code": "IT",
       "country": "Italy",
-      "papers": 49
+      "papers": 51
     },
     {
       "code": "GB",
       "country": "United Kingdom",
-      "papers": 45
+      "papers": 46
     },
     {
       "code": "DE",
       "country": "Germany",
-      "papers": 44
+      "papers": 45
     },
     {
       "code": "CA",
@@ -44,7 +44,12 @@
     {
       "code": "BR",
       "country": "Brazil",
-      "papers": 31
+      "papers": 34
+    },
+    {
+      "code": "CZ",
+      "country": "Czechia",
+      "papers": 22
     },
     {
       "code": "KR",
@@ -52,14 +57,14 @@
       "papers": 22
     },
     {
-      "code": "CZ",
-      "country": "Czechia",
-      "papers": 19
-    },
-    {
       "code": "TR",
       "country": "Turkey",
       "papers": 19
+    },
+    {
+      "code": "ES",
+      "country": "Spain",
+      "papers": 18
     },
     {
       "code": "FR",
@@ -67,23 +72,18 @@
       "papers": 17
     },
     {
-      "code": "ES",
-      "country": "Spain",
-      "papers": 16
+      "code": "GR",
+      "country": "Greece",
+      "papers": 17
     },
     {
       "code": "NL",
       "country": "Netherlands",
-      "papers": 14
+      "papers": 16
     },
     {
       "code": "AU",
       "country": "Australia",
-      "papers": 14
-    },
-    {
-      "code": "GR",
-      "country": "Greece",
       "papers": 14
     },
     {
@@ -92,23 +92,18 @@
       "papers": 14
     },
     {
-      "code": "PT",
-      "country": "Portugal",
-      "papers": 13
-    },
-    {
       "code": "CH",
       "country": "Switzerland",
       "papers": 12
     },
     {
-      "code": "PK",
-      "country": "Pakistan",
-      "papers": 9
+      "code": "PT",
+      "country": "Portugal",
+      "papers": 11
     },
     {
-      "code": "SG",
-      "country": "Singapore",
+      "code": "PK",
+      "country": "Pakistan",
       "papers": 9
     },
     {
@@ -119,6 +114,11 @@
     {
       "code": "PL",
       "country": "Poland",
+      "papers": 9
+    },
+    {
+      "code": "SG",
+      "country": "Singapore",
       "papers": 8
     },
     {
@@ -132,8 +132,8 @@
       "papers": 8
     },
     {
-      "code": "SA",
-      "country": "Saudi Arabia",
+      "code": "BE",
+      "country": "Belgium",
       "papers": 7
     },
     {
@@ -147,9 +147,19 @@
       "papers": 6
     },
     {
-      "code": "BE",
-      "country": "Belgium",
+      "code": "SA",
+      "country": "Saudi Arabia",
       "papers": 6
+    },
+    {
+      "code": "ZA",
+      "country": "South Africa",
+      "papers": 5
+    },
+    {
+      "code": "RS",
+      "country": "Serbia",
+      "papers": 5
     },
     {
       "code": "TN",
@@ -159,16 +169,6 @@
     {
       "code": "RU",
       "country": "Russia",
-      "papers": 4
-    },
-    {
-      "code": "ZA",
-      "country": "South Africa",
-      "papers": 4
-    },
-    {
-      "code": "RS",
-      "country": "Serbia",
       "papers": 4
     },
     {
@@ -182,18 +182,23 @@
       "papers": 4
     },
     {
+      "code": "HK",
+      "country": "Hong Kong",
+      "papers": 3
+    },
+    {
       "code": "NP",
       "country": "Nepal",
       "papers": 3
     },
     {
-      "code": "TH",
-      "country": "Thailand",
+      "code": "RO",
+      "country": "Romania",
       "papers": 3
     },
     {
-      "code": "HK",
-      "country": "Hong Kong",
+      "code": "TH",
+      "country": "Thailand",
       "papers": 3
     },
     {
@@ -219,21 +224,6 @@
     {
       "code": "IL",
       "country": "Israel",
-      "papers": 2
-    },
-    {
-      "code": "VN",
-      "country": "Vietnam",
-      "papers": 2
-    },
-    {
-      "code": "KW",
-      "country": "Kuwait",
-      "papers": 2
-    },
-    {
-      "code": "RO",
-      "country": "Romania",
       "papers": 2
     },
     {
@@ -272,8 +262,18 @@
       "papers": 1
     },
     {
+      "code": "VN",
+      "country": "Vietnam",
+      "papers": 1
+    },
+    {
       "code": "AR",
       "country": "Argentina",
+      "papers": 1
+    },
+    {
+      "code": "KW",
+      "country": "Kuwait",
       "papers": 1
     },
     {
@@ -302,8 +302,8 @@
       "papers": 1
     },
     {
-      "code": "GH",
-      "country": "Ghana",
+      "code": "HT",
+      "country": "HT",
       "papers": 1
     },
     {
@@ -359,8 +359,8 @@
       "first_year": 2000,
       "last_year": 2026,
       "name": "Memorial Sloan Kettering Cancer Center",
-      "papers": 32,
-      "since_2015": 24,
+      "papers": 31,
+      "since_2015": 23,
       "skin_papers": 3,
       "top_sites": [
         "salivary",
@@ -407,8 +407,8 @@
       "first_year": 1996,
       "last_year": 2026,
       "name": "Charles University",
-      "papers": 15,
-      "since_2015": 12,
+      "papers": 17,
+      "since_2015": 14,
       "skin_papers": 1,
       "top_sites": [
         "salivary",
@@ -423,8 +423,8 @@
       "first_year": 2007,
       "last_year": 2026,
       "name": "Mayo Clinic",
-      "papers": 14,
-      "since_2015": 11,
+      "papers": 15,
+      "since_2015": 12,
       "skin_papers": 3,
       "top_sites": [
         "salivary",
@@ -434,20 +434,20 @@
       "type": "healthcare"
     },
     {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2006,
-      "last_year": 2026,
-      "name": "Johns Hopkins University",
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2005,
+      "last_year": 2024,
+      "name": "Tata Memorial Hospital",
       "papers": 13,
-      "since_2015": 11,
-      "skin_papers": 1,
+      "since_2015": 8,
+      "skin_papers": 2,
       "top_sites": [
         "salivary",
-        "head_neck_other",
+        "bone",
         "soft_tissue"
       ],
-      "type": "education"
+      "type": "healthcare"
     },
     {
       "country": "Brazil",
@@ -482,38 +482,6 @@
       "type": "education"
     },
     {
-      "country": "India",
-      "country_code": "IN",
-      "first_year": 2005,
-      "last_year": 2024,
-      "name": "Tata Memorial Hospital",
-      "papers": 12,
-      "since_2015": 7,
-      "skin_papers": 2,
-      "top_sites": [
-        "salivary",
-        "bone",
-        "soft_tissue"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "first_year": 1995,
-      "last_year": 2026,
-      "name": "Royal Marsden Hospital",
-      "papers": 11,
-      "since_2015": 6,
-      "skin_papers": 0,
-      "top_sites": [
-        "soft_tissue",
-        "salivary",
-        "breast"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "Italy",
       "country_code": "IT",
       "first_year": 1997,
@@ -544,6 +512,54 @@
         "salivary"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2007,
+      "last_year": 2026,
+      "name": "Sichuan University",
+      "papers": 10,
+      "since_2015": 6,
+      "skin_papers": 2,
+      "top_sites": [
+        "salivary",
+        "head_neck_other",
+        "lung"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2005,
+      "last_year": 2026,
+      "name": "The University of Texas MD Anderson Cancer Center",
+      "papers": 10,
+      "since_2015": 7,
+      "skin_papers": 2,
+      "top_sites": [
+        "salivary",
+        "lung",
+        "bone"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Brazil",
+      "country_code": "BR",
+      "first_year": 2004,
+      "last_year": 2025,
+      "name": "Universidade de São Paulo",
+      "papers": 10,
+      "since_2015": 7,
+      "skin_papers": 1,
+      "top_sites": [
+        "salivary",
+        "head_neck_other",
+        "lung"
+      ],
+      "type": "education"
     },
     {
       "country": "United States",
@@ -578,36 +594,36 @@
       "type": "education"
     },
     {
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "first_year": 2000,
+      "country": "Czechia",
+      "country_code": "CZ",
+      "first_year": 2004,
       "last_year": 2026,
-      "name": "Institute of Cancer Research",
+      "name": "Biopticka Laborator (Czechia)",
       "papers": 9,
-      "since_2015": 3,
-      "skin_papers": 0,
+      "since_2015": 8,
+      "skin_papers": 1,
       "top_sites": [
-        "breast",
         "salivary",
-        "soft_tissue"
+        "soft_tissue",
+        "bone"
       ],
-      "type": "education"
+      "type": "company"
     },
     {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2006,
-      "last_year": 2021,
-      "name": "Johns Hopkins Hospital",
+      "country": "Germany",
+      "country_code": "DE",
+      "first_year": 2015,
+      "last_year": 2026,
+      "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
       "papers": 9,
-      "since_2015": 7,
+      "since_2015": 9,
       "skin_papers": 0,
       "top_sites": [
         "salivary",
-        "head_neck_other",
-        "soft_tissue"
+        "soft_tissue",
+        "head_neck_other"
       ],
-      "type": "healthcare"
+      "type": "education"
     },
     {
       "country": "India",
@@ -626,34 +642,18 @@
       "type": "education"
     },
     {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2007,
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "first_year": 1995,
       "last_year": 2026,
-      "name": "Sichuan University",
+      "name": "Royal Marsden Hospital",
       "papers": 9,
       "since_2015": 5,
-      "skin_papers": 1,
+      "skin_papers": 0,
       "top_sites": [
+        "soft_tissue",
         "salivary",
-        "lung",
-        "head_neck_other"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2005,
-      "last_year": 2026,
-      "name": "The University of Texas MD Anderson Cancer Center",
-      "papers": 9,
-      "since_2015": 6,
-      "skin_papers": 2,
-      "top_sites": [
-        "salivary",
-        "lung",
-        "bone"
+        "breast"
       ],
       "type": "healthcare"
     },
@@ -674,36 +674,36 @@
       "type": "healthcare"
     },
     {
-      "country": "Brazil",
-      "country_code": "BR",
-      "first_year": 2004,
-      "last_year": 2025,
-      "name": "Universidade de São Paulo",
+      "country": "Germany",
+      "country_code": "DE",
+      "first_year": 2002,
+      "last_year": 2023,
+      "name": "University Medical Center Hamburg-Eppendorf",
       "papers": 9,
-      "since_2015": 6,
+      "since_2015": 1,
       "skin_papers": 1,
       "top_sites": [
         "salivary",
-        "head_neck_other",
-        "lung"
+        "breast",
+        "gyn"
       ],
-      "type": "education"
+      "type": "healthcare"
     },
     {
-      "country": "India",
-      "country_code": "IN",
-      "first_year": 2007,
-      "last_year": 2021,
-      "name": "All India Institute of Medical Sciences",
-      "papers": 8,
-      "since_2015": 7,
-      "skin_papers": 1,
+      "country": "Germany",
+      "country_code": "DE",
+      "first_year": 2015,
+      "last_year": 2026,
+      "name": "Universitätsklinikum Erlangen",
+      "papers": 9,
+      "since_2015": 9,
+      "skin_papers": 0,
       "top_sites": [
-        "head_neck_other",
+        "salivary",
         "soft_tissue",
-        "bone"
+        "lung"
       ],
-      "type": "education"
+      "type": "healthcare"
     },
     {
       "country": "United States",
@@ -722,36 +722,52 @@
       "type": "healthcare"
     },
     {
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "first_year": 2000,
+      "last_year": 2026,
+      "name": "Institute of Cancer Research",
+      "papers": 8,
+      "since_2015": 3,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "breast",
+        "soft_tissue"
+      ],
+      "type": "education"
+    },
+    {
       "country": "United States",
       "country_code": "US",
-      "first_year": 2014,
-      "last_year": 2026,
-      "name": "Johns Hopkins Medicine",
+      "first_year": 2006,
+      "last_year": 2021,
+      "name": "Johns Hopkins Hospital",
       "papers": 8,
-      "since_2015": 7,
+      "since_2015": 5,
       "skin_papers": 1,
       "top_sites": [
         "salivary",
         "head_neck_other",
-        "bone"
+        "soft_tissue"
       ],
       "type": "healthcare"
     },
     {
-      "country": "Germany",
-      "country_code": "DE",
-      "first_year": 2002,
-      "last_year": 2023,
-      "name": "University Medical Center Hamburg-Eppendorf",
-      "papers": 8,
-      "since_2015": 1,
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2007,
+      "last_year": 2020,
+      "name": "All India Institute of Medical Sciences",
+      "papers": 7,
+      "since_2015": 6,
       "skin_papers": 1,
       "top_sites": [
-        "salivary",
-        "breast",
-        "gyn"
+        "head_neck_other",
+        "soft_tissue",
+        "salivary"
       ],
-      "type": "healthcare"
+      "type": "education"
     },
     {
       "country": "United States",
@@ -770,22 +786,6 @@
       "type": "education"
     },
     {
-      "country": "Czechia",
-      "country_code": "CZ",
-      "first_year": 2004,
-      "last_year": 2026,
-      "name": "Biopticka Laborator (Czechia)",
-      "papers": 7,
-      "since_2015": 6,
-      "skin_papers": 1,
-      "top_sites": [
-        "salivary",
-        "soft_tissue",
-        "bone"
-      ],
-      "type": "company"
-    },
-    {
       "country": "Italy",
       "country_code": "IT",
       "first_year": 1993,
@@ -802,52 +802,20 @@
       "type": "healthcare"
     },
     {
-      "country": "Germany",
-      "country_code": "DE",
-      "first_year": 2015,
-      "last_year": 2025,
-      "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
-      "papers": 7,
-      "since_2015": 7,
-      "skin_papers": 0,
-      "top_sites": [
-        "soft_tissue",
-        "head_neck_other",
-        "lung"
-      ],
-      "type": "education"
-    },
-    {
       "country": "United States",
       "country_code": "US",
-      "first_year": 2002,
-      "last_year": 2023,
-      "name": "Icahn School of Medicine at Mount Sinai",
+      "first_year": 2014,
+      "last_year": 2026,
+      "name": "Johns Hopkins University",
       "papers": 7,
-      "since_2015": 4,
-      "skin_papers": 0,
+      "since_2015": 6,
+      "skin_papers": 1,
       "top_sites": [
         "salivary",
-        "lung",
+        "head_neck_other",
         "bone"
       ],
       "type": "education"
-    },
-    {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 2010,
-      "last_year": 2026,
-      "name": "National Cancer Center Hospital",
-      "papers": 7,
-      "since_2015": 5,
-      "skin_papers": 2,
-      "top_sites": [
-        "salivary",
-        "soft_tissue",
-        "bone"
-      ],
-      "type": "healthcare"
     },
     {
       "country": "United States",
@@ -862,38 +830,6 @@
         "salivary",
         "pediatric",
         "soft_tissue"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2008,
-      "last_year": 2026,
-      "name": "Stanford Medicine",
-      "papers": 7,
-      "since_2015": 6,
-      "skin_papers": 0,
-      "top_sites": [
-        "soft_tissue",
-        "gyn",
-        "lung"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2008,
-      "last_year": 2026,
-      "name": "Stanford University",
-      "papers": 7,
-      "since_2015": 6,
-      "skin_papers": 0,
-      "top_sites": [
-        "soft_tissue",
-        "gyn",
-        "lung"
       ],
       "type": "education"
     },
@@ -914,36 +850,36 @@
       "type": "healthcare"
     },
     {
-      "country": "Germany",
-      "country_code": "DE",
-      "first_year": 2015,
-      "last_year": 2025,
-      "name": "Universitätsklinikum Erlangen",
+      "country": "Canada",
+      "country_code": "CA",
+      "first_year": 1990,
+      "last_year": 2026,
+      "name": "University of Calgary",
       "papers": 7,
-      "since_2015": 7,
-      "skin_papers": 0,
+      "since_2015": 5,
+      "skin_papers": 4,
       "top_sites": [
+        "salivary",
         "soft_tissue",
-        "lung",
-        "salivary"
+        "skin"
       ],
-      "type": "healthcare"
+      "type": "education"
     },
     {
       "country": "China",
       "country_code": "CN",
-      "first_year": 2008,
+      "first_year": 2013,
       "last_year": 2026,
-      "name": "Zhejiang University",
+      "name": "West China Hospital of Sichuan University",
       "papers": 7,
-      "since_2015": 1,
-      "skin_papers": 0,
+      "since_2015": 5,
+      "skin_papers": 1,
       "top_sites": [
-        "head_neck_other",
         "salivary",
-        "pediatric"
+        "bone",
+        "head_neck_other"
       ],
-      "type": "education"
+      "type": "healthcare"
     },
     {
       "country": "Germany",
@@ -962,20 +898,68 @@
       "type": "facility"
     },
     {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2007,
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2002,
       "last_year": 2023,
-      "name": "Fudan University",
+      "name": "Icahn School of Medicine at Mount Sinai",
+      "papers": 6,
+      "since_2015": 4,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "bone",
+        "soft_tissue"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
+      "first_year": 2010,
+      "last_year": 2026,
+      "name": "National Cancer Center Hospital",
+      "papers": 6,
+      "since_2015": 4,
+      "skin_papers": 2,
+      "top_sites": [
+        "salivary",
+        "soft_tissue",
+        "bone"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Greece",
+      "country_code": "GR",
+      "first_year": 2010,
+      "last_year": 2022,
+      "name": "National and Kapodistrian University of Athens",
+      "papers": 6,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "bone",
+        "head_neck_other"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "Netherlands",
+      "country_code": "NL",
+      "first_year": 2011,
+      "last_year": 2026,
+      "name": "Radboud University Medical Center",
       "papers": 6,
       "since_2015": 4,
       "skin_papers": 1,
       "top_sites": [
-        "breast",
-        "lung",
-        "head_neck_other"
+        "salivary",
+        "bone",
+        "soft_tissue"
       ],
-      "type": "education"
+      "type": "healthcare"
     },
     {
       "country": "United Kingdom",
@@ -996,6 +980,22 @@
     {
       "country": "United States",
       "country_code": "US",
+      "first_year": 2008,
+      "last_year": 2026,
+      "name": "Stanford University",
+      "papers": 6,
+      "since_2015": 5,
+      "skin_papers": 0,
+      "top_sites": [
+        "soft_tissue",
+        "gyn",
+        "lung"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
       "first_year": 2021,
       "last_year": 2025,
       "name": "The Ohio State University Wexner Medical Center",
@@ -1008,38 +1008,6 @@
         "skin"
       ],
       "type": "healthcare"
-    },
-    {
-      "country": "Canada",
-      "country_code": "CA",
-      "first_year": 1990,
-      "last_year": 2026,
-      "name": "University of Calgary",
-      "papers": 6,
-      "since_2015": 5,
-      "skin_papers": 3,
-      "top_sites": [
-        "salivary",
-        "soft_tissue",
-        "skin"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "Italy",
-      "country_code": "IT",
-      "first_year": 2013,
-      "last_year": 2026,
-      "name": "University of Padua",
-      "papers": 6,
-      "since_2015": 4,
-      "skin_papers": 0,
-      "top_sites": [
-        "soft_tissue",
-        "pediatric",
-        "salivary"
-      ],
-      "type": "education"
     },
     {
       "country": "Finland",
@@ -1058,22 +1026,6 @@
       "type": "education"
     },
     {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2013,
-      "last_year": 2026,
-      "name": "West China Hospital of Sichuan University",
-      "papers": 6,
-      "since_2015": 4,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary",
-        "bone",
-        "head_neck_other"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "Brazil",
       "country_code": "BR",
       "first_year": 2004,
@@ -1088,6 +1040,22 @@
       "type": "healthcare"
     },
     {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2007,
+      "last_year": 2022,
+      "name": "Fudan University",
+      "papers": 5,
+      "since_2015": 3,
+      "skin_papers": 1,
+      "top_sites": [
+        "lung",
+        "breast",
+        "head_neck_other"
+      ],
+      "type": "education"
+    },
+    {
       "country": "Japan",
       "country_code": "JP",
       "first_year": 1999,
@@ -1100,21 +1068,6 @@
         "gyn",
         "salivary",
         "lung"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2010,
-      "last_year": 2022,
-      "name": "Hainan Medical University",
-      "papers": 5,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary",
-        "head_neck_other"
       ],
       "type": "education"
     },
@@ -1167,38 +1120,6 @@
       "type": "healthcare"
     },
     {
-      "country": "Singapore",
-      "country_code": "SG",
-      "first_year": 2011,
-      "last_year": 2026,
-      "name": "National University Health System",
-      "papers": 5,
-      "since_2015": 4,
-      "skin_papers": 1,
-      "top_sites": [
-        "salivary",
-        "head_neck_other",
-        "soft_tissue"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "Greece",
-      "country_code": "GR",
-      "first_year": 2010,
-      "last_year": 2022,
-      "name": "National and Kapodistrian University of Athens",
-      "papers": 5,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary",
-        "bone",
-        "head_neck_other"
-      ],
-      "type": "education"
-    },
-    {
       "country": "Italy",
       "country_code": "IT",
       "first_year": 1997,
@@ -1217,50 +1138,50 @@
     {
       "country": "China",
       "country_code": "CN",
-      "first_year": 2003,
-      "last_year": 2022,
-      "name": "Peking University",
+      "first_year": 2004,
+      "last_year": 2026,
+      "name": "Shanghai Ninth People's Hospital",
       "papers": 5,
       "since_2015": 3,
       "skin_papers": 0,
       "top_sites": [
         "salivary",
         "head_neck_other",
-        "bone"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "Netherlands",
-      "country_code": "NL",
-      "first_year": 2011,
-      "last_year": 2026,
-      "name": "Radboud University Medical Center",
-      "papers": 5,
-      "since_2015": 3,
-      "skin_papers": 1,
-      "top_sites": [
-        "bone",
-        "soft_tissue",
-        "salivary"
+        "lung"
       ],
       "type": "healthcare"
     },
     {
       "country": "United States",
       "country_code": "US",
-      "first_year": 2023,
+      "first_year": 2008,
+      "last_year": 2025,
+      "name": "Stanford Medicine",
+      "papers": 5,
+      "since_2015": 4,
+      "skin_papers": 0,
+      "top_sites": [
+        "gyn",
+        "soft_tissue",
+        "lung"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2022,
       "last_year": 2026,
-      "name": "The Ohio State University",
+      "name": "The Ohio State University Comprehensive Cancer Center – Arthur G. James Cancer Hospital and Richard J. Solove Research Institute",
       "papers": 5,
       "since_2015": 5,
       "skin_papers": 1,
       "top_sites": [
-        "salivary",
         "soft_tissue",
+        "salivary",
         "lung"
       ],
-      "type": "education"
+      "type": "healthcare"
     },
     {
       "country": "Japan",
@@ -1309,6 +1230,38 @@
         "bone"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "Italy",
+      "country_code": "IT",
+      "first_year": 2006,
+      "last_year": 2026,
+      "name": "University of Milan",
+      "papers": 5,
+      "since_2015": 3,
+      "skin_papers": 1,
+      "top_sites": [
+        "salivary",
+        "lung",
+        "breast"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "Italy",
+      "country_code": "IT",
+      "first_year": 2013,
+      "last_year": 2026,
+      "name": "University of Padua",
+      "papers": 5,
+      "since_2015": 3,
+      "skin_papers": 0,
+      "top_sites": [
+        "soft_tissue",
+        "pediatric",
+        "salivary"
+      ],
+      "type": "education"
     },
     {
       "country": "United States",
@@ -1375,18 +1328,18 @@
       "type": "education"
     },
     {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2005,
-      "last_year": 2022,
-      "name": "Yale University",
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2008,
+      "last_year": 2026,
+      "name": "Zhejiang University",
       "papers": 5,
       "since_2015": 1,
-      "skin_papers": 2,
+      "skin_papers": 0,
       "top_sites": [
-        "lung",
+        "head_neck_other",
         "salivary",
-        "breast"
+        "pediatric"
       ],
       "type": "education"
     },
@@ -1425,22 +1378,6 @@
     {
       "country": "China",
       "country_code": "CN",
-      "first_year": 2015,
-      "last_year": 2026,
-      "name": "Cancer Hospital of Chinese Academy of Medical Sciences",
-      "papers": 4,
-      "since_2015": 4,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary",
-        "lung",
-        "soft_tissue"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "China",
-      "country_code": "CN",
       "first_year": 2023,
       "last_year": 2025,
       "name": "Capital Medical University",
@@ -1470,22 +1407,6 @@
       "type": "education"
     },
     {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2017,
-      "last_year": 2025,
-      "name": "China Medical University",
-      "papers": 4,
-      "since_2015": 4,
-      "skin_papers": 1,
-      "top_sites": [
-        "salivary",
-        "skin",
-        "bone"
-      ],
-      "type": "education"
-    },
-    {
       "country": "United States",
       "country_code": "US",
       "first_year": 2016,
@@ -1500,22 +1421,6 @@
         "soft_tissue"
       ],
       "type": "healthcare"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2011,
-      "last_year": 2024,
-      "name": "Emory University",
-      "papers": 4,
-      "since_2015": 3,
-      "skin_papers": 2,
-      "top_sites": [
-        "bone",
-        "skin",
-        "soft_tissue"
-      ],
-      "type": "education"
     },
     {
       "country": "China",
@@ -1534,6 +1439,21 @@
       "type": "healthcare"
     },
     {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2010,
+      "last_year": 2013,
+      "name": "Hainan Medical University",
+      "papers": 4,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "head_neck_other"
+      ],
+      "type": "education"
+    },
+    {
       "country": "Italy",
       "country_code": "IT",
       "first_year": 2007,
@@ -1548,6 +1468,22 @@
         "lung"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2011,
+      "last_year": 2023,
+      "name": "Kidwai Memorial Institute of Oncology",
+      "papers": 4,
+      "since_2015": 2,
+      "skin_papers": 2,
+      "top_sites": [
+        "salivary",
+        "skin",
+        "head_neck_other"
+      ],
+      "type": "facility"
     },
     {
       "country": "Japan",
@@ -1628,6 +1564,38 @@
       "type": "healthcare"
     },
     {
+      "country": "Morocco",
+      "country_code": "MA",
+      "first_year": 2014,
+      "last_year": 2021,
+      "name": "Mohammed V University",
+      "papers": 4,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "lung",
+        "salivary",
+        "head_neck_other"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2018,
+      "last_year": 2026,
+      "name": "Montefiore Medical Center",
+      "papers": 4,
+      "since_2015": 4,
+      "skin_papers": 0,
+      "top_sites": [
+        "soft_tissue",
+        "head_neck_other",
+        "lung"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Japan",
       "country_code": "JP",
       "first_year": 2013,
@@ -1674,6 +1642,22 @@
         "head_neck_other"
       ],
       "type": "government"
+    },
+    {
+      "country": "Singapore",
+      "country_code": "SG",
+      "first_year": 2011,
+      "last_year": 2022,
+      "name": "National University Health System",
+      "papers": 4,
+      "since_2015": 3,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "head_neck_other",
+        "lung"
+      ],
+      "type": "education"
     },
     {
       "country": "Czechia",
@@ -1774,17 +1758,18 @@
     {
       "country": "China",
       "country_code": "CN",
-      "first_year": 2004,
+      "first_year": 2007,
       "last_year": 2026,
-      "name": "Shanghai Ninth People's Hospital",
+      "name": "Shanghai Jiao Tong University",
       "papers": 4,
-      "since_2015": 2,
+      "since_2015": 3,
       "skin_papers": 0,
       "top_sites": [
         "salivary",
-        "head_neck_other"
+        "head_neck_other",
+        "lung"
       ],
-      "type": "healthcare"
+      "type": "education"
     },
     {
       "country": "Japan",
@@ -1821,32 +1806,16 @@
     {
       "country": "United States",
       "country_code": "US",
-      "first_year": 2022,
-      "last_year": 2026,
-      "name": "The Ohio State University Comprehensive Cancer Center – Arthur G. James Cancer Hospital and Richard J. Solove Research Institute",
+      "first_year": 2023,
+      "last_year": 2027,
+      "name": "The Ohio State University",
       "papers": 4,
       "since_2015": 4,
       "skin_papers": 1,
       "top_sites": [
+        "lung",
         "salivary",
-        "soft_tissue",
-        "lung"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2013,
-      "last_year": 2026,
-      "name": "The University of Texas Health Science Center at Houston",
-      "papers": 4,
-      "since_2015": 3,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary",
-        "soft_tissue",
-        "bone"
+        "soft_tissue"
       ],
       "type": "education"
     },
@@ -1911,22 +1880,6 @@
         "skin",
         "soft_tissue",
         "bone"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "first_year": 2000,
-      "last_year": 2008,
-      "name": "University College London",
-      "papers": 4,
-      "since_2015": 0,
-      "skin_papers": 1,
-      "top_sites": [
-        "breast",
-        "bone",
-        "skin"
       ],
       "type": "education"
     },
@@ -1998,7 +1951,7 @@
       "country": "Sweden",
       "country_code": "SE",
       "first_year": 2017,
-      "last_year": 2025,
+      "last_year": 2026,
       "name": "University of Gothenburg",
       "papers": 4,
       "since_2015": 4,
@@ -2021,22 +1974,6 @@
         "salivary",
         "bone",
         "soft_tissue"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "Italy",
-      "country_code": "IT",
-      "first_year": 2006,
-      "last_year": 2021,
-      "name": "University of Milan",
-      "papers": 4,
-      "since_2015": 2,
-      "skin_papers": 1,
-      "top_sites": [
-        "salivary",
-        "lung",
-        "breast"
       ],
       "type": "education"
     },
@@ -2074,22 +2011,6 @@
     {
       "country": "China",
       "country_code": "CN",
-      "first_year": 2013,
-      "last_year": 2026,
-      "name": "West China Medical Center of Sichuan University",
-      "papers": 4,
-      "since_2015": 3,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary",
-        "head_neck_other",
-        "lung"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "China",
-      "country_code": "CN",
       "first_year": 2010,
       "last_year": 2017,
       "name": "Wuhan University",
@@ -2099,6 +2020,22 @@
       "top_sites": [
         "salivary",
         "head_neck_other"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2005,
+      "last_year": 2022,
+      "name": "Yale University",
+      "papers": 4,
+      "since_2015": 1,
+      "skin_papers": 2,
+      "top_sites": [
+        "lung",
+        "salivary",
+        "breast"
       ],
       "type": "education"
     },
@@ -2194,6 +2131,22 @@
       "type": "healthcare"
     },
     {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2015,
+      "last_year": 2026,
+      "name": "Cancer Hospital of Chinese Academy of Medical Sciences",
+      "papers": 3,
+      "since_2015": 3,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "lung",
+        "soft_tissue"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Italy",
       "country_code": "IT",
       "first_year": 2000,
@@ -2256,19 +2209,20 @@
       "type": "healthcare"
     },
     {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 1998,
-      "last_year": 2021,
-      "name": "Chiba University Hospital",
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2017,
+      "last_year": 2025,
+      "name": "China Medical University",
       "papers": 3,
-      "since_2015": 1,
+      "since_2015": 3,
       "skin_papers": 0,
       "top_sites": [
         "salivary",
+        "bone",
         "head_neck_other"
       ],
-      "type": "healthcare"
+      "type": "education"
     },
     {
       "country": "China",
@@ -2303,6 +2257,22 @@
       "type": "healthcare"
     },
     {
+      "country": "Germany",
+      "country_code": "DE",
+      "first_year": 2021,
+      "last_year": 2026,
+      "name": "Comprehensive Cancer Center Erlangen",
+      "papers": 3,
+      "since_2015": 3,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "lung",
+        "soft_tissue"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "United States",
       "country_code": "US",
       "first_year": 2016,
@@ -2318,18 +2288,18 @@
       "type": "facility"
     },
     {
-      "country": "India",
-      "country_code": "IN",
-      "first_year": 2017,
-      "last_year": 2025,
-      "name": "Dr. D.Y. Patil Vidyapeeth, Pune",
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2011,
+      "last_year": 2024,
+      "name": "Emory University",
       "papers": 3,
-      "since_2015": 3,
+      "since_2015": 2,
       "skin_papers": 1,
       "top_sites": [
-        "head_neck_other",
-        "salivary",
-        "bone"
+        "bone",
+        "skin",
+        "soft_tissue"
       ],
       "type": "education"
     },
@@ -2430,22 +2400,6 @@
     {
       "country": "United States",
       "country_code": "US",
-      "first_year": 2014,
-      "last_year": 2018,
-      "name": "Geisinger Medical Center",
-      "papers": 3,
-      "since_2015": 2,
-      "skin_papers": 1,
-      "top_sites": [
-        "breast",
-        "salivary",
-        "pediatric"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
       "first_year": 2000,
       "last_year": 2025,
       "name": "Henry Ford Hospital",
@@ -2472,6 +2426,21 @@
         "salivary"
       ],
       "type": "education"
+    },
+    {
+      "country": "Spain",
+      "country_code": "ES",
+      "first_year": 1996,
+      "last_year": 2014,
+      "name": "Hospital Clínic de Barcelona",
+      "papers": 3,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "soft_tissue"
+      ],
+      "type": "healthcare"
     },
     {
       "country": "Portugal",
@@ -2505,17 +2474,33 @@
       "type": "education"
     },
     {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2014,
+      "last_year": 2026,
+      "name": "Johns Hopkins Medicine",
+      "papers": 3,
+      "since_2015": 2,
+      "skin_papers": 1,
+      "top_sites": [
+        "bone",
+        "pediatric",
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Belgium",
       "country_code": "BE",
       "first_year": 1996,
-      "last_year": 2022,
+      "last_year": 2026,
       "name": "KU Leuven",
       "papers": 3,
-      "since_2015": 1,
+      "since_2015": 2,
       "skin_papers": 0,
       "top_sites": [
-        "soft_tissue",
         "salivary",
+        "soft_tissue",
         "breast"
       ],
       "type": "education"
@@ -2567,22 +2552,6 @@
         "head_neck_other"
       ],
       "type": "education"
-    },
-    {
-      "country": "India",
-      "country_code": "IN",
-      "first_year": 2014,
-      "last_year": 2023,
-      "name": "Kidwai Memorial Institute of Oncology",
-      "papers": 3,
-      "since_2015": 2,
-      "skin_papers": 2,
-      "top_sites": [
-        "skin",
-        "salivary",
-        "bone"
-      ],
-      "type": "facility"
     },
     {
       "country": "Japan",
@@ -2647,6 +2616,20 @@
       "type": "nonprofit"
     },
     {
+      "country": "Germany",
+      "country_code": "DE",
+      "first_year": 2009,
+      "last_year": 2026,
+      "name": "Ludwig-Maximilians-Universität München",
+      "papers": 3,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "education"
+    },
+    {
       "country": "United States",
       "country_code": "US",
       "first_year": 2016,
@@ -2658,52 +2641,6 @@
       "top_sites": [
         "pediatric",
         "salivary",
-        "soft_tissue"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Canada",
-      "country_code": "CA",
-      "first_year": 1985,
-      "last_year": 2022,
-      "name": "McGill University",
-      "papers": 3,
-      "since_2015": 2,
-      "skin_papers": 1,
-      "top_sites": [
-        "breast",
-        "salivary",
-        "lung"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "Morocco",
-      "country_code": "MA",
-      "first_year": 2014,
-      "last_year": 2021,
-      "name": "Mohammed V University",
-      "papers": 3,
-      "since_2015": 2,
-      "skin_papers": 0,
-      "top_sites": [
-        "lung",
-        "salivary",
-        "head_neck_other"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2018,
-      "last_year": 2025,
-      "name": "Montefiore Medical Center",
-      "papers": 3,
-      "since_2015": 3,
-      "skin_papers": 0,
-      "top_sites": [
         "soft_tissue"
       ],
       "type": "healthcare"
@@ -2723,6 +2660,22 @@
         "bone"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2014,
+      "last_year": 2020,
+      "name": "Nanjing University",
+      "papers": 3,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "soft_tissue",
+        "head_neck_other"
+      ],
+      "type": "education"
     },
     {
       "country": "Japan",
@@ -2774,18 +2727,18 @@
     {
       "country": "United States",
       "country_code": "US",
-      "first_year": 2007,
+      "first_year": 2004,
       "last_year": 2022,
-      "name": "New York University",
+      "name": "NewYork–Presbyterian Hospital",
       "papers": 3,
-      "since_2015": 1,
+      "since_2015": 2,
       "skin_papers": 1,
       "top_sites": [
         "soft_tissue",
-        "breast",
+        "salivary",
         "pediatric"
       ],
-      "type": "education"
+      "type": "healthcare"
     },
     {
       "country": "Japan",
@@ -2800,6 +2753,20 @@
         "salivary",
         "breast",
         "lung"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "Germany",
+      "country_code": "DE",
+      "first_year": 2009,
+      "last_year": 2026,
+      "name": "Pathologisches Institut",
+      "papers": 3,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
       ],
       "type": "education"
     },
@@ -2822,7 +2789,7 @@
       "country": "United Kingdom",
       "country_code": "GB",
       "first_year": 2016,
-      "last_year": 2026,
+      "last_year": 2027,
       "name": "Queen Elizabeth Hospital",
       "papers": 3,
       "since_2015": 3,
@@ -2847,22 +2814,6 @@
         "bone",
         "salivary",
         "pediatric"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "Netherlands",
-      "country_code": "NL",
-      "first_year": 2012,
-      "last_year": 2026,
-      "name": "Radboud University Nijmegen",
-      "papers": 3,
-      "since_2015": 2,
-      "skin_papers": 0,
-      "top_sites": [
-        "bone",
-        "soft_tissue",
-        "salivary"
       ],
       "type": "education"
     },
@@ -2899,35 +2850,50 @@
       "type": "healthcare"
     },
     {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2007,
+      "country": "Sweden",
+      "country_code": "SE",
+      "first_year": 2017,
       "last_year": 2026,
-      "name": "Shanghai Jiao Tong University",
+      "name": "Sahlgrenska University Hospital",
       "papers": 3,
-      "since_2015": 2,
+      "since_2015": 3,
       "skin_papers": 0,
       "top_sites": [
-        "salivary",
-        "head_neck_other"
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2020,
+      "last_year": 2026,
+      "name": "Shandong First Medical University",
+      "papers": 3,
+      "since_2015": 3,
+      "skin_papers": 0,
+      "top_sites": [
+        "head_neck_other",
+        "gyn",
+        "salivary"
       ],
       "type": "education"
     },
     {
       "country": "China",
       "country_code": "CN",
-      "first_year": 2012,
-      "last_year": 2023,
-      "name": "Shanghai Medical College of Fudan University",
+      "first_year": 2017,
+      "last_year": 2026,
+      "name": "Shanghai Tenth People's Hospital",
       "papers": 3,
-      "since_2015": 2,
+      "since_2015": 3,
       "skin_papers": 0,
       "top_sites": [
-        "breast",
-        "lung",
-        "salivary"
+        "salivary",
+        "soft_tissue",
+        "lung"
       ],
-      "type": "education"
+      "type": "healthcare"
     },
     {
       "country": "United States",
@@ -2978,6 +2944,22 @@
       "type": "education"
     },
     {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2010,
+      "last_year": 2014,
+      "name": "Sun Yat-sen University Cancer Center",
+      "papers": 3,
+      "since_2015": 0,
+      "skin_papers": 1,
+      "top_sites": [
+        "salivary",
+        "lung",
+        "breast"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Taiwan",
       "country_code": "TW",
       "first_year": 2009,
@@ -2992,6 +2974,21 @@
         "breast"
       ],
       "type": "education"
+    },
+    {
+      "country": "Taiwan",
+      "country_code": "TW",
+      "first_year": 2016,
+      "last_year": 2024,
+      "name": "Taipei Medical University-Shuang Ho Hospital",
+      "papers": 3,
+      "since_2015": 3,
+      "skin_papers": 0,
+      "top_sites": [
+        "pediatric",
+        "soft_tissue"
+      ],
+      "type": "healthcare"
     },
     {
       "country": "United States",
@@ -3028,6 +3025,22 @@
     {
       "country": "United States",
       "country_code": "US",
+      "first_year": 2020,
+      "last_year": 2026,
+      "name": "The University of Texas Health Science Center at Houston",
+      "papers": 3,
+      "since_2015": 3,
+      "skin_papers": 0,
+      "top_sites": [
+        "soft_tissue",
+        "salivary",
+        "bone"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
       "first_year": 2015,
       "last_year": 2025,
       "name": "Thomas Jefferson University",
@@ -3055,18 +3068,18 @@
       "type": "education"
     },
     {
-      "country": "Portugal",
-      "country_code": "PT",
-      "first_year": 2003,
-      "last_year": 2023,
-      "name": "Universidade do Porto",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "first_year": 2000,
+      "last_year": 2008,
+      "name": "University College London",
       "papers": 3,
-      "since_2015": 1,
-      "skin_papers": 0,
+      "since_2015": 0,
+      "skin_papers": 1,
       "top_sites": [
+        "breast",
         "bone",
-        "salivary",
-        "breast"
+        "skin"
       ],
       "type": "education"
     },
@@ -3138,22 +3151,6 @@
       "country_code": "US",
       "first_year": 2016,
       "last_year": 2026,
-      "name": "University of Chicago",
-      "papers": 3,
-      "since_2015": 3,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary",
-        "pediatric",
-        "soft_tissue"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2016,
-      "last_year": 2026,
       "name": "University of Chicago Medical Center",
       "papers": 3,
       "since_2015": 3,
@@ -3168,16 +3165,15 @@
     {
       "country": "United States",
       "country_code": "US",
-      "first_year": 2016,
-      "last_year": 2018,
-      "name": "University of Colorado Denver",
+      "first_year": 2005,
+      "last_year": 2020,
+      "name": "University of Colorado Anschutz",
       "papers": 3,
-      "since_2015": 3,
-      "skin_papers": 0,
+      "since_2015": 2,
+      "skin_papers": 1,
       "top_sites": [
-        "pediatric",
         "salivary",
-        "gyn"
+        "skin"
       ],
       "type": "education"
     },
@@ -3247,6 +3243,38 @@
     {
       "country": "United States",
       "country_code": "US",
+      "first_year": 2019,
+      "last_year": 2026,
+      "name": "University of New Mexico",
+      "papers": 3,
+      "since_2015": 3,
+      "skin_papers": 0,
+      "top_sites": [
+        "soft_tissue",
+        "salivary",
+        "pediatric"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "Italy",
+      "country_code": "IT",
+      "first_year": 2020,
+      "last_year": 2026,
+      "name": "University of Pavia",
+      "papers": 3,
+      "since_2015": 3,
+      "skin_papers": 0,
+      "top_sites": [
+        "lung",
+        "pediatric",
+        "salivary"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
       "first_year": 2003,
       "last_year": 2015,
       "name": "University of Pittsburgh",
@@ -3274,20 +3302,19 @@
       "type": "education"
     },
     {
-      "country": "Germany",
-      "country_code": "DE",
-      "first_year": 2019,
-      "last_year": 2021,
-      "name": "Universitätsklinikum des Saarlandes",
+      "country": "South Africa",
+      "country_code": "ZA",
+      "first_year": 2007,
+      "last_year": 2024,
+      "name": "University of the Witwatersrand",
       "papers": 3,
-      "since_2015": 3,
+      "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
         "salivary",
-        "lung",
         "soft_tissue"
       ],
-      "type": "healthcare"
+      "type": "education"
     },
     {
       "country": "United States",
@@ -3363,22 +3390,6 @@
         "salivary"
       ],
       "type": "education"
-    },
-    {
-      "country": "Kuwait",
-      "country_code": "KW",
-      "first_year": 2014,
-      "last_year": 2023,
-      "name": "Al-Sabah Hospital",
-      "papers": 2,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "breast",
-        "salivary",
-        "soft_tissue"
-      ],
-      "type": "healthcare"
     },
     {
       "country": "Belgium",
@@ -3475,20 +3486,50 @@
       "type": "healthcare"
     },
     {
+      "country": "Italy",
+      "country_code": "IT",
+      "first_year": 2024,
+      "last_year": 2026,
+      "name": "Azienda Socio Sanitaria Territoriale Grande Ospedale Metropolitano Niguarda",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "bone",
+        "head_neck_other"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "United States",
       "country_code": "US",
-      "first_year": 2008,
-      "last_year": 2022,
-      "name": "Boston University",
+      "first_year": 1996,
+      "last_year": 2021,
+      "name": "Beaumont Health",
       "papers": 2,
       "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
         "salivary",
-        "bone",
         "lung"
       ],
-      "type": "education"
+      "type": "nonprofit"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2023,
+      "last_year": 2025,
+      "name": "Beijing Shijitan Hospital",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "soft_tissue",
+        "bone"
+      ],
+      "type": "healthcare"
     },
     {
       "country": "United States",
@@ -3650,7 +3691,7 @@
       "country": "Hong Kong",
       "country_code": "HK",
       "first_year": 2012,
-      "last_year": 2026,
+      "last_year": 2027,
       "name": "Chinese University of Hong Kong",
       "papers": 2,
       "since_2015": 1,
@@ -3678,34 +3719,17 @@
       "type": "education"
     },
     {
-      "country": "Germany",
-      "country_code": "DE",
-      "first_year": 2021,
-      "last_year": 2025,
-      "name": "Comprehensive Cancer Center Erlangen",
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2017,
+      "last_year": 2017,
+      "name": "Coimbatore Medical College and Hospital",
       "papers": 2,
       "since_2015": 2,
       "skin_papers": 0,
       "top_sites": [
-        "lung",
         "salivary",
-        "soft_tissue"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2004,
-      "last_year": 2022,
-      "name": "Cornell University",
-      "papers": 2,
-      "since_2015": 1,
-      "skin_papers": 1,
-      "top_sites": [
-        "pediatric",
-        "soft_tissue",
-        "bone"
+        "breast"
       ],
       "type": "education"
     },
@@ -3729,20 +3753,6 @@
       "country": "United States",
       "country_code": "US",
       "first_year": 2016,
-      "last_year": 2022,
-      "name": "Dana-Farber/Harvard Cancer Center",
-      "papers": 2,
-      "since_2015": 2,
-      "skin_papers": 0,
-      "top_sites": [
-        "gyn"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2016,
       "last_year": 2025,
       "name": "Detroit Medical Center",
       "papers": 2,
@@ -3753,6 +3763,20 @@
         "lung"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "Germany",
+      "country_code": "DE",
+      "first_year": 2025,
+      "last_year": 2026,
+      "name": "Deutsches Konsortium für Translationale Krebsforschung",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "facility"
     },
     {
       "country": "Russia",
@@ -3803,18 +3827,17 @@
     {
       "country": "India",
       "country_code": "IN",
-      "first_year": 2024,
+      "first_year": 2017,
       "last_year": 2025,
-      "name": "Dr. D. Y. Patil Medical College, Hospital and Research Centre",
+      "name": "Dr. D.Y. Patil Vidyapeeth, Pune",
       "papers": 2,
       "since_2015": 2,
-      "skin_papers": 1,
+      "skin_papers": 0,
       "top_sites": [
         "head_neck_other",
-        "salivary",
-        "bone"
+        "salivary"
       ],
-      "type": "healthcare"
+      "type": "education"
     },
     {
       "country": "United Kingdom",
@@ -3877,18 +3900,30 @@
       "type": "company"
     },
     {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 1999,
-      "last_year": 2012,
-      "name": "Fujita Health University Hospital",
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2014,
+      "last_year": 2018,
+      "name": "First Hospital of Jilin University",
       "papers": 2,
-      "since_2015": 0,
+      "since_2015": 1,
       "skin_papers": 0,
+      "top_sites": [],
+      "type": "healthcare"
+    },
+    {
+      "country": "Canada",
+      "country_code": "CA",
+      "first_year": 2008,
+      "last_year": 2015,
+      "name": "Foothills Medical Centre",
+      "papers": 2,
+      "since_2015": 1,
+      "skin_papers": 1,
       "top_sites": [
-        "breast",
-        "gyn",
-        "salivary"
+        "bone",
+        "soft_tissue",
+        "head_neck_other"
       ],
       "type": "healthcare"
     },
@@ -3941,6 +3976,22 @@
       "type": "education"
     },
     {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2015,
+      "last_year": 2018,
+      "name": "Geisinger Medical Center",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "breast",
+        "salivary",
+        "bone"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Turkey",
       "country_code": "TR",
       "first_year": 2014,
@@ -3961,6 +4012,36 @@
       "first_year": 2010,
       "last_year": 2010,
       "name": "Haikou City People's Hospital",
+      "papers": 2,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "head_neck_other"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2010,
+      "last_year": 2010,
+      "name": "Hainan General Hospital",
+      "papers": 2,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "head_neck_other"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2012,
+      "last_year": 2013,
+      "name": "Hainan Medical College Hospital",
       "papers": 2,
       "since_2015": 0,
       "skin_papers": 0,
@@ -4024,21 +4105,6 @@
       "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Spain",
-      "country_code": "ES",
-      "first_year": 1996,
-      "last_year": 2014,
-      "name": "Hospital Clínic de Barcelona",
-      "papers": 2,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "soft_tissue",
         "salivary"
       ],
       "type": "healthcare"
@@ -4135,22 +4201,6 @@
         "salivary"
       ],
       "type": "education"
-    },
-    {
-      "country": "France",
-      "country_code": "FR",
-      "first_year": 2003,
-      "last_year": 2013,
-      "name": "Hôpital Bretonneau",
-      "papers": 2,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "breast",
-        "pediatric",
-        "salivary"
-      ],
-      "type": "healthcare"
     },
     {
       "country": "Canada",
@@ -4279,6 +4329,22 @@
       "type": "healthcare"
     },
     {
+      "country": "Germany",
+      "country_code": "DE",
+      "first_year": 2011,
+      "last_year": 2023,
+      "name": "Institut für Pathologie, Neuropathologie und Molekularpathologie Hannover Zentrum",
+      "papers": 2,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "bone",
+        "salivary",
+        "breast"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Portugal",
       "country_code": "PT",
       "first_year": 1996,
@@ -4293,20 +4359,34 @@
       "type": "healthcare"
     },
     {
-      "country": "Italy",
-      "country_code": "IT",
-      "first_year": 2007,
-      "last_year": 2021,
-      "name": "Istituti di Ricovero e Cura a Carattere Scientifico",
+      "country": "Portugal",
+      "country_code": "PT",
+      "first_year": 1996,
+      "last_year": 1996,
+      "name": "Instituto Português de Oncologia de Coimbra Francisco Gentil",
       "papers": 2,
-      "since_2015": 1,
+      "since_2015": 0,
       "skin_papers": 0,
       "top_sites": [
-        "lung",
-        "pediatric",
-        "bone"
+        "salivary"
       ],
-      "type": "healthcare"
+      "type": "government"
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
+      "first_year": 2019,
+      "last_year": 2024,
+      "name": "International University of Health and Welfare",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "gyn",
+        "head_neck_other"
+      ],
+      "type": "education"
     },
     {
       "country": "Italy",
@@ -4358,6 +4438,22 @@
     {
       "country": "China",
       "country_code": "CN",
+      "first_year": 2011,
+      "last_year": 2018,
+      "name": "Jiangsu Province Hospital",
+      "papers": 2,
+      "since_2015": 1,
+      "skin_papers": 1,
+      "top_sites": [
+        "head_neck_other",
+        "skin",
+        "breast"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
       "first_year": 2013,
       "last_year": 2014,
       "name": "Jinan University",
@@ -4369,22 +4465,6 @@
         "salivary"
       ],
       "type": "education"
-    },
-    {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 2009,
-      "last_year": 2015,
-      "name": "Juntendo University Hospital",
-      "papers": 2,
-      "since_2015": 1,
-      "skin_papers": 1,
-      "top_sites": [
-        "salivary",
-        "skin",
-        "lung"
-      ],
-      "type": "healthcare"
     },
     {
       "country": "Japan",
@@ -4570,22 +4650,6 @@
       "type": "healthcare"
     },
     {
-      "country": "South Korea",
-      "country_code": "KR",
-      "first_year": 2010,
-      "last_year": 2016,
-      "name": "Kyung Hee University",
-      "papers": 2,
-      "since_2015": 1,
-      "skin_papers": 1,
-      "top_sites": [
-        "salivary",
-        "breast",
-        "head_neck_other"
-      ],
-      "type": "education"
-    },
-    {
       "country": "India",
       "country_code": "IN",
       "first_year": 2016,
@@ -4632,21 +4696,6 @@
       "type": "education"
     },
     {
-      "country": "Sweden",
-      "country_code": "SE",
-      "first_year": 2009,
-      "last_year": 2012,
-      "name": "Lund University",
-      "papers": 2,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "soft_tissue",
-        "lung"
-      ],
-      "type": "education"
-    },
-    {
       "country": "Thailand",
       "country_code": "TH",
       "first_year": 2017,
@@ -4658,6 +4707,37 @@
       "top_sites": [
         "head_neck_other",
         "salivary"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "first_year": 2019,
+      "last_year": 2025,
+      "name": "Manchester University NHS Foundation Trust",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "soft_tissue"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Czechia",
+      "country_code": "CZ",
+      "first_year": 2018,
+      "last_year": 2022,
+      "name": "Masaryk University",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "lung",
+        "salivary",
+        "soft_tissue"
       ],
       "type": "education"
     },
@@ -4694,18 +4774,18 @@
       "type": "healthcare"
     },
     {
-      "country": "India",
-      "country_code": "IN",
-      "first_year": 2009,
-      "last_year": 2014,
-      "name": "Medical College and Hospital, Kolkata",
+      "country": "Canada",
+      "country_code": "CA",
+      "first_year": 1985,
+      "last_year": 2022,
+      "name": "McGill University",
       "papers": 2,
-      "since_2015": 0,
+      "since_2015": 1,
       "skin_papers": 1,
       "top_sites": [
-        "bone",
-        "skin",
-        "salivary"
+        "salivary",
+        "breast",
+        "lung"
       ],
       "type": "education"
     },
@@ -4722,6 +4802,20 @@
         "breast"
       ],
       "type": "education"
+    },
+    {
+      "country": "Greece",
+      "country_code": "GR",
+      "first_year": 2016,
+      "last_year": 2016,
+      "name": "Metaxa Hospital",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "breast"
+      ],
+      "type": "healthcare"
     },
     {
       "country": "Serbia",
@@ -4750,22 +4844,6 @@
       "skin_papers": 0,
       "top_sites": [
         "pediatric"
-      ],
-      "type": "government"
-    },
-    {
-      "country": "Russia",
-      "country_code": "RU",
-      "first_year": 2023,
-      "last_year": 2026,
-      "name": "Ministry of Health of the Russian Federation",
-      "papers": 2,
-      "since_2015": 2,
-      "skin_papers": 0,
-      "top_sites": [
-        "soft_tissue",
-        "pediatric",
-        "bone"
       ],
       "type": "government"
     },
@@ -4804,6 +4882,20 @@
     {
       "country": "United States",
       "country_code": "US",
+      "first_year": 2018,
+      "last_year": 2020,
+      "name": "Montefiore Einstein Comprehensive Cancer Center",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "soft_tissue"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
       "first_year": 2017,
       "last_year": 2024,
       "name": "Moores Cancer Center",
@@ -4814,6 +4906,21 @@
         "salivary"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
+      "first_year": 2021,
+      "last_year": 2024,
+      "name": "Nagoya University",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "gyn"
+      ],
+      "type": "education"
     },
     {
       "country": "Japan",
@@ -4834,6 +4941,21 @@
     {
       "country": "China",
       "country_code": "CN",
+      "first_year": 2017,
+      "last_year": 2020,
+      "name": "Nanjing General Hospital of Nanjing Military Command",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "soft_tissue"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
       "first_year": 2011,
       "last_year": 2017,
       "name": "Nanjing Medical University",
@@ -4844,22 +4966,6 @@
         "salivary",
         "soft_tissue",
         "breast"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2014,
-      "last_year": 2017,
-      "name": "Nanjing University",
-      "papers": 2,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary",
-        "soft_tissue",
-        "head_neck_other"
       ],
       "type": "education"
     },
@@ -4893,22 +4999,6 @@
         "salivary"
       ],
       "type": "healthcare"
-    },
-    {
-      "country": "Singapore",
-      "country_code": "SG",
-      "first_year": 2018,
-      "last_year": 2022,
-      "name": "National University of Singapore",
-      "papers": 2,
-      "since_2015": 2,
-      "skin_papers": 0,
-      "top_sites": [
-        "head_neck_other",
-        "salivary",
-        "gyn"
-      ],
-      "type": "education"
     },
     {
       "country": "United States",
@@ -4945,18 +5035,16 @@
     {
       "country": "United States",
       "country_code": "US",
-      "first_year": 2004,
+      "first_year": 2007,
       "last_year": 2022,
-      "name": "NewYork–Presbyterian Hospital",
+      "name": "New York University",
       "papers": 2,
       "since_2015": 1,
       "skin_papers": 1,
       "top_sites": [
-        "salivary",
-        "soft_tissue",
-        "bone"
+        "soft_tissue"
       ],
-      "type": "healthcare"
+      "type": "education"
     },
     {
       "country": "Japan",
@@ -5053,16 +5141,16 @@
       "type": "healthcare"
     },
     {
-      "country": "India",
-      "country_code": "IN",
-      "first_year": 2024,
-      "last_year": 2025,
-      "name": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2012,
+      "last_year": 2022,
+      "name": "Peking University",
       "papers": 2,
-      "since_2015": 2,
+      "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
-        "breast",
+        "bone",
         "salivary"
       ],
       "type": "education"
@@ -5172,6 +5260,21 @@
       "type": "healthcare"
     },
     {
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "first_year": 1998,
+      "last_year": 2009,
+      "name": "Royal Victoria Hospital",
+      "papers": 2,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "gyn",
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Indonesia",
       "country_code": "ID",
       "first_year": 2023,
@@ -5197,20 +5300,6 @@
       "top_sites": [
         "breast",
         "head_neck_other",
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Sweden",
-      "country_code": "SE",
-      "first_year": 2017,
-      "last_year": 2025,
-      "name": "Sahlgrenska University Hospital",
-      "papers": 2,
-      "since_2015": 2,
-      "skin_papers": 0,
-      "top_sites": [
         "salivary"
       ],
       "type": "healthcare"
@@ -5249,17 +5338,32 @@
     {
       "country": "China",
       "country_code": "CN",
-      "first_year": 2017,
-      "last_year": 2020,
-      "name": "Shanghai Tenth People's Hospital",
+      "first_year": 2020,
+      "last_year": 2021,
+      "name": "Shandong Provincial Hospital",
       "papers": 2,
       "since_2015": 2,
       "skin_papers": 0,
       "top_sites": [
-        "salivary",
-        "soft_tissue"
+        "head_neck_other"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2012,
+      "last_year": 2023,
+      "name": "Shanghai Medical College of Fudan University",
+      "papers": 2,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "breast",
+        "lung",
+        "salivary"
+      ],
+      "type": "education"
     },
     {
       "country": "Japan",
@@ -5341,6 +5445,53 @@
       "type": "healthcare"
     },
     {
+      "country": "Sweden",
+      "country_code": "SE",
+      "first_year": 2009,
+      "last_year": 2012,
+      "name": "Skåne University Hospital",
+      "papers": 2,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "soft_tissue",
+        "lung"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Czechia",
+      "country_code": "CZ",
+      "first_year": 2018,
+      "last_year": 2022,
+      "name": "St. Anne's University Hospital Brno",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "lung",
+        "salivary",
+        "soft_tissue"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Greece",
+      "country_code": "GR",
+      "first_year": 2014,
+      "last_year": 2022,
+      "name": "St. Luke's Hospital",
+      "papers": 2,
+      "since_2015": 1,
+      "skin_papers": 1,
+      "top_sites": [
+        "breast",
+        "head_neck_other",
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "China",
       "country_code": "CN",
       "first_year": 2018,
@@ -5355,22 +5506,6 @@
         "head_neck_other"
       ],
       "type": "facility"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 1994,
-      "last_year": 2022,
-      "name": "State University of New York",
-      "papers": 2,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "pediatric",
-        "soft_tissue",
-        "bone"
-      ],
-      "type": "education"
     },
     {
       "country": "Egypt",
@@ -5404,22 +5539,6 @@
       "type": "healthcare"
     },
     {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2014,
-      "last_year": 2014,
-      "name": "Sun Yat-sen University Cancer Center",
-      "papers": 2,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "lung",
-        "salivary",
-        "breast"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "Canada",
       "country_code": "CA",
       "first_year": 2011,
@@ -5430,21 +5549,6 @@
       "skin_papers": 0,
       "top_sites": [
         "salivary",
-        "soft_tissue"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Taiwan",
-      "country_code": "TW",
-      "first_year": 2016,
-      "last_year": 2023,
-      "name": "Taipei Medical University-Shuang Ho Hospital",
-      "papers": 2,
-      "since_2015": 2,
-      "skin_papers": 0,
-      "top_sites": [
-        "pediatric",
         "soft_tissue"
       ],
       "type": "healthcare"
@@ -5528,6 +5632,22 @@
     {
       "country": "Japan",
       "country_code": "JP",
+      "first_year": 1996,
+      "last_year": 2022,
+      "name": "Tochigi Medical Center",
+      "papers": 2,
+      "since_2015": 1,
+      "skin_papers": 1,
+      "top_sites": [
+        "head_neck_other",
+        "salivary",
+        "skin"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
       "first_year": 1995,
       "last_year": 2003,
       "name": "Tokai University",
@@ -5572,19 +5692,20 @@
       "type": "education"
     },
     {
-      "country": "Canada",
-      "country_code": "CA",
-      "first_year": 1995,
-      "last_year": 2011,
-      "name": "Toronto General Hospital",
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2020,
+      "last_year": 2026,
+      "name": "Tongji University",
       "papers": 2,
-      "since_2015": 0,
+      "since_2015": 2,
       "skin_papers": 0,
       "top_sites": [
         "salivary",
+        "lung",
         "soft_tissue"
       ],
-      "type": "healthcare"
+      "type": "education"
     },
     {
       "country": "Indonesia",
@@ -5599,21 +5720,6 @@
         "head_neck_other"
       ],
       "type": "education"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 1991,
-      "last_year": 2007,
-      "name": "United States Department of Veterans Affairs",
-      "papers": 2,
-      "since_2015": 0,
-      "skin_papers": 1,
-      "top_sites": [
-        "soft_tissue",
-        "head_neck_other"
-      ],
-      "type": "government"
     },
     {
       "country": "Brazil",
@@ -5634,6 +5740,20 @@
     {
       "country": "Brazil",
       "country_code": "BR",
+      "first_year": 2004,
+      "last_year": 2023,
+      "name": "Universidade Federal de Pelotas",
+      "papers": 2,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "Brazil",
+      "country_code": "BR",
       "first_year": 2008,
       "last_year": 2009,
       "name": "Universidade Federal de Uberlândia",
@@ -5646,6 +5766,36 @@
         "lung"
       ],
       "type": "education"
+    },
+    {
+      "country": "Portugal",
+      "country_code": "PT",
+      "first_year": 2003,
+      "last_year": 2023,
+      "name": "Universidade do Porto",
+      "papers": 2,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "bone"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "Belgium",
+      "country_code": "BE",
+      "first_year": 2022,
+      "last_year": 2026,
+      "name": "Universitair Ziekenhuis Leuven",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "soft_tissue"
+      ],
+      "type": "healthcare"
     },
     {
       "country": "Indonesia",
@@ -5706,6 +5856,22 @@
     {
       "country": "Czechia",
       "country_code": "CZ",
+      "first_year": 2015,
+      "last_year": 2021,
+      "name": "University Hospital Hradec Králové",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary",
+        "soft_tissue",
+        "bone"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Czechia",
+      "country_code": "CZ",
       "first_year": 2005,
       "last_year": 2024,
       "name": "University Hospital Plzen",
@@ -5716,22 +5882,6 @@
         "bone",
         "head_neck_other",
         "lung"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Greece",
-      "country_code": "GR",
-      "first_year": 2012,
-      "last_year": 2014,
-      "name": "University Hospital of Larissa",
-      "papers": 2,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary",
-        "breast",
-        "head_neck_other"
       ],
       "type": "healthcare"
     },
@@ -5863,22 +6013,6 @@
       "country_code": "US",
       "first_year": 2026,
       "last_year": 2026,
-      "name": "University of California, Davis",
-      "papers": 2,
-      "since_2015": 2,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary",
-        "breast",
-        "gyn"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2026,
-      "last_year": 2026,
       "name": "University of Central Florida",
       "papers": 2,
       "since_2015": 2,
@@ -5892,17 +6026,34 @@
     {
       "country": "United States",
       "country_code": "US",
-      "first_year": 2018,
-      "last_year": 2020,
-      "name": "University of Colorado Anschutz",
+      "first_year": 2016,
+      "last_year": 2021,
+      "name": "University of Chicago",
       "papers": 2,
       "since_2015": 2,
-      "skin_papers": 1,
+      "skin_papers": 0,
       "top_sites": [
-        "skin",
-        "salivary"
+        "salivary",
+        "pediatric",
+        "soft_tissue"
       ],
       "type": "education"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 1977,
+      "last_year": 2016,
+      "name": "University of Cincinnati Medical Center",
+      "papers": 2,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "pediatric",
+        "soft_tissue",
+        "salivary"
+      ],
+      "type": "healthcare"
     },
     {
       "country": "Greece",
@@ -5934,20 +6085,6 @@
       "type": "education"
     },
     {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2019,
-      "last_year": 2026,
-      "name": "University of Florida Health",
-      "papers": 2,
-      "since_2015": 2,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "education"
-    },
-    {
       "country": "Italy",
       "country_code": "IT",
       "first_year": 1996,
@@ -5967,7 +6104,7 @@
       "country": "Hong Kong",
       "country_code": "HK",
       "first_year": 2015,
-      "last_year": 2026,
+      "last_year": 2027,
       "name": "University of Hong Kong",
       "papers": 2,
       "since_2015": 2,
@@ -6088,17 +6225,15 @@
       "type": "healthcare"
     },
     {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2022,
-      "last_year": 2026,
-      "name": "University of New Mexico",
+      "country": "Serbia",
+      "country_code": "RS",
+      "first_year": 2016,
+      "last_year": 2021,
+      "name": "University of Nis",
       "papers": 2,
       "since_2015": 2,
       "skin_papers": 0,
       "top_sites": [
-        "soft_tissue",
-        "pediatric",
         "salivary"
       ],
       "type": "education"
@@ -6153,21 +6288,6 @@
     {
       "country": "Italy",
       "country_code": "IT",
-      "first_year": 2020,
-      "last_year": 2021,
-      "name": "University of Pavia",
-      "papers": 2,
-      "since_2015": 2,
-      "skin_papers": 0,
-      "top_sites": [
-        "lung",
-        "pediatric"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "Italy",
-      "country_code": "IT",
       "first_year": 2021,
       "last_year": 2022,
       "name": "University of Perugia",
@@ -6193,22 +6313,6 @@
         "bone",
         "head_neck_other",
         "lung"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 2015,
-      "last_year": 2017,
-      "name": "University of Shimane",
-      "papers": 2,
-      "since_2015": 2,
-      "skin_papers": 0,
-      "top_sites": [
-        "head_neck_other",
-        "bone",
-        "salivary"
       ],
       "type": "education"
     },
@@ -6307,19 +6411,20 @@
       "type": "education"
     },
     {
-      "country": "South Africa",
-      "country_code": "ZA",
-      "first_year": 2007,
-      "last_year": 2024,
-      "name": "University of the Witwatersrand",
+      "country": "Germany",
+      "country_code": "DE",
+      "first_year": 2019,
+      "last_year": 2021,
+      "name": "Universitätsklinikum des Saarlandes",
       "papers": 2,
-      "since_2015": 1,
+      "since_2015": 2,
       "skin_papers": 0,
       "top_sites": [
         "salivary",
+        "lung",
         "soft_tissue"
       ],
-      "type": "education"
+      "type": "healthcare"
     },
     {
       "country": "France",
@@ -6414,6 +6519,21 @@
         "pediatric"
       ],
       "type": "education"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2018,
+      "last_year": 2026,
+      "name": "West China Medical Center of Sichuan University",
+      "papers": 2,
+      "since_2015": 2,
+      "skin_papers": 0,
+      "top_sites": [
+        "head_neck_other",
+        "salivary"
+      ],
+      "type": "healthcare"
     },
     {
       "country": "Japan",
@@ -6531,6 +6651,37 @@
         "gyn",
         "salivary",
         "soft_tissue"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "Turkey",
+      "country_code": "TR",
+      "first_year": 2018,
+      "last_year": 2018,
+      "name": "Acıbadem University Atakent Hospital",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "gyn",
+        "salivary",
+        "soft_tissue"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2025,
+      "last_year": 2025,
+      "name": "Adani Institute of Higher Education and Research",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "gyn",
+        "salivary"
       ],
       "type": "education"
     },
@@ -6743,6 +6894,21 @@
       "type": "education"
     },
     {
+      "country": "Kuwait",
+      "country_code": "KW",
+      "first_year": 2023,
+      "last_year": 2023,
+      "name": "Al-Sabah Hospital",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "breast",
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "United States",
       "country_code": "US",
       "first_year": 2018,
@@ -6846,6 +7012,20 @@
       "type": "nonprofit"
     },
     {
+      "country": "HT",
+      "country_code": "HT",
+      "first_year": 2019,
+      "last_year": 2019,
+      "name": "American University of the Caribbean",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "soft_tissue"
+      ],
+      "type": "education"
+    },
+    {
       "country": "United States",
       "country_code": "US",
       "first_year": 2025,
@@ -6859,6 +7039,20 @@
         "pediatric"
       ],
       "type": "facility"
+    },
+    {
+      "country": "Netherlands",
+      "country_code": "NL",
+      "first_year": 2018,
+      "last_year": 2018,
+      "name": "Amsterdam UMC",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "bone"
+      ],
+      "type": "healthcare"
     },
     {
       "country": "Netherlands",
@@ -6888,6 +7082,20 @@
         "salivary"
       ],
       "type": "education"
+    },
+    {
+      "country": "Turkey",
+      "country_code": "TR",
+      "first_year": 2008,
+      "last_year": 2008,
+      "name": "Ankara Atatürk Eğitim ve Araştırma Hastanesi",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "breast"
+      ],
+      "type": "healthcare"
     },
     {
       "country": "Turkey",
@@ -6927,7 +7135,9 @@
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
-      "top_sites": [],
+      "top_sites": [
+        "breast"
+      ],
       "type": "education"
     },
     {
@@ -6975,6 +7185,22 @@
       "type": "education"
     },
     {
+      "country": "Canada",
+      "country_code": "CA",
+      "first_year": 2022,
+      "last_year": 2022,
+      "name": "Arnie Charbonneau Cancer Institute",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 1,
+      "top_sites": [
+        "lung",
+        "salivary",
+        "skin"
+      ],
+      "type": "facility"
+    },
+    {
       "country": "India",
       "country_code": "IN",
       "first_year": 2020,
@@ -7019,6 +7245,21 @@
       "type": "healthcare"
     },
     {
+      "country": "Japan",
+      "country_code": "JP",
+      "first_year": 2002,
+      "last_year": 2002,
+      "name": "Asahikawa Medical University",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "bone",
+        "salivary"
+      ],
+      "type": "education"
+    },
+    {
       "country": "South Korea",
       "country_code": "KR",
       "first_year": 2018,
@@ -7059,6 +7300,20 @@
         "soft_tissue"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2023,
+      "last_year": 2023,
+      "name": "Astellas Pharma (United States)",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "company"
     },
     {
       "country": "India",
@@ -7106,16 +7361,28 @@
     {
       "country": "Italy",
       "country_code": "IT",
-      "first_year": 2024,
-      "last_year": 2024,
-      "name": "Azienda Socio Sanitaria Territoriale Grande Ospedale Metropolitano Niguarda",
+      "first_year": 2003,
+      "last_year": 2003,
+      "name": "Azienda Ospedaliera Sant'Andrea",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Italy",
+      "country_code": "IT",
+      "first_year": 2026,
+      "last_year": 2026,
+      "name": "Azienda Socio Sanitaria Territoriale degli Spedali Civili di Brescia",
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
-        "bone",
-        "head_neck_other",
-        "lung"
+        "salivary"
       ],
       "type": "healthcare"
     },
@@ -7148,6 +7415,21 @@
       "type": "healthcare"
     },
     {
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2012,
+      "last_year": 2012,
+      "name": "Babu Banarasi Das University",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "bone",
+        "salivary"
+      ],
+      "type": "education"
+    },
+    {
       "country": "Turkey",
       "country_code": "TR",
       "first_year": 2018,
@@ -7177,6 +7459,20 @@
       "type": "healthcare"
     },
     {
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2009,
+      "last_year": 2009,
+      "name": "Bankura Sammilani Medical College",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "education"
+    },
+    {
       "country": "United States",
       "country_code": "US",
       "first_year": 2021,
@@ -7189,21 +7485,6 @@
         "skin"
       ],
       "type": "healthcare"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2021,
-      "last_year": 2021,
-      "name": "Beaumont Health",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "lung",
-        "salivary"
-      ],
-      "type": "nonprofit"
     },
     {
       "country": "China",
@@ -7256,20 +7537,6 @@
       "country_code": "CN",
       "first_year": 2025,
       "last_year": 2025,
-      "name": "Beijing Shijitan Hospital",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "soft_tissue"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2025,
-      "last_year": 2025,
       "name": "Beijing Tongren Hospital",
       "papers": 1,
       "since_2015": 1,
@@ -7280,6 +7547,20 @@
         "salivary"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "Russia",
+      "country_code": "RU",
+      "first_year": 2025,
+      "last_year": 2025,
+      "name": "Belgorod National Research University",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "education"
     },
     {
       "country": "Germany",
@@ -7322,37 +7603,6 @@
         "breast"
       ],
       "type": "education"
-    },
-    {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2011,
-      "last_year": 2011,
-      "name": "Binzhou Medical University",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "head_neck_other",
-        "salivary"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "Nepal",
-      "country_code": "NP",
-      "first_year": 2023,
-      "last_year": 2023,
-      "name": "Bir Hospital",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "gyn",
-        "lung",
-        "salivary"
-      ],
-      "type": "healthcare"
     },
     {
       "country": "United Kingdom",
@@ -7412,6 +7662,22 @@
         "salivary"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2022,
+      "last_year": 2022,
+      "name": "Boston University",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "bone",
+        "lung",
+        "salivary"
+      ],
+      "type": "education"
     },
     {
       "country": "United States",
@@ -7622,22 +7888,6 @@
     {
       "country": "France",
       "country_code": "FR",
-      "first_year": 2019,
-      "last_year": 2019,
-      "name": "Centre Hospitalier Régional et Universitaire de Nancy",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "bone",
-        "pediatric",
-        "soft_tissue"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "France",
-      "country_code": "FR",
       "first_year": 2011,
       "last_year": 2011,
       "name": "Centre Hospitalier Universitaire de Lille",
@@ -7725,6 +7975,20 @@
         "soft_tissue"
       ],
       "type": "facility"
+    },
+    {
+      "country": "Canada",
+      "country_code": "CA",
+      "first_year": 2020,
+      "last_year": 2020,
+      "name": "Centre hospitalier de Lanaudière",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "breast"
+      ],
+      "type": "healthcare"
     },
     {
       "country": "France",
@@ -7916,6 +8180,22 @@
       "type": "healthcare"
     },
     {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2025,
+      "last_year": 2025,
+      "name": "Chengdu Fifth People's Hospital",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 1,
+      "top_sites": [
+        "bone",
+        "head_neck_other",
+        "lung"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Japan",
       "country_code": "JP",
       "first_year": 1998,
@@ -7950,6 +8230,20 @@
       "country_code": "JP",
       "first_year": 2021,
       "last_year": 2021,
+      "name": "Chiba University Hospital",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
+      "first_year": 2021,
+      "last_year": 2021,
       "name": "Chibaken Saiseikai Narashino Hospital",
       "papers": 1,
       "since_2015": 1,
@@ -7973,6 +8267,21 @@
         "soft_tissue"
       ],
       "type": "nonprofit"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2016,
+      "last_year": 2016,
+      "name": "Children's Hospital Colorado",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "gyn",
+        "pediatric"
+      ],
+      "type": "healthcare"
     },
     {
       "country": "Australia",
@@ -8085,6 +8394,21 @@
       "country_code": "CN",
       "first_year": 2010,
       "last_year": 2010,
+      "name": "China-Japan Friendship Hospital",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "breast",
+        "gyn"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2010,
+      "last_year": 2010,
       "name": "Chinese PLA General Hospital",
       "papers": 1,
       "since_2015": 0,
@@ -8094,21 +8418,6 @@
         "skin"
       ],
       "type": "healthcare"
-    },
-    {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2010,
-      "last_year": 2010,
-      "name": "Chinese People's Liberation Army",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 1,
-      "top_sites": [
-        "salivary",
-        "skin"
-      ],
-      "type": "government"
     },
     {
       "country": "Nepal",
@@ -8141,21 +8450,6 @@
       "type": "education"
     },
     {
-      "country": "South Korea",
-      "country_code": "KR",
-      "first_year": 2012,
-      "last_year": 2012,
-      "name": "Chosun University Hospital",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "head_neck_other",
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "Japan",
       "country_code": "JP",
       "first_year": 2003,
@@ -8182,20 +8476,6 @@
         "head_neck_other"
       ],
       "type": "education"
-    },
-    {
-      "country": "South Korea",
-      "country_code": "KR",
-      "first_year": 2025,
-      "last_year": 2025,
-      "name": "Chung-Ang University Healthcare System",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "head_neck_other"
-      ],
-      "type": "healthcare"
     },
     {
       "country": "South Korea",
@@ -8267,6 +8547,20 @@
       "top_sites": [
         "lung",
         "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Belgium",
+      "country_code": "BE",
+      "first_year": 2006,
+      "last_year": 2006,
+      "name": "Cliniques Universitaires Saint-Luc",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "soft_tissue"
       ],
       "type": "healthcare"
     },
@@ -8421,18 +8715,32 @@
     {
       "country": "United States",
       "country_code": "US",
-      "first_year": 2022,
-      "last_year": 2022,
-      "name": "Crozer-Keystone Health System",
+      "first_year": 1996,
+      "last_year": 1996,
+      "name": "Corewell Health William Beaumont University Hospital",
       "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
       "top_sites": [
-        "breast",
-        "head_neck_other",
         "salivary"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2004,
+      "last_year": 2004,
+      "name": "Cornell University",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 1,
+      "top_sites": [
+        "bone",
+        "breast",
+        "lung"
+      ],
+      "type": "education"
     },
     {
       "country": "United States",
@@ -8534,14 +8842,14 @@
     {
       "country": "India",
       "country_code": "IN",
-      "first_year": 2025,
-      "last_year": 2025,
-      "name": "Datta Meghe Institute of Higher Education and Research",
+      "first_year": 2024,
+      "last_year": 2024,
+      "name": "Davangere University",
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
-        "gyn",
+        "head_neck_other",
         "salivary"
       ],
       "type": "education"
@@ -8575,20 +8883,6 @@
         "salivary"
       ],
       "type": "education"
-    },
-    {
-      "country": "Germany",
-      "country_code": "DE",
-      "first_year": 2025,
-      "last_year": 2025,
-      "name": "Deutsches Konsortium für Translationale Krebsforschung",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "facility"
     },
     {
       "country": "Nepal",
@@ -8649,6 +8943,22 @@
       "type": "healthcare"
     },
     {
+      "country": "Poland",
+      "country_code": "PL",
+      "first_year": 2004,
+      "last_year": 2004,
+      "name": "Dolnośląskie Centrum Onkologii",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "breast",
+        "lung",
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "United States",
       "country_code": "US",
       "first_year": 2022,
@@ -8680,6 +8990,21 @@
       "type": "healthcare"
     },
     {
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2025,
+      "last_year": 2025,
+      "name": "Dr. D. Y. Patil Medical College, Hospital and Research Centre",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "head_neck_other",
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Iran",
       "country_code": "IR",
       "first_year": 2010,
@@ -8692,20 +9017,6 @@
         "salivary"
       ],
       "type": "healthcare"
-    },
-    {
-      "country": "India",
-      "country_code": "IN",
-      "first_year": 2012,
-      "last_year": 2012,
-      "name": "Dr. R. Ahmed Dental College and Hospital",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "education"
     },
     {
       "country": "India",
@@ -8816,6 +9127,20 @@
       "type": "education"
     },
     {
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "first_year": 2015,
+      "last_year": 2015,
+      "name": "East Sussex Healthcare NHS Trust",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Japan",
       "country_code": "JP",
       "first_year": 2021,
@@ -8858,20 +9183,6 @@
       "type": "education"
     },
     {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 2015,
-      "last_year": 2015,
-      "name": "Ehime University Hospital",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "United States",
       "country_code": "US",
       "first_year": 2020,
@@ -8897,6 +9208,22 @@
       "since_2015": 0,
       "skin_papers": 0,
       "top_sites": [],
+      "type": "healthcare"
+    },
+    {
+      "country": "Netherlands",
+      "country_code": "NL",
+      "first_year": 2008,
+      "last_year": 2008,
+      "name": "Erasmus MC",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 1,
+      "top_sites": [
+        "bone",
+        "skin",
+        "soft_tissue"
+      ],
       "type": "healthcare"
     },
     {
@@ -8930,6 +9257,21 @@
       "type": "education"
     },
     {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2007,
+      "last_year": 2007,
+      "name": "Eye & ENT Hospital of Fudan University",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "head_neck_other",
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Czechia",
       "country_code": "CZ",
       "first_year": 2002,
@@ -8942,20 +9284,6 @@
         "breast",
         "salivary",
         "skin"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Italy",
-      "country_code": "IT",
-      "first_year": 2017,
-      "last_year": 2017,
-      "name": "Federico II University Hospital",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
       ],
       "type": "healthcare"
     },
@@ -9037,6 +9365,18 @@
     {
       "country": "China",
       "country_code": "CN",
+      "first_year": 2018,
+      "last_year": 2018,
+      "name": "First Bethune Hospital of Jilin University",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [],
+      "type": "healthcare"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
       "first_year": 2025,
       "last_year": 2025,
       "name": "First Hospital of China Medical University",
@@ -9052,34 +9392,6 @@
     {
       "country": "China",
       "country_code": "CN",
-      "first_year": 2018,
-      "last_year": 2018,
-      "name": "First Hospital of Jilin University",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [],
-      "type": "healthcare"
-    },
-    {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2011,
-      "last_year": 2011,
-      "name": "First Hospital of Xi'an",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 1,
-      "top_sites": [
-        "breast",
-        "lung",
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "China",
-      "country_code": "CN",
       "first_year": 2014,
       "last_year": 2014,
       "name": "First People's Hospital of Foshan",
@@ -9089,36 +9401,6 @@
       "top_sites": [
         "lung",
         "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Canada",
-      "country_code": "CA",
-      "first_year": 2015,
-      "last_year": 2015,
-      "name": "Foothills Medical Centre",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "bone",
-        "head_neck_other",
-        "lung"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "India",
-      "country_code": "IN",
-      "first_year": 2015,
-      "last_year": 2015,
-      "name": "Fortis Hospital",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "head_neck_other"
       ],
       "type": "healthcare"
     },
@@ -9168,17 +9450,16 @@
     {
       "country": "Japan",
       "country_code": "JP",
-      "first_year": 2023,
-      "last_year": 2023,
-      "name": "Fujiyoshida Municipal Medical Center",
+      "first_year": 2012,
+      "last_year": 2012,
+      "name": "Fujita Health University Hospital",
       "papers": 1,
-      "since_2015": 1,
+      "since_2015": 0,
       "skin_papers": 0,
       "top_sites": [
-        "lung",
-        "salivary"
+        "breast"
       ],
-      "type": "facility"
+      "type": "healthcare"
     },
     {
       "country": "Japan",
@@ -9259,7 +9540,9 @@
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
-      "top_sites": [],
+      "top_sites": [
+        "breast"
+      ],
       "type": "education"
     },
     {
@@ -9276,21 +9559,6 @@
         "salivary"
       ],
       "type": "healthcare"
-    },
-    {
-      "country": "Vietnam",
-      "country_code": "VN",
-      "first_year": 2016,
-      "last_year": 2016,
-      "name": "General Department of Preventive Medicine",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "pediatric",
-        "soft_tissue"
-      ],
-      "type": "government"
     },
     {
       "country": "China",
@@ -9333,20 +9601,6 @@
         "salivary"
       ],
       "type": "facility"
-    },
-    {
-      "country": "Ghana",
-      "country_code": "GH",
-      "first_year": 2019,
-      "last_year": 2019,
-      "name": "Ghana Health Service",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "government"
     },
     {
       "country": "United States",
@@ -9551,16 +9805,17 @@
       "type": "healthcare"
     },
     {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2013,
-      "last_year": 2013,
-      "name": "Hainan Medical College Hospital",
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2025,
+      "last_year": 2025,
+      "name": "HCA Healthcare",
       "papers": 1,
-      "since_2015": 0,
+      "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
-        "salivary"
+        "lung",
+        "soft_tissue"
       ],
       "type": "healthcare"
     },
@@ -9584,7 +9839,7 @@
       "country_code": "JP",
       "first_year": 2000,
       "last_year": 2000,
-      "name": "Hamamatsu University",
+      "name": "Hamamatsu University School of Medicine",
       "papers": 1,
       "since_2015": 0,
       "skin_papers": 0,
@@ -9596,20 +9851,16 @@
       "type": "education"
     },
     {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 2000,
-      "last_year": 2000,
-      "name": "Hamamatsu University School of Medicine",
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2012,
+      "last_year": 2012,
+      "name": "Hangzhou Cancer Hospital",
       "papers": 1,
       "since_2015": 0,
       "skin_papers": 0,
-      "top_sites": [
-        "breast",
-        "lung",
-        "salivary"
-      ],
-      "type": "education"
+      "top_sites": [],
+      "type": "healthcare"
     },
     {
       "country": "China",
@@ -9834,6 +10085,20 @@
     {
       "country": "Spain",
       "country_code": "ES",
+      "first_year": 2014,
+      "last_year": 2014,
+      "name": "Hospital Clínico San Carlos",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Spain",
+      "country_code": "ES",
       "first_year": 2018,
       "last_year": 2018,
       "name": "Hospital Costa del Sol",
@@ -9908,6 +10173,34 @@
     {
       "country": "Spain",
       "country_code": "ES",
+      "first_year": 2014,
+      "last_year": 2014,
+      "name": "Hospital Quirón Teknon",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "soft_tissue"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Spain",
+      "country_code": "ES",
+      "first_year": 2014,
+      "last_year": 2014,
+      "name": "Hospital Quirónsalud Barcelona",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "soft_tissue"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Spain",
+      "country_code": "ES",
       "first_year": 2018,
       "last_year": 2018,
       "name": "Hospital Quirónsalud Málaga",
@@ -9967,25 +10260,27 @@
     {
       "country": "Spain",
       "country_code": "ES",
-      "first_year": 1999,
-      "last_year": 1999,
-      "name": "Hospital Universitario Reina Sofía",
+      "first_year": 2003,
+      "last_year": 2003,
+      "name": "Hospital Universitario Fundación Jiménez Díaz",
       "papers": 1,
       "since_2015": 0,
-      "skin_papers": 0,
+      "skin_papers": 1,
       "top_sites": [
+        "breast",
+        "lung",
         "salivary"
       ],
       "type": "healthcare"
     },
     {
-      "country": "Malaysia",
-      "country_code": "MY",
-      "first_year": 2016,
-      "last_year": 2016,
-      "name": "Hospital Universiti Sains Malaysia",
+      "country": "Spain",
+      "country_code": "ES",
+      "first_year": 1999,
+      "last_year": 1999,
+      "name": "Hospital Universitario Reina Sofía",
       "papers": 1,
-      "since_2015": 1,
+      "since_2015": 0,
       "skin_papers": 0,
       "top_sites": [
         "salivary"
@@ -10050,21 +10345,6 @@
       "top_sites": [
         "lung",
         "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Canada",
-      "country_code": "CA",
-      "first_year": 1986,
-      "last_year": 1986,
-      "name": "Hospital for Sick Children",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 1,
-      "top_sites": [
-        "breast",
-        "skin"
       ],
       "type": "healthcare"
     },
@@ -10321,6 +10601,22 @@
       "country_code": "FR",
       "first_year": 2019,
       "last_year": 2019,
+      "name": "Hôpital d'Enfants",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "bone",
+        "pediatric",
+        "soft_tissue"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "France",
+      "country_code": "FR",
+      "first_year": 2019,
+      "last_year": 2019,
       "name": "Hôpital de la Timone",
       "papers": 1,
       "since_2015": 1,
@@ -10345,6 +10641,22 @@
         "breast",
         "lung",
         "skin"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Spain",
+      "country_code": "ES",
+      "first_year": 2026,
+      "last_year": 2026,
+      "name": "IDCQ Hospitales y Sanidad, S.L.U.",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 1,
+      "top_sites": [
+        "bone",
+        "pediatric",
+        "salivary"
       ],
       "type": "healthcare"
     },
@@ -10405,6 +10717,22 @@
       "skin_papers": 0,
       "top_sites": [
         "breast"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2025,
+      "last_year": 2025,
+      "name": "Indian Institute of Technology Jodhpur",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "bone",
+        "pediatric",
+        "salivary"
       ],
       "type": "education"
     },
@@ -10648,34 +10976,6 @@
       "type": "nonprofit"
     },
     {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 2024,
-      "last_year": 2024,
-      "name": "International University of Health and Welfare",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "Canada",
-      "country_code": "CA",
-      "first_year": 2017,
-      "last_year": 2017,
-      "name": "Island Health",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "Turkey",
       "country_code": "TR",
       "first_year": 2024,
@@ -10702,6 +11002,35 @@
         "salivary"
       ],
       "type": "education"
+    },
+    {
+      "country": "Italy",
+      "country_code": "IT",
+      "first_year": 2026,
+      "last_year": 2026,
+      "name": "Istituti Clinici Scientifici Maugeri",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Italy",
+      "country_code": "IT",
+      "first_year": 2021,
+      "last_year": 2021,
+      "name": "Istituti di Ricovero e Cura a Carattere Scientifico",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "lung",
+        "pediatric"
+      ],
+      "type": "healthcare"
     },
     {
       "country": "Canada",
@@ -10759,20 +11088,6 @@
         "salivary"
       ],
       "type": "education"
-    },
-    {
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "first_year": 2008,
-      "last_year": 2008,
-      "name": "James Paget University Hospital",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "healthcare"
     },
     {
       "country": "United Kingdom",
@@ -10857,6 +11172,20 @@
       "type": "education"
     },
     {
+      "country": "Germany",
+      "country_code": "DE",
+      "first_year": 2026,
+      "last_year": 2026,
+      "name": "Jena University Hospital",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "South Korea",
       "country_code": "KR",
       "first_year": 2004,
@@ -10869,20 +11198,6 @@
         "breast"
       ],
       "type": "education"
-    },
-    {
-      "country": "South Korea",
-      "country_code": "KR",
-      "first_year": 2004,
-      "last_year": 2004,
-      "name": "Jeonbuk National University Hospital",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "breast"
-      ],
-      "type": "healthcare"
     },
     {
       "country": "Canada",
@@ -10916,18 +11231,6 @@
     {
       "country": "China",
       "country_code": "CN",
-      "first_year": 2014,
-      "last_year": 2014,
-      "name": "Jilin University",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [],
-      "type": "education"
-    },
-    {
-      "country": "China",
-      "country_code": "CN",
       "first_year": 2022,
       "last_year": 2022,
       "name": "Jinan Stomatological Hospital",
@@ -10949,6 +11252,7 @@
       "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
+        "gyn",
         "salivary"
       ],
       "type": "healthcare"
@@ -11087,21 +11391,6 @@
       "type": "healthcare"
     },
     {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2015,
-      "last_year": 2015,
-      "name": "Kaiser Permanente",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "breast",
-        "salivary"
-      ],
-      "type": "nonprofit"
-    },
-    {
       "country": "India",
       "country_code": "IN",
       "first_year": 2025,
@@ -11118,20 +11407,6 @@
     {
       "country": "Japan",
       "country_code": "JP",
-      "first_year": 2000,
-      "last_year": 2000,
-      "name": "Kanagawa Cancer Center",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "head_neck_other"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Japan",
-      "country_code": "JP",
       "first_year": 2002,
       "last_year": 2002,
       "name": "Kanazawa University Hospital",
@@ -11143,6 +11418,22 @@
         "salivary"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
+      "first_year": 2026,
+      "last_year": 2026,
+      "name": "Kansai Medical University",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 1,
+      "top_sites": [
+        "breast",
+        "lung",
+        "salivary"
+      ],
+      "type": "education"
     },
     {
       "country": "Switzerland",
@@ -11234,6 +11525,22 @@
     {
       "country": "Japan",
       "country_code": "JP",
+      "first_year": 1993,
+      "last_year": 1993,
+      "name": "Kasukabe Medical Center",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 1,
+      "top_sites": [
+        "bone",
+        "salivary",
+        "skin"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
       "first_year": 2022,
       "last_year": 2022,
       "name": "Kasumigaura Medical Center",
@@ -11248,18 +11555,20 @@
       "type": "healthcare"
     },
     {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 2017,
-      "last_year": 2017,
-      "name": "Kawasaki Hospital",
+      "country": "Nepal",
+      "country_code": "NP",
+      "first_year": 2023,
+      "last_year": 2023,
+      "name": "Kathmandu Medical College Teaching Hospital",
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
+        "gyn",
+        "lung",
         "salivary"
       ],
-      "type": "healthcare"
+      "type": "other"
     },
     {
       "country": "Japan",
@@ -11272,6 +11581,20 @@
       "skin_papers": 0,
       "top_sites": [
         "soft_tissue"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
+      "first_year": 2017,
+      "last_year": 2017,
+      "name": "Kawasaki Medical School Hospital",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
       ],
       "type": "healthcare"
     },
@@ -11289,20 +11612,6 @@
         "salivary"
       ],
       "type": "education"
-    },
-    {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 2020,
-      "last_year": 2020,
-      "name": "Keio University Hospital",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 1,
-      "top_sites": [
-        "skin"
-      ],
-      "type": "healthcare"
     },
     {
       "country": "India",
@@ -11558,22 +11867,6 @@
       "country_code": "DE",
       "first_year": 2023,
       "last_year": 2023,
-      "name": "Klinikum Fürth",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "breast",
-        "gyn",
-        "lung"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Germany",
-      "country_code": "DE",
-      "first_year": 2023,
-      "last_year": 2023,
       "name": "Klinikum Region Hannover",
       "papers": 1,
       "since_2015": 1,
@@ -11605,21 +11898,6 @@
       "first_year": 2020,
       "last_year": 2020,
       "name": "Kobe City Medical Center General Hospital",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "lung",
-        "soft_tissue"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 2020,
-      "last_year": 2020,
-      "name": "Kobe Medical Center",
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
@@ -11731,21 +12009,6 @@
       "type": "healthcare"
     },
     {
-      "country": "South Korea",
-      "country_code": "KR",
-      "first_year": 2019,
-      "last_year": 2019,
-      "name": "Korea University Medical Center",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "breast",
-        "lung"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "Japan",
       "country_code": "JP",
       "first_year": 2014,
@@ -11807,20 +12070,6 @@
     {
       "country": "Japan",
       "country_code": "JP",
-      "first_year": 2018,
-      "last_year": 2018,
-      "name": "Kyoto Medical Center",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Japan",
-      "country_code": "JP",
       "first_year": 1990,
       "last_year": 1990,
       "name": "Kyoto University",
@@ -11829,6 +12078,22 @@
       "skin_papers": 0,
       "top_sites": [
         "salivary"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "South Korea",
+      "country_code": "KR",
+      "first_year": 2016,
+      "last_year": 2016,
+      "name": "Kyung Hee University",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 1,
+      "top_sites": [
+        "breast",
+        "head_neck_other",
+        "lung"
       ],
       "type": "education"
     },
@@ -11881,6 +12146,21 @@
       "first_year": 2023,
       "last_year": 2023,
       "name": "Lahey Hospital and Medical Center",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "lung",
+        "soft_tissue"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2023,
+      "last_year": 2023,
+      "name": "Lahey Medical Center",
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
@@ -11980,6 +12260,21 @@
         "salivary"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "Pakistan",
+      "country_code": "PK",
+      "first_year": 2020,
+      "last_year": 2020,
+      "name": "Liaquat University of Medical & Health Sciences",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "head_neck_other",
+        "salivary"
+      ],
+      "type": "education"
     },
     {
       "country": "Taiwan",
@@ -12086,18 +12381,32 @@
       "type": "healthcare"
     },
     {
-      "country": "Germany",
-      "country_code": "DE",
-      "first_year": 2025,
-      "last_year": 2025,
-      "name": "Ludwig-Maximilians-Universität München",
+      "country": "Sweden",
+      "country_code": "SE",
+      "first_year": 2012,
+      "last_year": 2012,
+      "name": "Lund University",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "soft_tissue"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2015,
+      "last_year": 2015,
+      "name": "M S Ramaiah Memorial Hospital",
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
         "salivary"
       ],
-      "type": "education"
+      "type": "healthcare"
     },
     {
       "country": "India",
@@ -12248,20 +12557,6 @@
       "country_code": "GB",
       "first_year": 2017,
       "last_year": 2017,
-      "name": "Maidstone Hospital",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "soft_tissue"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "first_year": 2017,
-      "last_year": 2017,
       "name": "Maidstone and Tunbridge Wells NHS Trust",
       "papers": 1,
       "since_2015": 1,
@@ -12300,21 +12595,6 @@
         "breast",
         "gyn",
         "skin"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "first_year": 2025,
-      "last_year": 2025,
-      "name": "Manchester University NHS Foundation Trust",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary",
-        "soft_tissue"
       ],
       "type": "healthcare"
     },
@@ -12379,21 +12659,6 @@
       "country_code": "TR",
       "first_year": 2008,
       "last_year": 2008,
-      "name": "Marmara University",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 1,
-      "top_sites": [
-        "breast",
-        "skin"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "Turkey",
-      "country_code": "TR",
-      "first_year": 2008,
-      "last_year": 2008,
       "name": "Marmara Üniversitesi Eğitim ve Araştırma Hastanesi",
       "papers": 1,
       "since_2015": 0,
@@ -12420,37 +12685,6 @@
       "type": "education"
     },
     {
-      "country": "Czechia",
-      "country_code": "CZ",
-      "first_year": 2022,
-      "last_year": 2022,
-      "name": "Masaryk University",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "lung",
-        "salivary",
-        "soft_tissue"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2025,
-      "last_year": 2025,
-      "name": "Mayo Clinic Comprehensive Cancer Center (Minnesota)",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "lung",
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "Canada",
       "country_code": "CA",
       "first_year": 2020,
@@ -12463,6 +12697,35 @@
         "breast"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2026,
+      "last_year": 2026,
+      "name": "MedStar Georgetown University Hospital",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "head_neck_other",
+        "lung"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2009,
+      "last_year": 2009,
+      "name": "Medical College and Hospital, Kolkata",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "education"
     },
     {
       "country": "United States",
@@ -12525,34 +12788,6 @@
       "type": "education"
     },
     {
-      "country": "Greece",
-      "country_code": "GR",
-      "first_year": 2016,
-      "last_year": 2016,
-      "name": "Metaxa Hospital",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "breast"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 1999,
-      "last_year": 1999,
-      "name": "Michigan Medicine",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "United States",
       "country_code": "US",
       "first_year": 2018,
@@ -12595,20 +12830,6 @@
       "type": "education"
     },
     {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 1999,
-      "last_year": 1999,
-      "name": "Mie University Hospital",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "breast"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "Egypt",
       "country_code": "EG",
       "first_year": 2018,
@@ -12636,6 +12857,21 @@
       "top_sites": [
         "breast",
         "salivary"
+      ],
+      "type": "government"
+    },
+    {
+      "country": "Russia",
+      "country_code": "RU",
+      "first_year": 2026,
+      "last_year": 2026,
+      "name": "Ministry of Health of the Russian Federation",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "pediatric",
+        "soft_tissue"
       ],
       "type": "government"
     },
@@ -12682,20 +12918,6 @@
       "type": "education"
     },
     {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2018,
-      "last_year": 2018,
-      "name": "Montefiore Einstein Comprehensive Cancer Center",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "soft_tissue"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "Canada",
       "country_code": "CA",
       "first_year": 1985,
@@ -12708,21 +12930,6 @@
         "breast",
         "lung",
         "skin"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2011,
-      "last_year": 2011,
-      "name": "Mount Sinai Health System",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "lung",
-        "salivary"
       ],
       "type": "healthcare"
     },
@@ -12860,21 +13067,6 @@
       "type": "healthcare"
     },
     {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 2021,
-      "last_year": 2021,
-      "name": "Nagoya University",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "gyn",
-        "salivary"
-      ],
-      "type": "education"
-    },
-    {
       "country": "China",
       "country_code": "CN",
       "first_year": 2024,
@@ -12914,21 +13106,6 @@
       "top_sites": [
         "head_neck_other",
         "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2017,
-      "last_year": 2017,
-      "name": "Nanjing General Hospital of Nanjing Military Command",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary",
-        "soft_tissue"
       ],
       "type": "healthcare"
     },
@@ -13008,7 +13185,7 @@
       "country_code": "SG",
       "first_year": 2017,
       "last_year": 2017,
-      "name": "National Dental Centre of Singapore",
+      "name": "National Dental Centre Singapore",
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
@@ -13043,20 +13220,6 @@
         "bone"
       ],
       "type": "nonprofit"
-    },
-    {
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "first_year": 2019,
-      "last_year": 2019,
-      "name": "National Health Service",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "soft_tissue"
-      ],
-      "type": "healthcare"
     },
     {
       "country": "Japan",
@@ -13116,6 +13279,21 @@
         "soft_tissue"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2016,
+      "last_year": 2016,
+      "name": "National Institutes of Health",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "pediatric",
+        "soft_tissue"
+      ],
+      "type": "government"
     },
     {
       "country": "Panama",
@@ -13193,6 +13371,22 @@
       "type": "education"
     },
     {
+      "country": "Nepal",
+      "country_code": "NP",
+      "first_year": 2023,
+      "last_year": 2023,
+      "name": "Nepal Medical College Teaching Hospital",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "gyn",
+        "lung",
+        "salivary"
+      ],
+      "type": "education"
+    },
+    {
       "country": "United States",
       "country_code": "US",
       "first_year": 2022,
@@ -13238,6 +13432,22 @@
     {
       "country": "Japan",
       "country_code": "JP",
+      "first_year": 1993,
+      "last_year": 1993,
+      "name": "Nihon University",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 1,
+      "top_sites": [
+        "bone",
+        "salivary",
+        "skin"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
       "first_year": 2011,
       "last_year": 2011,
       "name": "Nihonkai General Hospital",
@@ -13255,6 +13465,20 @@
       "first_year": 2016,
       "last_year": 2016,
       "name": "Niigata Prefectural Shibata Hospital",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "breast"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Japan",
+      "country_code": "JP",
+      "first_year": 2016,
+      "last_year": 2016,
+      "name": "Niigata University Medical and Dental Hospital",
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
@@ -13330,7 +13554,7 @@
       "country_code": "GB",
       "first_year": 2008,
       "last_year": 2008,
-      "name": "Norfolk and Norwich University Hospital",
+      "name": "Norfolk and Norwich University Hospitals NHS Foundation Trust",
       "papers": 1,
       "since_2015": 0,
       "skin_papers": 0,
@@ -13340,18 +13564,20 @@
       "type": "healthcare"
     },
     {
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "first_year": 2008,
-      "last_year": 2008,
-      "name": "Norfolk and Norwich University Hospitals NHS Foundation Trust",
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2021,
+      "last_year": 2021,
+      "name": "North Bengal Medical College and Hospital",
       "papers": 1,
-      "since_2015": 0,
+      "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
+        "bone",
+        "pediatric",
         "salivary"
       ],
-      "type": "healthcare"
+      "type": "other"
     },
     {
       "country": "India",
@@ -13374,12 +13600,28 @@
       "country_code": "GB",
       "first_year": 2013,
       "last_year": 2013,
-      "name": "Nottingham City Hospital",
+      "name": "Nottingham University Hospitals NHS Trust",
       "papers": 1,
       "since_2015": 0,
       "skin_papers": 0,
       "top_sites": [
         "breast"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "first_year": 2008,
+      "last_year": 2008,
+      "name": "Nuffield Orthopaedic Centre",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 1,
+      "top_sites": [
+        "bone",
+        "skin",
+        "soft_tissue"
       ],
       "type": "healthcare"
     },
@@ -13482,7 +13724,9 @@
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
-      "top_sites": [],
+      "top_sites": [
+        "breast"
+      ],
       "type": "education"
     },
     {
@@ -13748,6 +13992,36 @@
       "type": "education"
     },
     {
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2024,
+      "last_year": 2024,
+      "name": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2025,
+      "last_year": 2025,
+      "name": "Panzhihua Central Hospital",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 1,
+      "top_sites": [
+        "bone",
+        "head_neck_other",
+        "lung"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "France",
       "country_code": "FR",
       "first_year": 2013,
@@ -13792,31 +14066,15 @@
       "type": "education"
     },
     {
-      "country": "Germany",
-      "country_code": "DE",
-      "first_year": 2025,
-      "last_year": 2025,
-      "name": "Pathologisches Institut",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "education"
-    },
-    {
       "country": "China",
       "country_code": "CN",
-      "first_year": 2017,
-      "last_year": 2017,
-      "name": "Peking Union Medical College Hospital",
+      "first_year": 2015,
+      "last_year": 2015,
+      "name": "Peking University Cancer Hospital",
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
-        "bone",
-        "head_neck_other",
         "salivary"
       ],
       "type": "healthcare"
@@ -13923,6 +14181,20 @@
       "type": "education"
     },
     {
+      "country": "Australia",
+      "country_code": "AU",
+      "first_year": 2009,
+      "last_year": 2009,
+      "name": "QIMR Berghofer Medical Research Institute",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "breast"
+      ],
+      "type": "facility"
+    },
+    {
       "country": "China",
       "country_code": "CN",
       "first_year": 2011,
@@ -13968,8 +14240,8 @@
     {
       "country": "China",
       "country_code": "CN",
-      "first_year": 2026,
-      "last_year": 2026,
+      "first_year": 2027,
+      "last_year": 2027,
       "name": "Queen Mary Hospital",
       "papers": 1,
       "since_2015": 1,
@@ -13987,20 +14259,6 @@
       "first_year": 2008,
       "last_year": 2008,
       "name": "Queen Victoria Hospital",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "first_year": 2008,
-      "last_year": 2008,
-      "name": "Queen Victoria Hospital NHS Foundation Trust",
       "papers": 1,
       "since_2015": 0,
       "skin_papers": 0,
@@ -14055,6 +14313,21 @@
       "type": "facility"
     },
     {
+      "country": "Netherlands",
+      "country_code": "NL",
+      "first_year": 2017,
+      "last_year": 2017,
+      "name": "Radboud University Nijmegen",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "bone",
+        "soft_tissue"
+      ],
+      "type": "education"
+    },
+    {
       "country": "Thailand",
       "country_code": "TH",
       "first_year": 2018,
@@ -14096,6 +14369,22 @@
       "skin_papers": 0,
       "top_sites": [
         "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2025,
+      "last_year": 2025,
+      "name": "Regional Cancer Center, Thiruvananthapuram",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 1,
+      "top_sites": [
+        "salivary",
+        "skin",
+        "soft_tissue"
       ],
       "type": "healthcare"
     },
@@ -14308,6 +14597,20 @@
       "type": "healthcare"
     },
     {
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2014,
+      "last_year": 2014,
+      "name": "SDM College of Medical Science and Hospital",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Japan",
       "country_code": "JP",
       "first_year": 2015,
@@ -14364,6 +14667,21 @@
         "salivary"
       ],
       "type": "education"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2016,
+      "last_year": 2016,
+      "name": "Saint Joseph Hospital",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "pediatric",
+        "soft_tissue"
+      ],
+      "type": "healthcare"
     },
     {
       "country": "Japan",
@@ -14453,6 +14771,22 @@
       "skin_papers": 0,
       "top_sites": [
         "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Brazil",
+      "country_code": "BR",
+      "first_year": 2008,
+      "last_year": 2008,
+      "name": "Sarah Network of Rehabilitation Hospitals",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 1,
+      "top_sites": [
+        "bone",
+        "skin",
+        "soft_tissue"
       ],
       "type": "healthcare"
     },
@@ -14560,21 +14894,6 @@
       "type": "healthcare"
     },
     {
-      "country": "Saudi Arabia",
-      "country_code": "SA",
-      "first_year": 2025,
-      "last_year": 2025,
-      "name": "Security Forces Hospital",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 1,
-      "top_sites": [
-        "head_neck_other",
-        "skin"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "Turkey",
       "country_code": "TR",
       "first_year": 2018,
@@ -14583,7 +14902,9 @@
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
-      "top_sites": [],
+      "top_sites": [
+        "breast"
+      ],
       "type": "education"
     },
     {
@@ -14616,29 +14937,16 @@
       "type": "healthcare"
     },
     {
-      "country": "South Korea",
-      "country_code": "KR",
-      "first_year": 2019,
-      "last_year": 2019,
-      "name": "Seoul National University Dental Hospital",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "China",
       "country_code": "CN",
-      "first_year": 2026,
-      "last_year": 2026,
-      "name": "Shandong First Medical University",
+      "first_year": 2011,
+      "last_year": 2011,
+      "name": "Shandong Medical and Pharmaceutical University",
       "papers": 1,
-      "since_2015": 1,
+      "since_2015": 0,
       "skin_papers": 0,
       "top_sites": [
+        "head_neck_other",
         "salivary"
       ],
       "type": "education"
@@ -14700,6 +15008,20 @@
     {
       "country": "China",
       "country_code": "CN",
+      "first_year": 2013,
+      "last_year": 2013,
+      "name": "ShenZhen People’s Hospital",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
       "first_year": 2017,
       "last_year": 2017,
       "name": "Sheng Jing Hospital",
@@ -14753,20 +15075,6 @@
         "salivary"
       ],
       "type": "healthcare"
-    },
-    {
-      "country": "Iran",
-      "country_code": "IR",
-      "first_year": 2010,
-      "last_year": 2010,
-      "name": "Shiraz University",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "education"
     },
     {
       "country": "Iran",
@@ -14852,18 +15160,16 @@
       "type": "healthcare"
     },
     {
-      "country": "Singapore",
-      "country_code": "SG",
-      "first_year": 2018,
-      "last_year": 2018,
-      "name": "SingHealth Duke-NUS Academic Medical Centre",
+      "country": "India",
+      "country_code": "IN",
+      "first_year": 2021,
+      "last_year": 2021,
+      "name": "Sir H.N. Reliance Foundation Hospital and Research Centre",
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
-        "head_neck_other",
-        "lung",
-        "salivary"
+        "bone"
       ],
       "type": "healthcare"
     },
@@ -14894,20 +15200,6 @@
       "skin_papers": 0,
       "top_sites": [
         "head_neck_other"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Sweden",
-      "country_code": "SE",
-      "first_year": 2012,
-      "last_year": 2012,
-      "name": "Skåne University Hospital",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "soft_tissue"
       ],
       "type": "healthcare"
     },
@@ -15032,21 +15324,6 @@
       "type": "education"
     },
     {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2016,
-      "last_year": 2016,
-      "name": "Spectrum Health",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "pediatric",
-        "soft_tissue"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "India",
       "country_code": "IN",
       "first_year": 2025,
@@ -15060,21 +15337,6 @@
         "salivary"
       ],
       "type": "education"
-    },
-    {
-      "country": "India",
-      "country_code": "IN",
-      "first_year": 2011,
-      "last_year": 2011,
-      "name": "Sri Guru Ram Das University of Health Sciences Sri Amritsar",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "head_neck_other",
-        "salivary"
-      ],
-      "type": "healthcare"
     },
     {
       "country": "India",
@@ -15132,22 +15394,6 @@
       "type": "healthcare"
     },
     {
-      "country": "Czechia",
-      "country_code": "CZ",
-      "first_year": 2022,
-      "last_year": 2022,
-      "name": "St. Anne's University Hospital Brno",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "lung",
-        "salivary",
-        "soft_tissue"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "Netherlands",
       "country_code": "NL",
       "first_year": 2025,
@@ -15174,38 +15420,6 @@
         "lung",
         "salivary",
         "skin"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2022,
-      "last_year": 2022,
-      "name": "St. Luke's Hospital",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 1,
-      "top_sites": [
-        "breast",
-        "head_neck_other",
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2022,
-      "last_year": 2022,
-      "name": "St. Luke's University Health Network",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 1,
-      "top_sites": [
-        "breast",
-        "head_neck_other",
-        "salivary"
       ],
       "type": "healthcare"
     },
@@ -15309,6 +15523,21 @@
         "skin"
       ],
       "type": "facility"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 1994,
+      "last_year": 1994,
+      "name": "State University of New York",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "bone",
+        "breast"
+      ],
+      "type": "education"
     },
     {
       "country": "United States",
@@ -15466,6 +15695,34 @@
       "type": "education"
     },
     {
+      "country": "Taiwan",
+      "country_code": "TW",
+      "first_year": 2016,
+      "last_year": 2016,
+      "name": "Taoyuan Chang Gung Memorial Hospital",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "soft_tissue"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Romania",
+      "country_code": "RO",
+      "first_year": 2026,
+      "last_year": 2026,
+      "name": "Technical University of Cluj-Napoca",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "breast"
+      ],
+      "type": "education"
+    },
+    {
       "country": "Japan",
       "country_code": "JP",
       "first_year": 2024,
@@ -15514,7 +15771,7 @@
       "country_code": "US",
       "first_year": 2020,
       "last_year": 2020,
-      "name": "Texas Tech University",
+      "name": "Texas Tech University Health Sciences Center",
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 1,
@@ -15568,6 +15825,21 @@
       "type": "healthcare"
     },
     {
+      "country": "South Korea",
+      "country_code": "KR",
+      "first_year": 2007,
+      "last_year": 2007,
+      "name": "The Catholic University of Korea Yeouido St. Mary's Hospital",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "head_neck_other",
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "China",
       "country_code": "CN",
       "first_year": 2015,
@@ -15579,6 +15851,21 @@
       "top_sites": [
         "lung",
         "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Canada",
+      "country_code": "CA",
+      "first_year": 1986,
+      "last_year": 1986,
+      "name": "The Hospital for Sick Children",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 1,
+      "top_sites": [
+        "breast",
+        "skin"
       ],
       "type": "healthcare"
     },
@@ -15790,6 +16077,21 @@
     {
       "country": "China",
       "country_code": "CN",
+      "first_year": 2009,
+      "last_year": 2009,
+      "name": "Tianjin Medical University Cancer Institute and Hospital",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "pediatric",
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
       "first_year": 2012,
       "last_year": 2012,
       "name": "Tianjin Medical University General Hospital",
@@ -15833,22 +16135,6 @@
     {
       "country": "Japan",
       "country_code": "JP",
-      "first_year": 2022,
-      "last_year": 2022,
-      "name": "Tochigi Medical Center",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 1,
-      "top_sites": [
-        "head_neck_other",
-        "salivary",
-        "skin"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Japan",
-      "country_code": "JP",
       "first_year": 1998,
       "last_year": 1998,
       "name": "Tokyo Dental College",
@@ -15876,19 +16162,19 @@
       "type": "healthcare"
     },
     {
-      "country": "China",
-      "country_code": "CN",
-      "first_year": 2020,
-      "last_year": 2020,
-      "name": "Tongji University",
+      "country": "Canada",
+      "country_code": "CA",
+      "first_year": 2011,
+      "last_year": 2011,
+      "name": "Toronto General Hospital",
       "papers": 1,
-      "since_2015": 1,
+      "since_2015": 0,
       "skin_papers": 0,
       "top_sites": [
         "salivary",
         "soft_tissue"
       ],
-      "type": "education"
+      "type": "healthcare"
     },
     {
       "country": "Japan",
@@ -16066,20 +16352,18 @@
       "type": "education"
     },
     {
-      "country": "Portugal",
-      "country_code": "PT",
-      "first_year": 2017,
-      "last_year": 2017,
-      "name": "Unidade Local de Saúde de Coimbra",
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 1991,
+      "last_year": 1991,
+      "name": "United States Department of Veterans Affairs",
       "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
       "top_sites": [
-        "pediatric",
-        "skin",
-        "soft_tissue"
+        "head_neck_other"
       ],
-      "type": "healthcare"
+      "type": "government"
     },
     {
       "country": "United States",
@@ -16110,6 +16394,22 @@
         "salivary"
       ],
       "type": "nonprofit"
+    },
+    {
+      "country": "Spain",
+      "country_code": "ES",
+      "first_year": 2003,
+      "last_year": 2003,
+      "name": "Universidad Autónoma de Madrid",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 1,
+      "top_sites": [
+        "breast",
+        "lung",
+        "salivary"
+      ],
+      "type": "education"
     },
     {
       "country": "Ecuador",
@@ -16171,6 +16471,20 @@
       "type": "education"
     },
     {
+      "country": "Chile",
+      "country_code": "CL",
+      "first_year": 2014,
+      "last_year": 2014,
+      "name": "Universidad de Valparaíso",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "education"
+    },
+    {
       "country": "Brazil",
       "country_code": "BR",
       "first_year": 2019,
@@ -16223,20 +16537,6 @@
       "name": "Universidade Federal de Minas Gerais",
       "papers": 1,
       "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "Brazil",
-      "country_code": "BR",
-      "first_year": 2004,
-      "last_year": 2004,
-      "name": "Universidade Federal de Pelotas",
-      "papers": 1,
-      "since_2015": 0,
       "skin_papers": 0,
       "top_sites": [
         "salivary"
@@ -16444,6 +16744,20 @@
       "type": "education"
     },
     {
+      "country": "Czechia",
+      "country_code": "CZ",
+      "first_year": 2018,
+      "last_year": 2018,
+      "name": "University Hospital Brno",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "head_neck_other"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Croatia",
       "country_code": "HR",
       "first_year": 2025,
@@ -16454,21 +16768,6 @@
       "skin_papers": 0,
       "top_sites": [
         "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Czechia",
-      "country_code": "CZ",
-      "first_year": 2021,
-      "last_year": 2021,
-      "name": "University Hospital Hradec Králové",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary",
-        "soft_tissue"
       ],
       "type": "healthcare"
     },
@@ -16488,20 +16787,6 @@
       "type": "healthcare"
     },
     {
-      "country": "Germany",
-      "country_code": "DE",
-      "first_year": 2010,
-      "last_year": 2010,
-      "name": "University Hospital Regensburg",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "United Kingdom",
       "country_code": "GB",
       "first_year": 2025,
@@ -16512,6 +16797,20 @@
       "skin_papers": 1,
       "top_sites": [
         "skin"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "Germany",
+      "country_code": "DE",
+      "first_year": 2026,
+      "last_year": 2026,
+      "name": "University Hospital Ulm",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
       ],
       "type": "healthcare"
     },
@@ -16575,6 +16874,20 @@
       "type": "healthcare"
     },
     {
+      "country": "Greece",
+      "country_code": "GR",
+      "first_year": 2012,
+      "last_year": 2012,
+      "name": "University Hospital of Larissa",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Poland",
       "country_code": "PL",
       "first_year": 2019,
@@ -16604,15 +16917,33 @@
       "type": "healthcare"
     },
     {
-      "country": "Germany",
-      "country_code": "DE",
-      "first_year": 2023,
-      "last_year": 2023,
-      "name": "University Medical Center Freiburg",
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2020,
+      "last_year": 2020,
+      "name": "University Medical Center",
       "papers": 1,
       "since_2015": 1,
-      "skin_papers": 0,
+      "skin_papers": 1,
       "top_sites": [
+        "breast",
+        "pediatric",
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2020,
+      "last_year": 2020,
+      "name": "University Medical Center of El Paso",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 1,
+      "top_sites": [
+        "breast",
+        "pediatric",
         "salivary"
       ],
       "type": "healthcare"
@@ -16739,6 +17070,22 @@
     {
       "country": "United States",
       "country_code": "US",
+      "first_year": 2026,
+      "last_year": 2026,
+      "name": "University of California, Davis",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "breast",
+        "gyn",
+        "salivary"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
       "first_year": 2016,
       "last_year": 2016,
       "name": "University of California, Irvine",
@@ -16797,30 +17144,30 @@
     {
       "country": "United States",
       "country_code": "US",
-      "first_year": 1977,
-      "last_year": 1977,
-      "name": "University of Cincinnati Medical Center",
+      "first_year": 2018,
+      "last_year": 2018,
+      "name": "University of Colorado Denver",
       "papers": 1,
-      "since_2015": 0,
+      "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
-        "salivary"
+        "pediatric"
       ],
-      "type": "healthcare"
+      "type": "education"
     },
     {
       "country": "United States",
       "country_code": "US",
-      "first_year": 2005,
-      "last_year": 2005,
-      "name": "University of Colorado Health",
+      "first_year": 2020,
+      "last_year": 2020,
+      "name": "University of Colorado System",
       "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
+      "since_2015": 1,
+      "skin_papers": 1,
       "top_sites": [
-        "salivary"
+        "skin"
       ],
-      "type": "healthcare"
+      "type": "education"
     },
     {
       "country": "Denmark",
@@ -16910,6 +17257,20 @@
     {
       "country": "United States",
       "country_code": "US",
+      "first_year": 2026,
+      "last_year": 2026,
+      "name": "University of Florida Health",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "salivary"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
       "first_year": 1994,
       "last_year": 1994,
       "name": "University of Florida Health Science Center",
@@ -16933,6 +17294,22 @@
       "skin_papers": 0,
       "top_sites": [
         "salivary"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "Poland",
+      "country_code": "PL",
+      "first_year": 2015,
+      "last_year": 2015,
+      "name": "University of Gdańsk",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "bone",
+        "head_neck_other",
+        "lung"
       ],
       "type": "education"
     },
@@ -16994,6 +17371,20 @@
         "head_neck_other",
         "lung",
         "salivary"
+      ],
+      "type": "education"
+    },
+    {
+      "country": "Greece",
+      "country_code": "GR",
+      "first_year": 2001,
+      "last_year": 2001,
+      "name": "University of Ioannina",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "breast"
       ],
       "type": "education"
     },
@@ -17107,36 +17498,6 @@
     {
       "country": "United States",
       "country_code": "US",
-      "first_year": 2018,
-      "last_year": 2018,
-      "name": "University of Miami Health System",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "gyn"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "Portugal",
-      "country_code": "PT",
-      "first_year": 2003,
-      "last_year": 2003,
-      "name": "University of Minho",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "bone",
-        "breast",
-        "gyn"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
       "first_year": 2013,
       "last_year": 2013,
       "name": "University of Minnesota Medical Center",
@@ -17148,6 +17509,21 @@
         "salivary"
       ],
       "type": "healthcare"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 1993,
+      "last_year": 1993,
+      "name": "University of Minnesota System",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [
+        "breast",
+        "salivary"
+      ],
+      "type": "education"
     },
     {
       "country": "United States",
@@ -17175,20 +17551,6 @@
       "skin_papers": 0,
       "top_sites": [
         "breast"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "Bosnia and Herzegovina",
-      "country_code": "BA",
-      "first_year": 2010,
-      "last_year": 2010,
-      "name": "University of Mostar",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
       ],
       "type": "education"
     },
@@ -17223,31 +17585,18 @@
     {
       "country": "United States",
       "country_code": "US",
-      "first_year": 2022,
-      "last_year": 2022,
-      "name": "University of New Mexico Health Sciences Center",
+      "first_year": 2019,
+      "last_year": 2019,
+      "name": "University of New Mexico Hospital",
       "papers": 1,
       "since_2015": 1,
       "skin_papers": 0,
       "top_sites": [
+        "head_neck_other",
         "salivary",
         "soft_tissue"
       ],
-      "type": "education"
-    },
-    {
-      "country": "Serbia",
-      "country_code": "RS",
-      "first_year": 2021,
-      "last_year": 2021,
-      "name": "University of Nis",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "education"
+      "type": "healthcare"
     },
     {
       "country": "United Kingdom",
@@ -17292,21 +17641,6 @@
         "soft_tissue"
       ],
       "type": "education"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 2005,
-      "last_year": 2005,
-      "name": "University of Pennsylvania Health System",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 1,
-      "top_sites": [
-        "pediatric",
-        "skin"
-      ],
-      "type": "healthcare"
     },
     {
       "country": "South Africa",
@@ -17508,20 +17842,6 @@
       "type": "education"
     },
     {
-      "country": "Chile",
-      "country_code": "CL",
-      "first_year": 2014,
-      "last_year": 2014,
-      "name": "University of Valparaíso",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "education"
-    },
-    {
       "country": "United States",
       "country_code": "US",
       "first_year": 2021,
@@ -17580,21 +17900,6 @@
       "type": "education"
     },
     {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 2023,
-      "last_year": 2023,
-      "name": "University of Yamanashi Hospital",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "lung",
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "South Africa",
       "country_code": "ZA",
       "first_year": 2020,
@@ -17625,20 +17930,6 @@
       "type": "healthcare"
     },
     {
-      "country": "Germany",
-      "country_code": "DE",
-      "first_year": 2021,
-      "last_year": 2021,
-      "name": "Universitätsklinikum Brandenburg an der Havel",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "Austria",
       "country_code": "AT",
       "first_year": 2022,
@@ -17655,17 +17946,42 @@
     {
       "country": "Germany",
       "country_code": "DE",
-      "first_year": 1993,
-      "last_year": 1993,
+      "first_year": 2015,
+      "last_year": 2015,
       "name": "Universitätsklinikum Tübingen",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "pediatric"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "France",
+      "country_code": "FR",
+      "first_year": 2014,
+      "last_year": 2014,
+      "name": "Université Bordeaux Segalen",
       "papers": 1,
       "since_2015": 0,
       "skin_papers": 0,
       "top_sites": [
-        "head_neck_other",
-        "salivary"
+        "soft_tissue"
       ],
-      "type": "healthcare"
+      "type": "education"
+    },
+    {
+      "country": "Belgium",
+      "country_code": "BE",
+      "first_year": 2006,
+      "last_year": 2006,
+      "name": "Université Libre de Bruxelles",
+      "papers": 1,
+      "since_2015": 0,
+      "skin_papers": 0,
+      "top_sites": [],
+      "type": "education"
     },
     {
       "country": "France",
@@ -17786,20 +18102,6 @@
     {
       "country": "United States",
       "country_code": "US",
-      "first_year": 1991,
-      "last_year": 1991,
-      "name": "VA Boston Healthcare System",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "head_neck_other"
-      ],
-      "type": "healthcare"
-    },
-    {
-      "country": "United States",
-      "country_code": "US",
       "first_year": 2013,
       "last_year": 2013,
       "name": "Vanderbilt University",
@@ -17844,20 +18146,6 @@
       "type": "healthcare"
     },
     {
-      "country": "United States",
-      "country_code": "US",
-      "first_year": 1991,
-      "last_year": 1991,
-      "name": "Veterans Health Administration",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "head_neck_other"
-      ],
-      "type": "government"
-    },
-    {
       "country": "Vietnam",
       "country_code": "VN",
       "first_year": 2024,
@@ -17886,6 +18174,22 @@
         "soft_tissue"
       ],
       "type": "education"
+    },
+    {
+      "country": "United States",
+      "country_code": "US",
+      "first_year": 2023,
+      "last_year": 2023,
+      "name": "Virginia Commonwealth University Medical Center",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "head_neck_other",
+        "salivary",
+        "soft_tissue"
+      ],
+      "type": "healthcare"
     },
     {
       "country": "United States",
@@ -17930,20 +18234,6 @@
         "salivary"
       ],
       "type": "healthcare"
-    },
-    {
-      "country": "Russia",
-      "country_code": "RU",
-      "first_year": 2025,
-      "last_year": 2025,
-      "name": "Voronezh State Medical Academy named after N.N. Burdenko",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "education"
     },
     {
       "country": "Netherlands",
@@ -18111,6 +18401,36 @@
       "type": "healthcare"
     },
     {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2015,
+      "last_year": 2015,
+      "name": "Xiaogan First People's Hospital",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "lung",
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
+      "country": "China",
+      "country_code": "CN",
+      "first_year": 2026,
+      "last_year": 2026,
+      "name": "XinHua Hospital",
+      "papers": 1,
+      "since_2015": 1,
+      "skin_papers": 0,
+      "top_sites": [
+        "lung",
+        "salivary"
+      ],
+      "type": "healthcare"
+    },
+    {
       "country": "Japan",
       "country_code": "JP",
       "first_year": 2013,
@@ -18153,40 +18473,11 @@
       "type": "education"
     },
     {
-      "country": "Japan",
-      "country_code": "JP",
-      "first_year": 2026,
-      "last_year": 2026,
-      "name": "Yamagata University Hospital",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "breast"
-      ],
-      "type": "healthcare"
-    },
-    {
       "country": "South Korea",
       "country_code": "KR",
       "first_year": 2011,
       "last_year": 2011,
       "name": "Yeungnam University",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "breast",
-        "salivary"
-      ],
-      "type": "education"
-    },
-    {
-      "country": "South Korea",
-      "country_code": "KR",
-      "first_year": 2011,
-      "last_year": 2011,
-      "name": "Yeungnam University College",
       "papers": 1,
       "since_2015": 0,
       "skin_papers": 0,
@@ -18209,20 +18500,6 @@
         "salivary"
       ],
       "type": "education"
-    },
-    {
-      "country": "South Korea",
-      "country_code": "KR",
-      "first_year": 2024,
-      "last_year": 2024,
-      "name": "Yonsei University Health System",
-      "papers": 1,
-      "since_2015": 1,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "healthcare"
     },
     {
       "country": "United Kingdom",
@@ -18350,20 +18627,6 @@
       "type": "healthcare"
     },
     {
-      "country": "Pakistan",
-      "country_code": "PK",
-      "first_year": 2013,
-      "last_year": 2013,
-      "name": "Ziauddin University",
-      "papers": 1,
-      "since_2015": 0,
-      "skin_papers": 0,
-      "top_sites": [
-        "salivary"
-      ],
-      "type": "education"
-    },
-    {
       "country": "China",
       "country_code": "CN",
       "first_year": 2023,
@@ -18395,5 +18658,5 @@
       "type": "company"
     }
   ],
-  "papers_with_institutions": 969
+  "papers_with_institutions": 989
 }

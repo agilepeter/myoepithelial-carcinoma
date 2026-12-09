@@ -1,0 +1,808 @@
+{
+ "what": "Records from a full re-harvest on 2026-11-16 compared with the catalog of 2026-11-11 (the first harvest). Identifiers, titles, journals, years, first authors and sources are the real ones. Every abstract is invented for these tests; the real abstracts belong to their authors. Each invented abstract makes its record classify into the same tier as the real record did. same_title_two_pmids are two records of the catalog of 2026-11-11 that share a title, year and journal but have different PubMed IDs. The trial added on 2026-11-16 is known here by its id, its status and that it names myoepithelial tumours; its title is left empty. source_records are the records each index gave on 2026-11-11 for two works, as parsed: split, a work that OpenAlex lists twice, once under each edition's DOI; open_access, a work that only OpenAlex reports as open access. Only the first author is kept. merged_trial is a trial into which the registry merged another record, whose old id the registry gives as an alias. same_doi_two_pmids are two records of the catalog of 2026-11-11, with two PubMed IDs, that hold one DOI.",
+ "previous_harvest": "2026-11-11",
+ "harvest": "2026-11-16",
+ "reidentified": [
+  {
+   "old": {
+    "abstract": "Invented for a test, not the real abstract. It names myoepithelial carcinoma.",
+    "authors": [
+     "Pawan Kumar"
+    ],
+    "journal": "Brazilian Journal of Veterinary Pathology",
+    "openalex_id": "W2110391496",
+    "sources": [
+     "openalex"
+    ],
+    "title": "Diagnostic significance of mitotic index and AgNOR count in canine mammary tumours",
+    "year": 2010
+   },
+   "new": {
+    "abstract": "Invented for a test, not the real abstract. It names myoepithelial carcinoma.",
+    "authors": [
+     "Pawan Kumar"
+    ],
+    "doi": "10.24070/bjvp.1983-0246.003007",
+    "journal": "Brazilian Journal of Veterinary Pathology",
+    "openalex_id": "W2110391496",
+    "sources": [
+     "openalex"
+    ],
+    "title": "Diagnostic significance of mitotic index and AgNOR count in canine mammary tumours",
+    "year": 2010
+   },
+   "old_id": "openalex:W2110391496",
+   "new_id": "doi:10.24070/bjvp.1983-0246.003007"
+  },
+  {
+   "old": {
+    "abstract": "",
+    "authors": [
+     "Liu H"
+    ],
+    "epmc_id": "PMC:PMC7189424",
+    "journal": "Handbook of Practical Fine Needle Aspiration and Small Tissue Biopsies",
+    "keywords": [
+     "Myoepithelioma",
+     "Myoepithelial Tumors"
+    ],
+    "pmcid": "PMC7189424",
+    "sources": [
+     "europepmc"
+    ],
+    "title": "Lung and Mediastinum",
+    "year": 2017
+   },
+   "new": {
+    "abstract": "",
+    "authors": [
+     "Liu H"
+    ],
+    "doi": "10.1007/978-3-319-57386-1_6",
+    "journal": "Handbook of Practical Fine Needle Aspiration and Small Tissue Biopsies",
+    "keywords": [
+     "Myoepithelioma",
+     "Myoepithelial Tumors"
+    ],
+    "openalex_id": "W2612056611",
+    "pmcid": "PMC7189424",
+    "sources": [
+     "europepmc",
+     "openalex"
+    ],
+    "title": "Lung and Mediastinum",
+    "year": 2017
+   },
+   "old_id": "pmcid:PMC7189424",
+   "new_id": "doi:10.1007/978-3-319-57386-1_6"
+  },
+  {
+   "old": {
+    "abstract": "Invented for a test, not the real abstract.",
+    "authors": [
+     "Joseph A. Caruso"
+    ],
+    "doi": "10.1186/s13058-024-01920-8",
+    "journal": "Breast Cancer Research",
+    "openalex_id": "W4405532435",
+    "pmcid": "PMC11469408",
+    "pmid": "39399685",
+    "sources": [
+     "openalex"
+    ],
+    "title": "A hybrid epithelial-mesenchymal transition program enables basal epithelial cells to bypass stress-induced stasis and contributes to a metaplastic breast cancer progenitor state",
+    "year": 2024
+   },
+   "new": {
+    "abstract": "Invented for a test, not the real abstract.",
+    "authors": [
+     "Joseph A. Caruso"
+    ],
+    "doi": "10.1186/s13058-024-01920-8",
+    "journal": "Breast Cancer Research",
+    "openalex_id": "W4405532435",
+    "pmcid": "PMC11657373",
+    "pmid": "39696672",
+    "sources": [
+     "openalex"
+    ],
+    "title": "A hybrid epithelial-mesenchymal transition program enables basal epithelial cells to bypass stress-induced stasis and contributes to a metaplastic breast cancer progenitor state",
+    "year": 2024
+   },
+   "old_id": "pmid:39399685",
+   "new_id": "pmid:39696672"
+  },
+  {
+   "old": {
+    "abstract": "",
+    "authors": [
+     "Cardesa A"
+    ],
+    "epmc_id": "PMC:PMC7121685",
+    "journal": "Pathology of the Head and Neck",
+    "pmcid": "PMC7121685",
+    "sources": [
+     "europepmc"
+    ],
+    "title": "Nasal Cavity and Paranasal Sinuses",
+    "year": 2017
+   },
+   "new": {
+    "abstract": "",
+    "authors": [
+     "Cardesa A"
+    ],
+    "doi": "10.1007/978-3-662-49672-5_2",
+    "journal": "Pathology of the Head and Neck",
+    "openalex_id": "W317834748",
+    "pmcid": "PMC7121685",
+    "sources": [
+     "europepmc",
+     "openalex"
+    ],
+    "title": "Nasal Cavity and Paranasal Sinuses",
+    "year": 2017
+   },
+   "old_id": "pmcid:PMC7121685",
+   "new_id": "doi:10.1007/978-3-662-49672-5_2"
+  },
+  {
+   "old": {
+    "abstract": "",
+    "authors": [],
+    "epmc_id": "PMC:PMC7103184",
+    "journal": "European Surgery",
+    "pmcid": "PMC7103184",
+    "sources": [
+     "europepmc"
+    ],
+    "title": "3rd Central European Congress of Surgery, Norman Barrett Symposium & 5th Croatian Congress of Surgery with International Participation. Dubrovnik, April 28–May 1, 2010. Guest Editor: Božidar Župančić (Zagreb, Croatia)",
+    "year": 2010
+   },
+   "new": {
+    "abstract": "",
+    "authors": [],
+    "doi": "10.1007/s10353-010-0530-5",
+    "journal": "European Surgery",
+    "openalex_id": "W4246704350",
+    "pmcid": "PMC7103184",
+    "sources": [
+     "europepmc",
+     "openalex"
+    ],
+    "title": "3rd Central European Congress of Surgery, Norman Barrett Symposium & 5th Croatian Congress of Surgery with International Participation. Dubrovnik, April 28–May 1, 2010. Guest Editor: Božidar Župančić (Zagreb, Croatia)",
+    "year": 2010
+   },
+   "old_id": "pmcid:PMC7103184",
+   "new_id": "doi:10.1007/s10353-010-0530-5"
+  }
+ ],
+ "not_returned": [
+  {
+   "id": "doi:10.1007/978-3-319-62539-3_4768",
+   "record": {
+    "abstract": "",
+    "authors": [
+     "Horst Buerger"
+    ],
+    "doi": "10.1007/978-3-319-62539-3_4768",
+    "journal": "Encyclopedia of pathology",
+    "openalex_id": "W4238449680",
+    "sources": [
+     "openalex"
+    ],
+    "title": "Myoepithelial Carcinoma of the Breast",
+    "year": 2019
+   }
+  },
+  {
+   "id": "doi:10.3747/co.v18i3.917",
+   "record": {
+    "abstract": "Invented for a test, not the real abstract. It names myoepithelial carcinoma.",
+    "authors": [
+     "Mike McLean"
+    ],
+    "doi": "10.3747/co.v18i3.917",
+    "journal": "Current Oncology",
+    "openalex_id": "W4244031710",
+    "sources": [
+     "openalex"
+    ],
+    "title": "Editorial",
+    "year": 2011
+   }
+  },
+  {
+   "id": "doi:10.1007/978-3-319-62539-3_4736",
+   "record": {
+    "abstract": "",
+    "authors": [
+     "Malcolm M Hayes"
+    ],
+    "doi": "10.1007/978-3-319-62539-3_4736",
+    "journal": "Encyclopedia of pathology",
+    "openalex_id": "W2982512507",
+    "sources": [
+     "openalex"
+    ],
+    "title": "Malignant Adenomyoepithelioma (M-AME)",
+    "year": 2019
+   }
+  },
+  {
+   "id": "doi:10.1007/978-3-319-28845-1_4736-1",
+   "record": {
+    "abstract": "",
+    "authors": [
+     "Malcolm M Hayes"
+    ],
+    "doi": "10.1007/978-3-319-28845-1_4736-1",
+    "journal": "Encyclopedia of pathology",
+    "openalex_id": "W4241792718",
+    "sources": [
+     "openalex"
+    ],
+    "title": "Malignant Adenomyoepithelioma (M-AME)",
+    "year": 2018
+   }
+  },
+  {
+   "id": "doi:10.1201/9781315382531-27",
+   "record": {
+    "abstract": "Invented for a test, not the real abstract. It names a myoepithelioma.",
+    "authors": [
+     "Shipra Garg"
+    ],
+    "doi": "10.1201/9781315382531-27",
+    "journal": "CRC Press eBooks",
+    "openalex_id": "W4239744836",
+    "sources": [
+     "openalex"
+    ],
+    "title": "Soft Tissue",
+    "year": 2016
+   }
+  },
+  {
+   "id": "pmid:35105484",
+   "record": {
+    "abstract": "",
+    "authors": [
+     "Natacha Joyon"
+    ],
+    "doi": "10.1016/j.annpat.2022.01.011",
+    "journal": "Annales de Pathologie",
+    "openalex_id": "W4210385613",
+    "pmid": "35105484",
+    "sources": [
+     "openalex"
+    ],
+    "title": "Histoséminaire : ouf, c’est positif ! De l’usage salvateur des biomarqueurs en pathologie mammaire : cas no 4",
+    "year": 2022
+   }
+  },
+  {
+   "id": "doi:10.1016/s0372-5545(17)56400-7",
+   "record": {
+    "abstract": "",
+    "authors": [
+     "G. Gair"
+    ],
+    "doi": "10.1016/s0372-5545(17)56400-7",
+    "journal": "The Veterinary Journal (1900)",
+    "openalex_id": "W2752799325",
+    "sources": [
+     "openalex"
+    ],
+    "title": "Streptotrichosis or Pseudo-Actinomycosis in Man (Pseudo-Tuberculosis.)",
+    "year": 1917
+   }
+  }
+ ],
+ "new": [
+  {
+   "id": "pmid:43012439",
+   "record": {
+    "abstract": "Invented for a test, not the real abstract. It names myoepithelial carcinoma.",
+    "authors": [
+     "Zhao P"
+    ],
+    "doi": "10.32074/1591-951x-2378",
+    "journal": "Pathologica",
+    "openalex_id": "W7225807342",
+    "pmcid": "PMC13753860",
+    "pmid": "43012439",
+    "s2_id": "2a31d1222bcbfe95c3621110e906c7ec137cb098",
+    "sources": [
+     "pubmed",
+     "europepmc",
+     "openalex",
+     "semanticscholar"
+    ],
+    "title": "SMARCB1/INI1-deficient tumour of the thorax: a differential diagnosis to be included in thoracic basaloid tumours with ambiguous differentiation and review of the literature.",
+    "year": 2026
+   }
+  },
+  {
+   "id": "openalex:W7225961496",
+   "record": {
+    "abstract": "Invented for a test, not the real abstract. It names myoepithelial carcinoma.",
+    "authors": [
+     "曹培龙"
+    ],
+    "journal": "DOAJ (DOAJ: Directory of Open Access Journals)",
+    "openalex_id": "W7225961496",
+    "sources": [
+     "openalex"
+    ],
+    "title": "Diagnosis and treatment analysis of 12 cases of salivary myoepithelial carcinoma",
+    "year": 2017
+   }
+  },
+  {
+   "id": "doi:10.1093/ajcp/aqag106.010",
+   "record": {
+    "abstract": "Invented for a test, not the real abstract. It names a myoepithelioma.",
+    "authors": [
+     "Ross Gillan"
+    ],
+    "doi": "10.1093/ajcp/aqag106.010",
+    "journal": "American Journal of Clinical Pathology",
+    "openalex_id": "W7225796750",
+    "sources": [
+     "openalex"
+    ],
+    "title": "373 Recurrent Malignant Adenomyoepithelioma With Lung Metastases",
+    "year": 2026
+   }
+  },
+  {
+   "id": "pmid:41212391",
+   "record": {
+    "abstract": "Invented for a test, not the real abstract.",
+    "authors": [
+     "Champion B"
+    ],
+    "doi": "10.1007/s12105-025-01859-y",
+    "journal": "Head and neck pathology",
+    "pmcid": "PMC12602853",
+    "pmid": "41212391",
+    "sources": [
+     "europepmc"
+    ],
+    "title": "Subglottic Laryngeal Salivary Gland Intraductal Papillary Mucinous Neoplasm with GNAS Mutation: A Case Report and Review of the Literature.",
+    "year": 2025
+   }
+  }
+ ],
+ "abstract_vanished": [
+  {
+   "id": "doi:10.1016/j.eurpsy.2008.01.1056",
+   "before": {
+    "abstract": "Invented for a test, not the real abstract. It names myoepithelial carcinoma.",
+    "authors": [
+     "Ahmed Elkashef"
+    ],
+    "doi": "10.1016/j.eurpsy.2008.01.1056",
+    "journal": "European Psychiatry",
+    "language": "en",
+    "openalex_id": "W1986404608",
+    "sources": [
+     "openalex"
+    ],
+    "title": "Modafinil for cocaine addiction: Multi-site clinical trial",
+    "year": 2008
+   },
+   "after": {
+    "authors": [
+     "Ahmed Elkashef"
+    ],
+    "doi": "10.1016/j.eurpsy.2008.01.1056",
+    "journal": "European Psychiatry",
+    "language": "en",
+    "openalex_id": "W1986404608",
+    "sources": [
+     "openalex"
+    ],
+    "title": "Modafinil for cocaine addiction: Multi-site clinical trial",
+    "year": 2008,
+    "abstract": ""
+   }
+  },
+  {
+   "id": "openalex:W2391390776",
+   "before": {
+    "abstract": "Invented for a test, not the real abstract. It names myoepithelial carcinoma.",
+    "authors": [
+     "Chang-Eun Song"
+    ],
+    "journal": "Korean Journal of Otorhinolaryngology - Head and Neck Surgery",
+    "language": "en",
+    "openalex_id": "W2391390776",
+    "sources": [
+     "openalex"
+    ],
+    "title": "A Case of Postobstructive Pulmonary Edema Following Tracheotomy",
+    "year": 2008
+   },
+   "after": {
+    "authors": [
+     "Chang-Eun Song"
+    ],
+    "journal": "Korean Journal of Otorhinolaryngology - Head and Neck Surgery",
+    "language": "en",
+    "openalex_id": "W2391390776",
+    "sources": [
+     "openalex"
+    ],
+    "title": "A Case of Postobstructive Pulmonary Edema Following Tracheotomy",
+    "year": 2008,
+    "abstract": ""
+   }
+  },
+  {
+   "id": "doi:10.4321/s1130-05582007000500006",
+   "before": {
+    "abstract": "Invented for a test, not the real abstract. It names myoepithelial carcinoma.",
+    "authors": [
+     "Alejandro Ostrosky"
+    ],
+    "doi": "10.4321/s1130-05582007000500006",
+    "journal": "Revista Española de Cirugía Oral y Maxilofacial",
+    "language": "es",
+    "openalex_id": "W2076904192",
+    "s2_id": "d0862ae6de619574fe3441da0e0f904b73d7832a",
+    "sources": [
+     "openalex",
+     "semanticscholar"
+    ],
+    "title": "Mioepitelioma benigno: presentación de un caso clínico",
+    "year": 2007
+   },
+   "after": {
+    "authors": [
+     "Alejandro Ostrosky"
+    ],
+    "doi": "10.4321/s1130-05582007000500006",
+    "journal": "Revista Española de Cirugía Oral y Maxilofacial",
+    "s2_id": "d0862ae6de619574fe3441da0e0f904b73d7832a",
+    "sources": [
+     "semanticscholar"
+    ],
+    "title": "Mioepitelioma benigno: presentación de un caso clínico",
+    "year": 2007,
+    "abstract": ""
+   }
+  }
+ ],
+ "same_title_two_pmids": [
+  {
+   "id": "pmid:30401119",
+   "record": {
+    "abstract": "",
+    "authors": [
+     "Jennifer D. Son"
+    ],
+    "journal": "The American surgeon",
+    "pmid": "30401119",
+    "s2_id": "57181c763324c537b8e485693316e74e0f11dd07",
+    "sources": [
+     "semanticscholar"
+    ],
+    "title": "Myoepithelial Carcinoma of the Thigh after Lipoma Excision.",
+    "year": 2017
+   }
+  },
+  {
+   "id": "pmid:30454241",
+   "record": {
+    "abstract": "",
+    "authors": [
+     "Jennifer D. Son"
+    ],
+    "journal": "The American surgeon",
+    "pmid": "30454241",
+    "s2_id": "d3322dcbb91821d8f133e7b7c1d5dd946d703885",
+    "sources": [
+     "semanticscholar"
+    ],
+    "title": "Myoepithelial Carcinoma of the Thigh after Lipoma Excision.",
+    "year": 2017
+   }
+  }
+ ],
+ "same_doi_two_pmids": [
+  {
+   "id": "pmid:22546111",
+   "record": {
+    "abstract": "",
+    "authors": [
+     "Sainathan S"
+    ],
+    "doi": "10.1177/000313481207800520",
+    "epmc_id": "MED:22546111",
+    "journal": "The American surgeon",
+    "openalex_id": "W2418628947",
+    "pmid": "22546111",
+    "s2_id": "89ab892d0a3260a48f0ce9a6b1092249d9b0f87d",
+    "sources": [
+     "pubmed",
+     "europepmc",
+     "openalex",
+     "semanticscholar"
+    ],
+    "title": "Epithelial-myoepithelial carcinoma of the lung.",
+    "year": 2012
+   }
+  },
+  {
+   "id": "pmid:22691334",
+   "record": {
+    "abstract": "",
+    "authors": [
+     "Sainathan S"
+    ],
+    "doi": "10.1177/000313481207800520",
+    "epmc_id": "MED:22691334",
+    "journal": "The American surgeon",
+    "pmid": "22691334",
+    "s2_id": "1fabc57174368c19f3d8d1ab6e0609651aebfbfa",
+    "sources": [
+     "pubmed",
+     "europepmc",
+     "semanticscholar"
+    ],
+    "title": "Epithelial-myoepithelial carcinoma of the lung.",
+    "year": 2012
+   }
+  }
+ ],
+ "trials": {
+  "previous": [
+   {
+    "nct_id": "NCT00045669",
+    "title": "Imatinib Mesylate in Treating Patients With Salivary Gland Cancer",
+    "status": "COMPLETED",
+    "names_myoepithelial": true,
+    "names_skin_adnexal": false,
+    "url": "https://clinicaltrials.gov/study/NCT00045669"
+   },
+   {
+    "nct_id": "NCT06244420",
+    "title": "Malignant Myoepithelioma of Bone and Soft Tissues: Diagnostic Imaging and Histology in Relation to Prognosis",
+    "status": "COMPLETED",
+    "names_myoepithelial": true,
+    "names_skin_adnexal": false,
+    "url": "https://clinicaltrials.gov/study/NCT06244420"
+   }
+  ],
+  "new": {
+   "nct_id": "NCT07939828",
+   "title": "",
+   "status": "NOT_YET_RECRUITING",
+   "names_myoepithelial": true,
+   "names_skin_adnexal": false,
+   "url": "https://clinicaltrials.gov/study/NCT07939828"
+  }
+ },
+ "source_records": {
+  "split": [
+   [
+    "pubmed",
+    {
+     "abstract": "Invented for a test, not the real abstract. It names a myoepithelioma.",
+     "authors": [
+      "López Campos D"
+     ],
+     "date": "2008 May",
+     "doi": null,
+     "journal": "Acta otorrinolaringologica espanola",
+     "language": "spa",
+     "pmcid": null,
+     "pmid": "18501163",
+     "pub_types": [
+      "Case Reports",
+      "Journal Article",
+      "Review"
+     ],
+     "title": "[Primary pleomorphic adenoma (chondroid syringoma) of the external auditory canal. Case report and literature review].",
+     "year": 2008
+    }
+   ],
+   [
+    "europepmc",
+    {
+     "abstract": "",
+     "authors": [
+      "López Campos D"
+     ],
+     "cited_by": 2,
+     "date": "2008-05-01",
+     "doi": "10.1016/s0001-6519(08)73305-3",
+     "epmc_id": "MED:18501163",
+     "epmc_source": "MED",
+     "in_epmc": false,
+     "is_oa": false,
+     "journal": "Acta otorrinolaringologica espanola",
+     "language": "spa",
+     "license": "",
+     "oa_url": "",
+     "pmcid": null,
+     "pmid": "18501163",
+     "pub_types": [
+      "Review",
+      "Journal Article",
+      "Case Reports"
+     ],
+     "title": "[Primary pleomorphic adenoma (chondroid syringoma) of the external auditory canal. Case report and literature review].",
+     "year": 2008
+    }
+   ],
+   [
+    "openalex",
+    {
+     "abstract": "",
+     "authors": [
+      "Daniel López Campos"
+     ],
+     "cited_by": 4,
+     "date": "2008-01-01",
+     "doi": "10.1016/s2173-5735(08)70233-3",
+     "is_oa": false,
+     "journal": "Acta Otorrinolaringologica (English Edition)",
+     "language": "es",
+     "license": "",
+     "oa_url": "",
+     "openalex_id": "W2017712091",
+     "pmcid": null,
+     "pmid": "18501163",
+     "pub_types": [
+      "article"
+     ],
+     "title": "Primary Pleomorphic Adenoma (Chondroid Syringoma) of the External Auditory Canal. Case Report and Literature Review",
+     "year": 2008
+    }
+   ],
+   [
+    "openalex",
+    {
+     "abstract": "",
+     "authors": [
+      "Daniel López Campos"
+     ],
+     "cited_by": 2,
+     "date": "2008-05-01",
+     "doi": "10.1016/s0001-6519(08)73305-3",
+     "is_oa": false,
+     "journal": "Acta Otorrinolaringológica Española",
+     "language": "es",
+     "license": "",
+     "oa_url": "",
+     "openalex_id": "W1965031156",
+     "pmcid": null,
+     "pmid": null,
+     "pub_types": [
+      "article"
+     ],
+     "title": "Adenoma pleomórfico primario (siringoma condroide) del conducto auditivo externo. A propósito de un caso y revisión de la literatura",
+     "year": 2008
+    }
+   ]
+  ],
+  "open_access": [
+   [
+    "pubmed",
+    {
+     "abstract": "Invented for a test, not the real abstract. It names myoepithelial carcinoma.",
+     "authors": [
+      "Hata M"
+     ],
+     "date": "2009 Feb",
+     "doi": null,
+     "journal": "Anticancer research",
+     "language": "eng",
+     "pmcid": null,
+     "pmid": "19331194",
+     "pub_types": [
+      "Case Reports",
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+     ],
+     "title": "Malignant myoepithelioma in the maxillary sinus: case report and review of the literature.",
+     "year": 2009
+    }
+   ],
+   [
+    "europepmc",
+    {
+     "abstract": "",
+     "authors": [
+      "Hata M"
+     ],
+     "cited_by": 13,
+     "date": "2009-02-01",
+     "doi": null,
+     "epmc_id": "MED:19331194",
+     "epmc_source": "MED",
+     "in_epmc": false,
+     "is_oa": false,
+     "journal": "Anticancer research",
+     "language": "eng",
+     "license": "",
+     "oa_url": "",
+     "pmcid": null,
+     "pmid": "19331194",
+     "pub_types": [
+      "Research Support, Non-U.S. Gov't",
+      "Journal Article",
+      "Case Reports"
+     ],
+     "title": "Malignant myoepithelioma in the maxillary sinus: case report and review of the literature.",
+     "year": 2009
+    }
+   ],
+   [
+    "openalex",
+    {
+     "abstract": "",
+     "authors": [
+      "Masaharu Hata"
+     ],
+     "cited_by": 20,
+     "date": "2009-02-01",
+     "doi": null,
+     "is_oa": true,
+     "journal": "PubMed",
+     "language": "en",
+     "license": "cc-by-nc-nd",
+     "oa_url": "https://repo.qst.go.jp/records/45511",
+     "openalex_id": "W2177838926",
+     "pmcid": null,
+     "pmid": "19331194",
+     "pub_types": [
+      "article"
+     ],
+     "title": "Malignant myoepithelioma in the maxillary sinus: case report and review of the literature.",
+     "year": 2009
+    }
+   ],
+   [
+    "semanticscholar",
+    {
+     "abstract": "",
+     "authors": [
+      "M. Hata"
+     ],
+     "cited_by": 19,
+     "date": "2009-02-01",
+     "doi": null,
+     "is_oa": false,
+     "journal": "Anticancer Research",
+     "language": "",
+     "oa_url": "",
+     "pmcid": null,
+     "pmid": "19331194",
+     "pub_types": [
+      "JournalArticle",
+      "CaseReport",
+      "Review"
+     ],
+     "s2_id": "93b578ef3fd8ff261ddf594dc3730a82411cc985",
+     "title": "Malignant myoepithelioma in the maxillary sinus: case report and review of the literature.",
+     "year": 2009
+    }
+   ]
+  ]
+ },
+ "merged_trial": {
+  "trial": {
+   "nct_id": "NCT02589938",
+   "title": "Trial of Acupuncture for Radiation-Induced Xerostomia in Head and Neck Cancer",
+   "status": "COMPLETED",
+   "names_myoepithelial": false,
+   "names_skin_adnexal": false,
+   "url": "https://clinicaltrials.gov/study/NCT02589938"
+  },
+  "alias": "NCT01141231"
+ }
+}

@@ -17,9 +17,11 @@ Standard library only.
 """
 
 import json
+import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -38,12 +40,28 @@ def fetch(url):
         return resp.status, resp.read().decode("utf-8", "replace")
 
 
+def live_host():
+    """The host of the live address, the one INDEXNOW_KEY belongs to. Stops when the pages are built for any
+    other address (MYO_BASE_URL), since the sitemap would then list pages the key cannot vouch for."""
+    if "MYO_BASE_URL" in os.environ:
+        raise SystemExit("indexnow stopped: MYO_BASE_URL is set (%r). IndexNow is told only about the live "
+                         "address, %s. Unset it and build again." % (os.environ["MYO_BASE_URL"], B.C.LIVE_BASE_URL))
+    if B.C.BASE_URL != B.C.LIVE_BASE_URL:
+        raise SystemExit("indexnow stopped: the pages are built for %s, not the live address %s"
+                         % (B.C.BASE_URL, B.C.LIVE_BASE_URL))
+    parts = urllib.parse.urlsplit(B.C.LIVE_BASE_URL)
+    if parts.scheme != "https" or not parts.hostname:
+        raise SystemExit("indexnow stopped: IndexNow needs an https address with a host; the live address is %s"
+                         % B.C.LIVE_BASE_URL)
+    return parts.hostname
+
+
 def main(argv):
+    host = live_host()
     sitemap = B.OUT / "sitemap.xml"
     if not sitemap.is_file():
         raise SystemExit("no built sitemap. Run python site/build.py first.")
     urls = re.findall(r"<loc>([^<]+)</loc>", sitemap.read_text(encoding="utf-8"))
-    host = re.match(r"https://([^/]+)/", B.C.BASE_URL).group(1)
     key = B.C.INDEXNOW_KEY
     key_url = "https://%s/%s.txt" % (host, key)
     payload = {"host": host, "key": key, "keyLocation": key_url, "urlList": urls}

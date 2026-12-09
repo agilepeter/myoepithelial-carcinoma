@@ -1,89 +1,90 @@
 {
-  "built_at": "2026-11-11T16:13:45Z",
+  "built_at": "2026-12-09T01:33:34Z",
   "by_focus": {
-    "primary": 281,
-    "secondary": 2232
+    "primary": 285,
+    "secondary": 2358
   },
   "by_source": {
-    "europepmc": 5835,
-    "openalex": 7996,
-    "pubmed": 3942,
-    "semanticscholar": 1929
+    "europepmc": 5875,
+    "openalex": 9025,
+    "pubmed": 3961,
+    "semanticscholar": 1946
   },
   "by_tier": {
-    "core": 1366,
-    "mention": 4512,
-    "related": 4557
+    "core": 1389,
+    "mention": 4933,
+    "related": 4744
   },
   "core": {
-    "animal_studies": 50,
+    "animal_studies": 51,
     "by_decade": {
       "1950s": 1,
       "1970s": 4,
       "1980s": 11,
-      "1990s": 89,
-      "2000s": 261,
-      "2010s": 543,
-      "2020s": 451
+      "1990s": 91,
+      "2000s": 260,
+      "2010s": 554,
+      "2020s": 462
     },
     "by_language": {
       "cs": 3,
-      "de": 20,
-      "en": 1155,
+      "de": 17,
+      "el": 1,
+      "en": 1124,
       "en, es": 2,
-      "es": 7,
+      "es": 9,
       "fr": 7,
       "id": 4,
       "it": 3,
-      "ja": 14,
+      "ja": 30,
       "jbo": 1,
-      "ko": 4,
+      "ko": 8,
       "nl": 3,
       "no": 1,
       "pl": 1,
-      "pt": 2,
+      "pt": 4,
       "ru": 4,
       "sr": 2,
       "tr": 4,
-      "unknown": 95,
-      "zh": 34
+      "unknown": 96,
+      "zh": 65
     },
     "by_site_tag": {
       "bone": 137,
-      "breast": 248,
+      "breast": 254,
       "gyn": 56,
-      "head_neck_other": 221,
-      "lung": 169,
-      "pediatric": 98,
-      "salivary": 788,
-      "skin": 152,
-      "soft_tissue": 244
+      "head_neck_other": 222,
+      "lung": 172,
+      "pediatric": 97,
+      "salivary": 803,
+      "skin": 153,
+      "soft_tissue": 245
     },
     "by_type": {
       "Abstract": 2,
       "Book Chapter": 2,
-      "Case Reports": 417,
+      "Case Reports": 419,
       "Clinical Trial, Phase II": 1,
       "Comment": 2,
       "Comparative Study": 11,
       "English Abstract": 22,
-      "Journal Article": 333,
+      "Journal Article": 335,
       "JournalArticle": 4,
-      "Letter": 11,
+      "Letter": 10,
       "LettersAndComments": 1,
       "Preprint": 8,
       "Published Erratum": 2,
       "Research Support, Non-U.S. Gov't": 1,
       "Review": 21,
       "Systematic Review": 2,
-      "article": 366,
+      "article": 349,
       "book-chapter": 9,
-      "conference-abstract": 26,
-      "conference-paper": 4,
+      "conference-abstract": 51,
+      "conference-paper": 7,
       "dataset": 3,
-      "dissertation": 8,
+      "dissertation": 11,
       "editorial": 2,
-      "letter": 4,
+      "letter": 9,
       "other": 12,
       "peer-review": 7,
       "preprint": 1,
@@ -91,12 +92,12 @@
       "report": 1,
       "research-article": 1,
       "supplementary-materials": 1,
-      "unknown": 68
+      "unknown": 69
     },
-    "case_reports": 671,
-    "named_in_title": 834,
-    "no_site_tag": 106,
-    "reviews": 139,
+    "case_reports": 678,
+    "named_in_title": 844,
+    "no_site_tag": 105,
+    "reviews": 140,
     "top_journals": {
       "Cureus": 13,
       "Genes, chromosomes & cancer": 12,
@@ -106,7 +107,7 @@
       "International journal of surgical pathology": 9,
       "Japanese Journal of Oral & Maxillofacial Surgery": 9,
       "Journal of Clinical Oncology": 12,
-      "Journal of clinical pathology": 12,
+      "Journal of clinical pathology": 11,
       "Journal of cutaneous pathology": 18,
       "Lin chuang er bi yan hou tou jing wai ke za zhi = Journal of clinical otorhinolaryngology head and neck surgery": 11,
       "Oral oncology": 9,
@@ -114,27 +115,27 @@
       "The American journal of surgical pathology": 32,
       "Virchows Archiv : an international journal of pathology": 13
     },
-    "with_abstract": 1116,
+    "with_abstract": 1137,
     "year_range": [
       1957,
-      2026
+      2027
     ]
   },
   "fulltext_in_europepmc": {
-    "core": 289,
-    "mention": 1749,
-    "related": 672
+    "core": 290,
+    "mention": 1801,
+    "related": 686
   },
   "open_access": {
-    "core": 638,
-    "mention": 3447,
-    "related": 1703
+    "core": 653,
+    "mention": 3870,
+    "related": 1842
   },
   "single_source_only": {
-    "europepmc": 1128,
-    "openalex": 3425,
-    "pubmed": 415,
-    "semanticscholar": 287
+    "europepmc": 948,
+    "openalex": 4006,
+    "pubmed": 412,
+    "semanticscholar": 286
   },
-  "total": 10435
+  "total": 11066
 }
